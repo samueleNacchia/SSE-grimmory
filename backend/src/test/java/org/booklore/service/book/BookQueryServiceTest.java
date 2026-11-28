@@ -4,16 +4,37 @@ import org.booklore.mapper.v2.BookMapperV2;
 import org.booklore.model.dto.Book;
 import org.booklore.model.dto.Shelf;
 import org.booklore.model.entity.BookEntity;
+import org.booklore.model.entity.BookMetadataEntity;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
 import java.util.Set;
+import java.util.function.Consumer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 class BookQueryServiceTest {
+
+    @Test
+    void computeAllMetadataLockedFromEntityRequiresEveryLockFlag() {
+        BookMetadataEntity metadata = new BookMetadataEntity();
+        metadata.applyLockToAllFields(true);
+        assertThat(BookQueryService.computeAllMetadataLockedFromEntity(metadata)).isTrue();
+
+        List<Consumer<BookMetadataEntity>> missingLocks = List.of(
+                entity -> entity.setTitleLocked(false),
+                entity -> entity.setHardcoverBookIdLocked(false)
+        );
+
+        for (Consumer<BookMetadataEntity> missingLock : missingLocks) {
+            BookMetadataEntity withMissingLock = new BookMetadataEntity();
+            withMissingLock.applyLockToAllFields(true);
+            missingLock.accept(withMissingLock);
+            assertThat(BookQueryService.computeAllMetadataLockedFromEntity(withMissingLock)).isFalse();
+        }
+    }
 
     @Test
     void mapEntitiesToDto_keepsPublicShelvesForUser() {

@@ -87,8 +87,11 @@ public class BookController {
     private final CacheManager cacheManager;
     private final AuthenticationService authenticationService;
 
-    private record CacheKey(Long userId, boolean withDescription, boolean stripForListView) {}
-    private record CachedJsonResponse(byte[] plainBody, byte[] gzipBody, String eTag) {}
+    record CachedJsonResponse(byte[] plainBody, byte[] gzipBody, String eTag) {}
+
+    static String booksJsonCacheKey(Long userId, boolean withDescription, boolean stripForListView) {
+        return "USER_" + userId + "_" + withDescription + "_" + stripForListView;
+    }
 
     private static byte[] compressGzip(byte[] data) throws IOException {
         try (ByteArrayOutputStream baos = new ByteArrayOutputStream(Math.max(256, data.length / 6));
@@ -99,6 +102,13 @@ public class BookController {
             gzipOut.finish();
             return baos.toByteArray();
         }
+    }
+
+    static CachedJsonResponse createCachedJsonResponse(ObjectMapper objectMapper, List<Book> books) throws IOException {
+        byte[] jsonBytes = objectMapper.writeValueAsBytes(books);
+        byte[] gzipBytes = compressGzip(jsonBytes);
+        String eTag = "\"books-" + Integer.toHexString(Arrays.hashCode(jsonBytes)) + "\"";
+        return new CachedJsonResponse(jsonBytes, gzipBytes, eTag);
     }
 
     @Operation(summary = "Get all books", description = "Retrieve a list of all books. Optionally include descriptions.")
@@ -113,17 +123,14 @@ public class BookController {
             @RequestHeader(value = HttpHeaders.ACCEPT_ENCODING, required = false) String acceptEncoding) throws Exception {
 
         Long userId = authenticationService.getAuthenticatedUser().getId();
-        String cacheKey = "USER_" + userId + "_" + withDescription + "_" + stripForListView;
+        String cacheKey = booksJsonCacheKey(userId, withDescription, stripForListView);
 
         Cache jsonCache = cacheManager.getCache(CacheConfig.BOOKS_LIST_VIEW_JSON_CACHE);
         CachedJsonResponse cached = jsonCache != null ? jsonCache.get(cacheKey, CachedJsonResponse.class) : null;
 
         if (cached == null) {
             List<Book> books = bookService.getBookDTOs(withDescription, stripForListView);
-            byte[] jsonBytes = objectMapper.writeValueAsBytes(books);
-            byte[] gzipBytes = compressGzip(jsonBytes);
-            String eTag = "\"books-" + Integer.toHexString(Arrays.hashCode(jsonBytes)) + "\"";
-            cached = new CachedJsonResponse(jsonBytes, gzipBytes, eTag);
+            cached = createCachedJsonResponse(objectMapper, books);
             if (jsonCache != null) {
                 jsonCache.put(cacheKey, cached);
             }

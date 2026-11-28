@@ -1,0 +1,452 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.benchmark.BookMapperBenchmark.fullDtoMapping",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 3.5834270638121843,
+            "scoreError" : 0.5643793339618135,
+            "scoreConfidence" : [
+                3.019047729850371,
+                4.147806397773998
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.4585863165169317,
+                "50.0" : 3.514010119465917,
+                "90.0" : 3.773839291101056,
+                "95.0" : 3.773839291101056,
+                "99.0" : 3.773839291101056,
+                "99.9" : 3.773839291101056,
+                "99.99" : 3.773839291101056,
+                "99.999" : 3.773839291101056,
+                "99.9999" : 3.773839291101056,
+                "100.0" : 3.773839291101056
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.514010119465917,
+                    3.4643952216066483,
+                    3.4585863165169317,
+                    3.70630437037037,
+                    3.773839291101056
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.benchmark.BookMapperBenchmark.improvementsListViewDtoMapping",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2.912079728085361,
+            "scoreError" : 0.0988399244081611,
+            "scoreConfidence" : [
+                2.8132398036772,
+                3.0109196524935222
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.889601155401502,
+                "50.0" : 2.9029027858386534,
+                "90.0" : 2.954810100413467,
+                "95.0" : 2.954810100413467,
+                "99.0" : 2.954810100413467,
+                "99.9" : 2.954810100413467,
+                "99.99" : 2.954810100413467,
+                "99.999" : 2.954810100413467,
+                "99.9999" : 2.954810100413467,
+                "100.0" : 2.954810100413467
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.954810100413467,
+                    2.9029027858386534,
+                    2.897632850521437,
+                    2.915451748251748,
+                    2.889601155401502
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.benchmark.BookQueryMetadataLockBenchmark.computeAllMetadataLockedFromEntity",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 0.02740723566004304,
+            "scoreError" : 0.001661568567530005,
+            "scoreConfidence" : [
+                0.025745667092513035,
+                0.029068804227573044
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.02687610292734572,
+                "50.0" : 0.02725728018833993,
+                "90.0" : 0.027994406780609875,
+                "95.0" : 0.027994406780609875,
+                "99.0" : 0.027994406780609875,
+                "99.9" : 0.027994406780609875,
+                "99.99" : 0.027994406780609875,
+                "99.999" : 0.027994406780609875,
+                "99.9999" : 0.027994406780609875,
+                "100.0" : 0.027994406780609875
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.02687610292734572,
+                    0.02725728018833993,
+                    0.027994406780609875,
+                    0.027667518284519292,
+                    0.027240870119400382
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.benchmark.ComicMetadataMapperBenchmark.mapFullComicMetadata",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 0.504092767451976,
+            "scoreError" : 0.015521657594293256,
+            "scoreConfidence" : [
+                0.4885711098576827,
+                0.5196144250462692
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.4987366410691134,
+                "50.0" : 0.5053038278961721,
+                "90.0" : 0.5088924493741732,
+                "95.0" : 0.5088924493741732,
+                "99.0" : 0.5088924493741732,
+                "99.9" : 0.5088924493741732,
+                "99.99" : 0.5088924493741732,
+                "99.999" : 0.5088924493741732,
+                "99.9999" : 0.5088924493741732,
+                "100.0" : 0.5088924493741732
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.5061724769713534,
+                    0.4987366410691134,
+                    0.5088924493741732,
+                    0.5053038278961721,
+                    0.5013584419490675
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.benchmark.ComicMetadataMapperBenchmark.mapListViewComicMetadata",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 0.4083131686486932,
+            "scoreError" : 0.04246051485342613,
+            "scoreConfidence" : [
+                0.3658526537952671,
+                0.4507736835021193
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.39518661977396663,
+                "50.0" : 0.40910145615183247,
+                "90.0" : 0.42138812673801296,
+                "95.0" : 0.42138812673801296,
+                "99.0" : 0.42138812673801296,
+                "99.9" : 0.42138812673801296,
+                "99.99" : 0.42138812673801296,
+                "99.999" : 0.42138812673801296,
+                "99.9999" : 0.42138812673801296,
+                "100.0" : 0.42138812673801296
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.42138812673801296,
+                    0.41637728937728935,
+                    0.40910145615183247,
+                    0.39518661977396663,
+                    0.3995123512023648
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.controller.BookControllerSerializationBenchmark.cacheMissBuild",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 3.1488939244706757,
+            "scoreError" : 0.4689166456811335,
+            "scoreConfidence" : [
+                2.679977278789542,
+                3.6178105701518093
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.0491978658536585,
+                "50.0" : 3.0726888820638822,
+                "90.0" : 3.2892798816568045,
+                "95.0" : 3.2892798816568045,
+                "99.0" : 3.2892798816568045,
+                "99.9" : 3.2892798816568045,
+                "99.99" : 3.2892798816568045,
+                "99.999" : 3.2892798816568045,
+                "99.9999" : 3.2892798816568045,
+                "100.0" : 3.2892798816568045
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.274429842931937,
+                    3.2892798816568045,
+                    3.0726888820638822,
+                    3.0491978658536585,
+                    3.058873149847095
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.controller.BookControllerSerializationBenchmark.cachedJsonHit",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2.492934587259971E-5,
+            "scoreError" : 2.7293898992238682E-6,
+            "scoreConfidence" : [
+                2.219995597337584E-5,
+                2.765873577182358E-5
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.4420011362167497E-5,
+                "50.0" : 2.4627896399094587E-5,
+                "90.0" : 2.6141846384903867E-5,
+                "95.0" : 2.6141846384903867E-5,
+                "99.0" : 2.6141846384903867E-5,
+                "99.9" : 2.6141846384903867E-5,
+                "99.99" : 2.6141846384903867E-5,
+                "99.999" : 2.6141846384903867E-5,
+                "99.9999" : 2.6141846384903867E-5,
+                "100.0" : 2.6141846384903867E-5
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.6141846384903867E-5,
+                    2.4495539638873424E-5,
+                    2.4627896399094587E-5,
+                    2.4961435577959183E-5,
+                    2.4420011362167497E-5
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.booklore.service.book.BookListPostProcessingBenchmark.postProcessing",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Developing\\Java\\jdk-25.0.5\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=C:\\Users\\samue\\IdeaProjects\\SSE-grimmory\\backend\\build\\tmp\\jmh",
+            "-Duser.country=IT",
+            "-Duser.language=it",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "25.0.5",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5+9-LTS-148",
+        "warmupIterations" : 3,
+        "warmupTime" : "3 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "5 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 0.11784505872280031,
+            "scoreError" : 0.001950521599197095,
+            "scoreConfidence" : [
+                0.11589453712360322,
+                0.1197955803219974
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.1172833391973354,
+                "50.0" : 0.11771251471349875,
+                "90.0" : 0.11866198182379042,
+                "95.0" : 0.11866198182379042,
+                "99.0" : 0.11866198182379042,
+                "99.9" : 0.11866198182379042,
+                "99.99" : 0.11866198182379042,
+                "99.999" : 0.11866198182379042,
+                "99.9999" : 0.11866198182379042,
+                "100.0" : 0.11866198182379042
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.1172833391973354,
+                    0.11768790203044491,
+                    0.11771251471349875,
+                    0.11866198182379042,
+                    0.11787955584893206
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

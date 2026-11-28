@@ -100,9 +100,11 @@ public interface ComicMetadataMapper {
         if (mappings == null || mappings.isEmpty()) return Collections.emptySet();
         Set<String> result = null;
         for (ComicCreatorMappingEntity m : mappings) {
-            if (m.getRole() == role && m.getCreator() != null) {
+            ComicCreatorRole mappingRole = m.getRole();
+            ComicCreatorEntity creator = m.getCreator();
+            if (mappingRole == role && creator != null) {
                 if (result == null) result = new HashSet<>();
-                result.add(m.getCreator().getName());
+                result.add(creator.getName());
             }
         }
         return result != null ? result : Collections.emptySet();
@@ -129,9 +131,11 @@ public interface ComicMetadataMapper {
         Set<String> editors = null;
 
         for (ComicCreatorMappingEntity m : mappings) {
-            if (m.getRole() == null || m.getCreator() == null) continue;
-            String name = m.getCreator().getName();
-            switch (m.getRole()) {
+            ComicCreatorRole role = m.getRole();
+            ComicCreatorEntity creator = m.getCreator();
+            if (role == null || creator == null) continue;
+            String name = creator.getName();
+            switch (role) {
                 case PENCILLER -> {
                     if (pencillers == null) pencillers = new HashSet<>();
                     pencillers.add(name);

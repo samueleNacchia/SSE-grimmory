@@ -14,7 +14,7 @@ RUNS_HISTORY_CSV = os.path.join(SCRIPT_DIR, "runs_history.csv")
 SUMMARY_CSV = os.path.join(SCRIPT_DIR, "summary_analysis.csv")
 STRESS_CURVE_CSV = os.path.join(SCRIPT_DIR, "stress_curve_history.csv")
 SPIKE_CURVE_CSV = os.path.join(SCRIPT_DIR, "spike_curve_history.csv")
-STRESS_PLOT_PNG = os.path.join(SCRIPT_DIR, "stress_knee_point.png")
+STRESS_PLOT_PNG = os.path.join(SCRIPT_DIR, "stress_elbow_point.png")
 SPIKE_PLOT_PNG = os.path.join(SCRIPT_DIR, "spike_response.png")
 
 KNOWN_TEST_TYPES = {"load", "stress", "spike", "soak"}
@@ -149,7 +149,7 @@ def _extract_time_windows(filepath: str, phase: str, window_s: int, is_stress: b
     return pd.DataFrame(rows)
 
 
-def _detect_knee_point(curve_df: pd.DataFrame) -> dict | None:
+def _detect_elbow_point(curve_df: pd.DataFrame) -> dict | None:
     if len(curve_df) < 3:
         return None
     sub = curve_df.sort_values("user_bin").reset_index(drop=True)
@@ -163,11 +163,11 @@ def _detect_knee_point(curve_df: pd.DataFrame) -> dict | None:
     y = sub_to_peak["throughput_rps"].to_numpy(dtype=float)
     x_norm = (x - x[0]) / max(x[-1] - x[0], 1e-9)
     y_norm = (y - y[0]) / max(y[-1] - y[0], 1e-9)
-    knee_row = sub_to_peak.iloc[int(np.argmax(np.abs(y_norm - x_norm) / np.sqrt(2.0)))]
-    return {"user_bin": int(knee_row["user_bin"]), "throughput_rps": float(knee_row["throughput_rps"])}
+    elbow_row = sub_to_peak.iloc[int(np.argmax(np.abs(y_norm - x_norm) / np.sqrt(2.0)))]
+    return {"user_bin": int(elbow_row["user_bin"]), "throughput_rps": float(elbow_row["throughput_rps"])}
 
 
-def generate_stress_knee_plot(curve_df: pd.DataFrame, output_png: str = STRESS_PLOT_PNG):
+def generate_stress_elbow_plot(curve_df: pd.DataFrame, output_png: str = STRESS_PLOT_PNG):
     if curve_df.empty:
         return
 
@@ -189,23 +189,23 @@ def generate_stress_knee_plot(curve_df: pd.DataFrame, output_png: str = STRESS_P
         ax1.plot(agg["user_bin"], y_thr, marker="o", linewidth=2.2, color=color, label=f"{phase} (mediana)")
         ax1.fill_between(agg["user_bin"], np.maximum(0.5, agg["throughput_rps"] - agg["throughput_std"]), np.maximum(0.5, agg["throughput_rps"] + agg["throughput_std"]), color=color, alpha=0.14)
 
-        knee = _detect_knee_point(agg)
-        if knee:
-            knee_y = max(0.5, knee["throughput_rps"])
-            ax1.scatter([knee["user_bin"]], [knee_y], color=color, s=130, zorder=6, edgecolors="black", linewidths=1.5)
-            ax1.axvline(knee["user_bin"], color=color, linestyle="--", alpha=0.55, linewidth=1.2)
-            y_offset = -42 if knee["throughput_rps"] > (curve_df["throughput_rps"].max() * 0.25) else 22
+        elbow = _detect_elbow_point(agg)
+        if elbow:
+            elbow_y = max(0.5, elbow["throughput_rps"])
+            ax1.scatter([elbow["user_bin"]], [elbow_y], color=color, s=130, zorder=6, edgecolors="black", linewidths=1.5)
+            ax1.axvline(elbow["user_bin"], color=color, linestyle="--", alpha=0.55, linewidth=1.2)
+            y_offset = -42 if elbow["throughput_rps"] > (curve_df["throughput_rps"].max() * 0.25) else 22
             ax1.annotate(
-                f"Knee {phase}\n({knee['user_bin']:.0f} utenti, {knee['throughput_rps']:.1f} req/s)",
-                xy=(knee["user_bin"], knee_y), xytext=(14 + idx * 6, y_offset), textcoords="offset points",
+                f"elbow {phase}\n({elbow['user_bin']:.0f} utenti, {elbow['throughput_rps']:.1f} req/s)",
+                xy=(elbow["user_bin"], elbow_y), xytext=(14 + idx * 6, y_offset), textcoords="offset points",
                 fontsize=8.5, fontweight="bold", color=color, zorder=10,
                 bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=color, alpha=0.95),
                 arrowprops=dict(arrowstyle="->", color=color, lw=1.2),
             )
 
         ax2.plot(agg["user_bin"], np.maximum(1.0, agg["latency_p95_ms"]), marker="s", linewidth=2.0, color=color, label=f"{phase} p95")
-        if knee:
-            ax2.axvline(knee["user_bin"], color=color, linestyle="--", alpha=0.55, linewidth=1.2)
+        if elbow:
+            ax2.axvline(elbow["user_bin"], color=color, linestyle="--", alpha=0.55, linewidth=1.2)
 
     for ax, ylabel, yticks, ylim_max in [
         (ax1, "Throughput (req/s - log)", [1, 2, 5, 10, 25, 50, 100, 150, 250], max(200, curve_df["throughput_rps"].max() * 1.5)),
@@ -219,7 +219,7 @@ def generate_stress_knee_plot(curve_df: pd.DataFrame, output_png: str = STRESS_P
         ax.grid(True, which="both", linestyle=":", alpha=0.55)
         ax.legend(loc="center right", frameon=True)
 
-    ax1.set_title("Stress Test: Curva di Saturazione e Punto di Ginocchio (Knee Point)", fontsize=12.5, fontweight="bold", pad=12)
+    ax1.set_title("Stress Test: Curva di Saturazione e Punto di Gomito (elbow Point)", fontsize=12.5, fontweight="bold", pad=12)
     ax2.set_xlabel("Utenti Concorrenti (allThreads)", fontsize=10.5, fontweight="bold")
     plt.tight_layout()
     fig.savefig(output_png)
@@ -391,7 +391,7 @@ def run_analysis():
 
     if not stress_df.empty:
         stress_df.to_csv(STRESS_CURVE_CSV, index=False)
-        generate_stress_knee_plot(stress_df, STRESS_PLOT_PNG)
+        generate_stress_elbow_plot(stress_df, STRESS_PLOT_PNG)
     if not spike_df.empty:
         spike_df.to_csv(SPIKE_CURVE_CSV, index=False)
         generate_spike_plot(spike_df, SPIKE_PLOT_PNG)

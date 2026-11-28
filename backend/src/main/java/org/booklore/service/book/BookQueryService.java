@@ -222,7 +222,7 @@ public class BookQueryService {
         return dto;
     }
 
-    private static boolean computeAllMetadataLockedFromEntity(BookMetadataEntity m) {
+    static boolean computeAllMetadataLockedFromEntity(BookMetadataEntity m) {
         return Boolean.TRUE.equals(m.getTitleLocked())
                 && Boolean.TRUE.equals(m.getSubtitleLocked())
                 && Boolean.TRUE.equals(m.getPublisherLocked())

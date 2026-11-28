@@ -27,9 +27,9 @@ public interface BookMapperV2 {
     @Mapping(source = "library.id", target = "libraryId")
     @Mapping(source = "library.name", target = "libraryName")
     @Mapping(source = "libraryPath", target = "libraryPath", qualifiedByName = "mapLibraryPathIdOnly")
-    @Mapping(source = "bookFiles", target = "primaryFile", qualifiedByName = "mapPrimaryFile")
-    @Mapping(source = "bookFiles", target = "alternativeFormats", qualifiedByName = "mapAlternativeFormats")
-    @Mapping(source = "bookFiles", target = "supplementaryFiles", qualifiedByName = "mapSupplementaryFiles")
+    @Mapping(target = "primaryFile", ignore = true)
+    @Mapping(target = "alternativeFormats", ignore = true)
+    @Mapping(target = "supplementaryFiles", ignore = true)
     @Mapping(target = "metadata", qualifiedByName = "mapMetadata")
     Book toDTO(BookEntity bookEntity, @Context boolean isListView);
     default Book toDTO(BookEntity bookEntity) { return toDTO(bookEntity, false); }
@@ -50,57 +50,6 @@ public interface BookMapperV2 {
     @Mapping(target = "moods", source = "moods", qualifiedByName = "mapMoods")
     @Mapping(target = "tags", source = "tags", qualifiedByName = "mapTags")
     BookMetadata mapMetadata(BookMetadataEntity metadataEntity);
-
-    @AfterMapping
-    default void mapAudiobookMetadata(BookEntity bookEntity, @MappingTarget Book book, @Context boolean isListView) {
-        if (isListView || book.getMetadata() == null) {
-            return;
-        }
-
-        BookMetadataEntity metadataEntity = bookEntity.getMetadata();
-        BookMetadata metadata = book.getMetadata();
-
-        if (metadataEntity != null) {
-            metadata.setNarrator(metadataEntity.getNarrator());
-            metadata.setAbridged(metadataEntity.getAbridged());
-            metadata.setNarratorLocked(metadataEntity.getNarratorLocked());
-            metadata.setAbridgedLocked(metadataEntity.getAbridgedLocked());
-        }
-
-        BookFileEntity audiobookFile = bookEntity.getBookFiles() != null
-                ? bookEntity.getBookFiles().stream()
-                    .filter(bf -> bf.getBookType() == BookFileType.AUDIOBOOK && bf.isBook())
-                    .min(Comparator.comparingLong(BookFileEntity::getId))
-                    .orElse(null)
-                : null;
-
-        if (audiobookFile != null && audiobookFile.getDurationSeconds() != null) {
-            List<AudiobookMetadata.ChapterInfo> chapters = null;
-            if (audiobookFile.getChapters() != null) {
-                chapters = audiobookFile.getChapters().stream()
-                        .map(ch -> AudiobookMetadata.ChapterInfo.builder()
-                                .index(ch.getIndex())
-                                .title(ch.getTitle())
-                                .startTimeMs(ch.getStartTimeMs())
-                                .endTimeMs(ch.getEndTimeMs())
-                                .durationMs(ch.getDurationMs())
-                                .build())
-                        .toList();
-            }
-
-            metadata.setAudiobookMetadata(
-                    AudiobookMetadata.builder()
-                            .durationSeconds(audiobookFile.getDurationSeconds())
-                            .bitrate(audiobookFile.getBitrate())
-                            .sampleRate(audiobookFile.getSampleRate())
-                            .channels(audiobookFile.getChannels())
-                            .codec(audiobookFile.getCodec())
-                            .chapterCount(audiobookFile.getChapterCount())
-                            .chapters(chapters)
-                            .build()
-            );
-        }
-    }
 
     @Named("mapAuthors")
     default List<String> mapAuthors(List<AuthorEntity> authors) {
@@ -161,7 +110,11 @@ public interface BookMapperV2 {
                 .sorted(Comparator.comparingLong(BookFileEntity::getId))
                 .toList();
 
-        if (bookFormats.isEmpty()) return null;
+        return selectPrimaryBookFile(bookFormats);
+    }
+
+    default BookFileEntity selectPrimaryBookFile(List<BookFileEntity> bookFormats) {
+        if (bookFormats == null || bookFormats.isEmpty()) return null;
 
         BookFileEntity firstBook = bookFormats.getFirst();
         LibraryEntity library = firstBook.getBook() != null ? firstBook.getBook().getLibrary() : null;
@@ -275,16 +228,19 @@ public interface BookMapperV2 {
 
     @AfterMapping
     default void mapFilesAndAudiobookSinglePass(BookEntity bookEntity, @MappingTarget Book book, @Context boolean isListView) {
-        if (!isListView) {
-            return;
-        }
         Set<BookFileEntity> bookFiles = bookEntity.getBookFiles();
-        if (bookFiles == null || bookFiles.isEmpty()) {
+        if (bookFiles == null) {
+            if (!isListView) {
+                book.setPrimaryFile(null);
+                book.setAlternativeFormats(null);
+                book.setSupplementaryFiles(null);
+                mapFullAudiobookMetadata(bookEntity, book, null);
+            }
             return;
         }
 
         List<BookFileEntity> bookFormats = new ArrayList<>();
-        List<BookFile> supplementary = null;
+        List<BookFile> supplementary = isListView ? null : new ArrayList<>();
         BookFileEntity firstAudiobook = null;
 
         for (BookFileEntity bf : bookFiles) {
@@ -302,39 +258,29 @@ public interface BookMapperV2 {
 
         if (!bookFormats.isEmpty()) {
             bookFormats.sort(Comparator.comparingLong(BookFileEntity::getId));
-            BookFileEntity primary = bookFormats.getFirst();
-            LibraryEntity library = primary.getBook() != null ? primary.getBook().getLibrary() : null;
-
-            if (library != null && library.getFormatPriority() != null && !library.getFormatPriority().isEmpty()) {
-                outer:
-                for (BookFileType format : library.getFormatPriority()) {
-                    for (BookFileEntity bf : bookFormats) {
-                        if (bf.getBookType() == format) {
-                            primary = bf;
-                            break outer;
-                        }
-                    }
-                }
-            }
-
+            BookFileEntity primary = selectPrimaryBookFile(bookFormats);
             book.setPrimaryFile(toBookFile(primary));
 
-            if (bookFormats.size() > 1) {
+            if (!isListView || bookFormats.size() > 1) {
                 List<BookFile> alternatives = new ArrayList<>(bookFormats.size() - 1);
                 for (BookFileEntity bf : bookFormats) {
-                    if (bf != primary) {
+                    if (isListView ? bf != primary : !bf.equals(primary)) {
                         alternatives.add(toBookFile(bf));
                     }
                 }
-                book.setAlternativeFormats(alternatives);
+                book.setAlternativeFormats(isListView ? alternatives : List.copyOf(alternatives));
             }
+        } else if (!isListView) {
+            book.setAlternativeFormats(List.of());
         }
 
-        if (supplementary != null && !supplementary.isEmpty()) {
-            book.setSupplementaryFiles(supplementary);
+        if (!isListView || supplementary != null && !supplementary.isEmpty()) {
+            book.setSupplementaryFiles(isListView ? supplementary : List.copyOf(supplementary));
         }
 
-        if (book.getMetadata() != null && firstAudiobook != null && firstAudiobook.getDurationSeconds() != null) {
+        if (!isListView) {
+            mapFullAudiobookMetadata(bookEntity, book, firstAudiobook);
+        } else if (book.getMetadata() != null && firstAudiobook != null && firstAudiobook.getDurationSeconds() != null) {
             book.getMetadata().setAudiobookMetadata(
                     AudiobookMetadata.builder()
                             .durationSeconds(firstAudiobook.getDurationSeconds())
@@ -346,5 +292,48 @@ public interface BookMapperV2 {
                             .build()
             );
         }
+    }
+
+    default void mapFullAudiobookMetadata(BookEntity bookEntity, Book book, BookFileEntity audiobookFile) {
+        if (book.getMetadata() == null) {
+            return;
+        }
+
+        BookMetadataEntity metadataEntity = bookEntity.getMetadata();
+        BookMetadata metadata = book.getMetadata();
+        if (metadataEntity != null) {
+            metadata.setNarrator(metadataEntity.getNarrator());
+            metadata.setAbridged(metadataEntity.getAbridged());
+            metadata.setNarratorLocked(metadataEntity.getNarratorLocked());
+            metadata.setAbridgedLocked(metadataEntity.getAbridgedLocked());
+        }
+
+        if (audiobookFile == null || audiobookFile.getDurationSeconds() == null) {
+            return;
+        }
+
+        List<AudiobookMetadata.ChapterInfo> chapters = audiobookFile.getChapters() == null
+                ? null
+                : audiobookFile.getChapters().stream()
+                        .map(ch -> AudiobookMetadata.ChapterInfo.builder()
+                                .index(ch.getIndex())
+                                .title(ch.getTitle())
+                                .startTimeMs(ch.getStartTimeMs())
+                                .endTimeMs(ch.getEndTimeMs())
+                                .durationMs(ch.getDurationMs())
+                                .build())
+                        .toList();
+
+        metadata.setAudiobookMetadata(
+                AudiobookMetadata.builder()
+                        .durationSeconds(audiobookFile.getDurationSeconds())
+                        .bitrate(audiobookFile.getBitrate())
+                        .sampleRate(audiobookFile.getSampleRate())
+                        .channels(audiobookFile.getChannels())
+                        .codec(audiobookFile.getCodec())
+                        .chapterCount(audiobookFile.getChapterCount())
+                        .chapters(chapters)
+                        .build()
+        );
     }
 }

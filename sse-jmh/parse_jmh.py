@@ -1,4 +1,5 @@
 import json
+import sys
 from pathlib import Path
 
 BASELINE_FILE = Path("jmh-baseline.json")
@@ -14,34 +15,44 @@ UNIT_TO_US = {
 
 COMPARISONS = [
     (
-        "1. BookMapperV2",
+        "1a. BookMapperV2 (Full DTO)",
+        "BookMapperBenchmark.baselineFullDtoMapping",
+        "BookMapperBenchmark.fullDtoMapping",
+    ),
+    (
+        "1b. BookMapperV2 (ListView DTO)",
         "BookMapperBenchmark.baselineFullDtoMapping",
         "BookMapperBenchmark.improvementsListViewDtoMapping",
     ),
     (
-        "2. ComicMetadataMapper",
+        "2a. ComicMetadataMapper (Full)",
         "ComicMetadataMapperBenchmark.mapComicMetadata",
+        "ComicMetadataMapperBenchmark.mapFullComicMetadata",
+    ),
+    (
+        "2b. ComicMetadataMapper (ListView)",
         "ComicMetadataMapperBenchmark.mapComicMetadata",
+        "ComicMetadataMapperBenchmark.mapListViewComicMetadata",
     ),
     (
         "3. BookQueryService.computeAllMetadataLocked",
         "BookQueryStripBenchmark.baselineComputeAllMetadataLocked",
-        "BookQueryStripBenchmark.improvementsComputeAllMetadataLocked",
+        "BookQueryMetadataLockBenchmark.computeAllMetadataLockedFromEntity",
     ),
     (
         "4. BookService.getBookDTOs",
         "BookListPostProcessingBenchmark.baselinePostProcessing",
-        "BookListPostProcessingBenchmark.improvementsPostProcessing",
+        "BookListPostProcessingBenchmark.postProcessing",
     ),
     (
         "5a. BookController (Cache Miss)",
-        "BookControllerSerializationBenchmark.baselineSerializationAndGzip",
-        "BookControllerSerializationBenchmark.improvementsCacheMissBuild",
+        "BookControllerSerializationBenchmark.baselineSerialization",
+        "BookControllerSerializationBenchmark.cacheMissBuild",
     ),
     (
-        "5b. BookController (Cache Hit GZIP)",
-        "BookControllerSerializationBenchmark.baselineSerializationAndGzip",
-        "BookControllerSerializationBenchmark.improvementsCachedJsonHit",
+        "5b. BookController (Cache Hit)",
+        "BookControllerSerializationBenchmark.baselineSerialization",
+        "BookControllerSerializationBenchmark.cachedJsonHit",
     ),
 ]
 
@@ -69,6 +80,10 @@ def main() -> None:
     print("-" * 79)
 
     for label, b_key, o_key in COMPARISONS:
+        if BASELINE_FILE.exists() and b_key not in base:
+            print(f"Benchmark baseline non trovato: {b_key}", file=sys.stderr)
+        if IMPROVEMENTS_FILE.exists() and o_key not in opt:
+            print(f"Benchmark ottimizzato non trovato: {o_key}", file=sys.stderr)
         if b_key not in base or o_key not in opt:
             continue
         b_us = base[b_key]

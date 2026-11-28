@@ -83,18 +83,40 @@ public class BookService {
                 user.getId()
         );
 
-        int size = books.size();
-        Set<Long> bookIds = HashSet.newHashSet(size);
-        for (int i = 0; i < size; i++) {
-            bookIds.add(books.get(i).getId());
-        }
+        Set<Long> bookIds = collectBookIds(books);
 
         Map<Long, UserBookProgressEntity> progressMap =
                 readingProgressService.fetchUserProgress(user.getId(), bookIds);
         Map<Long, UserBookFileProgressEntity> fileProgressMap =
                 readingProgressService.fetchUserFileProgress(user.getId(), bookIds);
 
-        Long userId = user.getId();
+        return postProcessBookDTOs(
+                books,
+                user.getId(),
+                includeDescription,
+                progressMap,
+                fileProgressMap,
+                readingProgressService
+        );
+    }
+
+    static Set<Long> collectBookIds(List<Book> books) {
+        int size = books.size();
+        Set<Long> bookIds = HashSet.newHashSet(size);
+        for (int i = 0; i < size; i++) {
+            bookIds.add(books.get(i).getId());
+        }
+        return bookIds;
+    }
+
+    static List<Book> postProcessBookDTOs(
+            List<Book> books,
+            Long userId,
+            boolean includeDescription,
+            Map<Long, UserBookProgressEntity> progressMap,
+            Map<Long, UserBookFileProgressEntity> fileProgressMap,
+            ReadingProgressService readingProgressService) {
+        int size = books.size();
         List<Book> result = new ArrayList<>(size);
 
         for (int i = 0; i < size; i++) {

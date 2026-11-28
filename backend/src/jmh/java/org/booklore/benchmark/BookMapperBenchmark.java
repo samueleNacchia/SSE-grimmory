@@ -79,6 +79,7 @@ public class BookMapperBenchmark {
             f1.setBook(book);
             f1.setFileName("book_" + i + ".epub");
             f1.setFileSubPath("author");
+            f1.setBookFormat(true);
             f1.setBookType(BookFileType.EPUB);
             f1.setFileSizeKb(1024L);
             f1.setAddedOn(Instant.now());
@@ -88,13 +89,33 @@ public class BookMapperBenchmark {
             f2.setBook(book);
             f2.setFileName("book_" + i + ".pdf");
             f2.setFileSubPath("author");
+            f2.setBookFormat(true);
             f2.setBookType(BookFileType.PDF);
             f2.setFileSizeKb(2048L);
             f2.setAddedOn(Instant.now());
 
-            Set<BookFileEntity> files = new LinkedHashSet<>();
-            files.add(f1);
-            files.add(f2);
+            BookFileEntity f3 = new BookFileEntity();
+            f3.setId(i * 10 + 3);
+            f3.setBook(book);
+            f3.setFileName("book_" + i + ".m4b");
+            f3.setFileSubPath("author");
+            f3.setBookType(BookFileType.AUDIOBOOK);
+            f3.setBookFormat(true);
+            f3.setFileSizeKb(4096L);
+            f3.setAddedOn(Instant.now());
+            f3.setDurationSeconds(3600L);
+
+            BookFileEntity f4 = new BookFileEntity();
+            f4.setId(i * 10 + 4);
+            f4.setBook(book);
+            f4.setFileName("cover_" + i + ".jpg");
+            f4.setFileSubPath("author");
+            f4.setBookType(BookFileType.EPUB);
+            f4.setBookFormat(false);
+            f4.setFileSizeKb(256L);
+            f4.setAddedOn(Instant.now());
+
+            Set<BookFileEntity> files = new LinkedHashSet<>(List.of(f1, f2, f3, f4));
             book.setBookFiles(files);
 
             bookEntities.add(book);
@@ -107,6 +128,16 @@ public class BookMapperBenchmark {
         List<Book> result = new ArrayList<>(size);
         for (int i = 0; i < size; i++) {
             result.add(mapper.toListViewDTO(bookEntities.get(i), true));
+        }
+        bh.consume(result);
+    }
+
+    @Benchmark
+    public void fullDtoMapping(Blackhole bh) {
+        int size = bookEntities.size();
+        List<Book> result = new ArrayList<>(size);
+        for (int i = 0; i < size; i++) {
+            result.add(mapper.toDTO(bookEntities.get(i), false));
         }
         bh.consume(result);
     }
