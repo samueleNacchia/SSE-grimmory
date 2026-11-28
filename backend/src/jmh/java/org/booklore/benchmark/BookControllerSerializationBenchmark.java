@@ -7,14 +7,11 @@ import org.openjdk.jmh.annotations.*;
 import org.openjdk.jmh.infra.Blackhole;
 import tools.jackson.databind.ObjectMapper;
 
-import java.io.ByteArrayOutputStream;
-import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.TimeUnit;
-import java.util.zip.GZIPOutputStream;
 
 @State(Scope.Benchmark)
 @BenchmarkMode(Mode.AverageTime)
@@ -53,20 +50,10 @@ public class BookControllerSerializationBenchmark {
         }
     }
 
-    // --- BASELINE: serializzazione Jackson + GZIP ad ogni richiesta HTTP ---
+    // Serialize the same Book DTO collection returned by BookController.
     @Benchmark
-    public void baselineSerializationAndGzip(Blackhole bh) throws IOException {
+    public void baselineSerialization(Blackhole bh) {
         byte[] jsonBytes = objectMapper.writeValueAsBytes(books);
-        byte[] gzipBytes = compressGzipDefault(jsonBytes);
-        bh.consume(gzipBytes);
-    }
-
-    private static byte[] compressGzipDefault(byte[] data) throws IOException {
-        try (ByteArrayOutputStream baos = new ByteArrayOutputStream(data.length / 4);
-             GZIPOutputStream gzipOut = new GZIPOutputStream(baos)) {
-            gzipOut.write(data);
-            gzipOut.finish();
-            return baos.toByteArray();
-        }
+        bh.consume(jsonBytes);
     }
 }

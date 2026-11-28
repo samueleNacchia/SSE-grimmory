@@ -4,6 +4,8 @@ import org.booklore.model.dto.Book;
 import org.booklore.model.dto.Shelf;
 import org.booklore.model.entity.UserBookFileProgressEntity;
 import org.booklore.model.entity.UserBookProgressEntity;
+import org.booklore.model.enums.ReadStatus;
+import org.booklore.service.progress.ReadingProgressService;
 import org.booklore.util.BookUtils;
 import org.openjdk.jmh.annotations.*;
 import org.openjdk.jmh.infra.Blackhole;
@@ -15,6 +17,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.TimeUnit;
+import java.time.Instant;
 import java.util.stream.Collectors;
 
 @State(Scope.Benchmark)
@@ -25,6 +28,7 @@ public class BookListPostProcessingBenchmark {
     private List<Book> books;
     private Map<Long, UserBookProgressEntity> progressMap;
     private Map<Long, UserBookFileProgressEntity> fileProgressMap;
+    private ReadingProgressService readingProgressService;
     private Long userId;
     private boolean includeDescription;
 
@@ -32,6 +36,7 @@ public class BookListPostProcessingBenchmark {
     public void setupInvocation() {
         userId = 1L;
         includeDescription = false;
+        readingProgressService = createReadingProgressService();
         books = new ArrayList<>(1000);
         progressMap = HashMap.newHashMap(1000);
         fileProgressMap = HashMap.newHashMap(1000);
@@ -57,6 +62,22 @@ public class BookListPostProcessingBenchmark {
                     .build();
 
             books.add(b);
+
+            if (i % 2 == 0) {
+                progressMap.put(i, UserBookProgressEntity.builder()
+                        .readStatus(i % 4 == 0 ? ReadStatus.READ : ReadStatus.READING)
+                        .personalRating(4)
+                        .koboProgressPercent(42.5f)
+                        .epubProgressPercent(37.5f)
+                        .lastReadTime(Instant.parse("2026-01-01T12:00:00Z"))
+                        .build());
+            }
+            if (i % 3 == 0) {
+                fileProgressMap.put(i, UserBookFileProgressEntity.builder()
+                        .progressPercent(65.0f)
+                        .lastReadTime(Instant.parse("2026-01-02T12:00:00Z"))
+                        .build());
+            }
         }
     }
 
@@ -66,16 +87,37 @@ public class BookListPostProcessingBenchmark {
         Set<Long> bookIds = books.stream().map(Book::getId).collect(Collectors.toSet());
 
         books.forEach(book -> {
-            UserBookProgressEntity up = progressMap.get(book.getId());
-            UserBookFileProgressEntity fp = fileProgressMap.get(book.getId());
-            if (up != null || fp != null) {
-                bh.consume(up);
-            }
+            readingProgressService.enrichBookWithProgress(
+                    book,
+                    progressMap.get(book.getId()),
+                    fileProgressMap.get(book.getId())
+            );
             Set<Shelf> filtered = BookUtils.filterShelvesByUserId(book.getShelves(), userId);
             book.setShelves(!includeDescription && filtered != null && filtered.isEmpty() ? null : filtered);
         });
 
         bh.consume(bookIds);
         bh.consume(books);
+    }
+
+    private ReadingProgressService createReadingProgressService() {
+        try {
+            java.lang.reflect.Constructor<ReadingProgressService> constructor =
+                    ReadingProgressService.class.getDeclaredConstructor(
+                            org.booklore.repository.UserBookProgressRepository.class,
+                            org.booklore.repository.UserBookFileProgressRepository.class,
+                            org.booklore.repository.BookRepository.class,
+                            org.booklore.repository.BookFileRepository.class,
+                            org.booklore.repository.UserRepository.class,
+                            org.booklore.config.security.service.AuthenticationService.class,
+                            org.booklore.service.kobo.KoboReadingStateService.class,
+                            org.booklore.service.koreader.KoreaderService.class,
+                            org.booklore.service.hardcover.HardcoverSyncService.class
+                    );
+            constructor.setAccessible(true);
+            return constructor.newInstance(null, null, null, null, null, null, null, null, null);
+        } catch (ReflectiveOperationException ex) {
+            throw new IllegalStateException("Impossibile istanziare ReadingProgressService", ex);
+        }
     }
 }
