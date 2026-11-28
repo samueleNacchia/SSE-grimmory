@@ -2,8 +2,20 @@ package org.booklore.mapper.v2;
 
 import org.booklore.mapper.ComicMetadataMapper;
 import org.booklore.mapper.ShelfMapper;
-import org.booklore.model.dto.*;
-import org.booklore.model.entity.*;
+import org.booklore.model.dto.AudiobookMetadata;
+import org.booklore.model.dto.Book;
+import org.booklore.model.dto.BookFile;
+import org.booklore.model.dto.BookMetadata;
+import org.booklore.model.dto.LibraryPath;
+import org.booklore.model.entity.AuthorEntity;
+import org.booklore.model.entity.BookEntity;
+import org.booklore.model.entity.BookFileEntity;
+import org.booklore.model.entity.BookMetadataEntity;
+import org.booklore.model.entity.CategoryEntity;
+import org.booklore.model.entity.LibraryEntity;
+import org.booklore.model.entity.LibraryPathEntity;
+import org.booklore.model.entity.MoodEntity;
+import org.booklore.model.entity.TagEntity;
 import org.booklore.model.enums.BookFileType;
 import org.mapstruct.AfterMapping;
 import org.mapstruct.Mapper;
@@ -251,7 +263,7 @@ public interface BookMapperV2 {
                     firstAudiobook = bf;
                 }
             } else {
-                if (supplementary == null) supplementary = new ArrayList<>();
+                if (supplementary == null) {supplementary = new ArrayList<>();}
                 supplementary.add(toBookFile(bf));
             }
         }

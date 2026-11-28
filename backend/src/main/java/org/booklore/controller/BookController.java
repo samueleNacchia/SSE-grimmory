@@ -55,7 +55,17 @@ import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.validation.annotation.Validated;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PatchMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestHeader;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.mvc.method.annotation.StreamingResponseBody;
 import tools.jackson.databind.ObjectMapper;
 
@@ -111,7 +121,8 @@ public class BookController {
         return new CachedJsonResponse(jsonBytes, gzipBytes, eTag);
     }
 
-    @Operation(summary = "Get all books", description = "Retrieve a list of all books. Optionally include descriptions.")
+    @Operation(summary = "Get all books",
+               description = "Retrieve a list of all books. Optionally include descriptions.")
     @ApiResponse(responseCode = "200", description = "List of books returned successfully")
     @GetMapping(produces = MediaType.APPLICATION_JSON_VALUE)
     public ResponseEntity<byte[]> getBooks(
@@ -120,13 +131,17 @@ public class BookController {
             @Parameter(description = "Remove other metadata fields from the response")
             @RequestParam(required = false, defaultValue = "true") boolean stripForListView,
             @RequestHeader(value = HttpHeaders.IF_NONE_MATCH, required = false) String ifNoneMatch,
-            @RequestHeader(value = HttpHeaders.ACCEPT_ENCODING, required = false) String acceptEncoding) throws Exception {
+            @RequestHeader(value = HttpHeaders.ACCEPT_ENCODING, required = false) String acceptEncoding)
+                throws Exception {
 
         Long userId = authenticationService.getAuthenticatedUser().getId();
         String cacheKey = booksJsonCacheKey(userId, withDescription, stripForListView);
 
         Cache jsonCache = cacheManager.getCache(CacheConfig.BOOKS_LIST_VIEW_JSON_CACHE);
-        CachedJsonResponse cached = jsonCache != null ? jsonCache.get(cacheKey, CachedJsonResponse.class) : null;
+        CachedJsonResponse cached;
+        if (jsonCache != null) {
+            cached = jsonCache.get(cacheKey, CachedJsonResponse.class);
+        } else {cached = null;}
 
         if (cached == null) {
             List<Book> books = bookService.getBookDTOs(withDescription, stripForListView);
@@ -164,14 +179,19 @@ public class BookController {
                 .body(cached.plainBody());
     }
 
-    @Operation(summary = "Get books (paginated)", description = "Retrieve a page of books. Supports cursor pagination plus sort, facet, facet_logic, and query parameters; with none of these the legacy page/size behavior is preserved.")
+    @Operation(summary = "Get books (paginated)",
+               description = "Retrieve a page of books. " +
+                       "Supports cursor pagination plus sort, facet, facet_logic, and query parameters; " +
+                       "with none of these the legacy page/size behavior is preserved.")
     @ApiResponse(responseCode = "200", description = "Page of books returned successfully")
     @GetMapping("/page")
     public ResponseEntity<BrowsePage<Book>> getBooksPaged(
             @Parameter(hidden = true) Pageable pageable,
-            @Parameter(description = "Comma-separated sort keys; prefix a key with '-' for descending (e.g. seriesName,-seriesNumber)")
+            @Parameter(description = "Comma-separated sort keys; " +
+                    "prefix a key with '-' for descending (e.g. seriesName,-seriesNumber)")
             @RequestParam(required = false) String sort,
-            @Parameter(description = "Facet selection in key:value form; repeatable (e.g. facet=genre:Horror&facet=read_status:READ)")
+            @Parameter(description = "Facet selection in key:value form; " +
+                    "repeatable (e.g. facet=genre:Horror&facet=read_status:READ)")
             @RequestParam(required = false) List<String> facet,
             @Parameter(description = "How facet values combine within a group: and, or, or not")
             @RequestParam(name = "facet_logic", required = false) String facetLogic,
@@ -186,7 +206,10 @@ public class BookController {
         return ResponseEntity.ok(bookBrowseService.wrapLegacy(bookService.getBookDTOsPaged(pageable), pageable));
     }
 
-    @Operation(summary = "Get book facets", description = "Available facet values and counts for the current user, scoped by the same facet, facet_logic, and query parameters as the page endpoint. Each facet omits its own selections from its counts.")
+    @Operation(summary = "Get book facets",
+            description = "Available facet values and counts for the current user, " +
+                    "scoped by the same facet, facet_logic, and query parameters as the page endpoint. " +
+                    "Each facet omits its own selections from its counts.")
     @ApiResponse(responseCode = "200", description = "Facet groups returned successfully")
     @GetMapping("/facets")
     public ResponseEntity<FacetGroupsResponse> getBookFacets(
@@ -199,7 +222,9 @@ public class BookController {
         return ResponseEntity.ok(bookFacetService.getFacets(facet, facetLogic, query));
     }
 
-    @Operation(summary = "Get matching book ids", description = "Returns every book id matching the given sort, facet, facet_logic, and query parameters, in sort order. For select-all over the current filters.")
+    @Operation(summary = "Get matching book ids",
+            description = "Returns every book id matching the given sort, facet, facet_logic, " +
+                    "and query parameters, in sort order. For select-all over the current filters.")
     @ApiResponse(responseCode = "200", description = "Matching book ids returned successfully")
     @GetMapping("/ids")
     public ResponseEntity<List<Long>> getBookIds(
@@ -223,11 +248,14 @@ public class BookController {
     @CheckBookAccess(bookIdParam = "bookId")
     public ResponseEntity<Book> getBook(
             @Parameter(description = "ID of the book to retrieve") @PathVariable long bookId,
-            @Parameter(description = "Include book description in the response") @RequestParam(required = false, defaultValue = "false") boolean withDescription) {
+            @Parameter(description = "Include book description in the response")
+            @RequestParam(required = false, defaultValue = "false") boolean withDescription) {
         return ResponseEntity.ok(bookService.getBook(bookId, withDescription));
     }
 
-    @Operation(summary = "Create a physical book", description = "Create a physical book without digital files. Requires library management permission or admin.")
+    @Operation(summary = "Create a physical book",
+            description = "Create a physical book without digital files. " +
+                    "Requires library management permission or admin.")
     @ApiResponses({
             @ApiResponse(responseCode = "201", description = "Physical book created successfully"),
             @ApiResponse(responseCode = "400", description = "Invalid request"),
@@ -237,11 +265,13 @@ public class BookController {
     @PostMapping("/physical")
     @PreAuthorize("@securityUtil.canManageLibrary() or @securityUtil.isAdmin()")
     public ResponseEntity<Book> createPhysicalBook(
-            @Parameter(description = "Physical book creation request") @RequestBody @Valid CreatePhysicalBookRequest request) {
+            @Parameter(description = "Physical book creation request")
+            @RequestBody @Valid CreatePhysicalBookRequest request) {
         return ResponseEntity.status(201).body(physicalBookService.createPhysicalBook(request));
     }
 
-    @Operation(summary = "Delete books", description = "Delete one or more books by their IDs. Requires admin or delete permission.")
+    @Operation(summary = "Delete books",
+            description = "Delete one or more books by their IDs. Requires admin or delete permission.")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Books deleted successfully"),
             @ApiResponse(responseCode = "403", description = "Forbidden")
@@ -253,12 +283,14 @@ public class BookController {
         return bookService.deleteBooks(ids);
     }
 
-    @Operation(summary = "Get books by IDs", description = "Retrieve multiple books by their IDs. Optionally include descriptions.")
+    @Operation(summary = "Get books by IDs",
+            description = "Retrieve multiple books by their IDs. Optionally include descriptions.")
     @ApiResponse(responseCode = "200", description = "Books returned successfully")
     @GetMapping("/batch")
     public ResponseEntity<List<Book>> getBooksByIds(
             @Parameter(description = "Set of book IDs to retrieve") @RequestParam Set<Long> ids,
-            @Parameter(description = "Include book descriptions in the response") @RequestParam(required = false, defaultValue = "false") boolean withDescription) {
+            @Parameter(description = "Include book descriptions in the response")
+            @RequestParam(required = false, defaultValue = "false") boolean withDescription) {
         return ResponseEntity.ok(bookService.getBooksByIds(ids, withDescription));
     }
 
@@ -280,7 +312,9 @@ public class BookController {
         return ResponseEntity.ok(bookMetadataService.getFileMetadata(bookId));
     }
 
-    @Operation(summary = "Get book content", description = "Retrieve the binary content of a book for reading. Supports HTTP Range requests for partial content streaming.")
+    @Operation(summary = "Get book content",
+            description = "Retrieve the binary content of a book for reading. " +
+                    "Supports HTTP Range requests for partial content streaming.")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Full book content returned"),
             @ApiResponse(responseCode = "206", description = "Partial content returned for Range request")
@@ -289,11 +323,14 @@ public class BookController {
     @CheckBookAccess(bookIdParam = "bookId")
     public ResponseEntity<Resource> getBookContent(
             @Parameter(description = "ID of the book") @PathVariable long bookId,
-            @Parameter(description = "Optional book type for alternative format (e.g., EPUB, PDF, MOBI)") @RequestParam(required = false) String bookType) {
+            @Parameter(description = "Optional book type for alternative format (e.g., EPUB, PDF, MOBI)")
+            @RequestParam(required = false) String bookType) {
         return bookService.getBookContent(bookId, bookType);
     }
 
-    @Operation(summary = "Replace book content", description = "Overwrite the primary PDF file for a book with the uploaded content. Used by the document viewer to persist annotation changes.")
+    @Operation(summary = "Replace book content",
+            description = "Overwrite the primary PDF file for a book with the uploaded content. " +
+                    "Used by the document viewer to persist annotation changes.")
     @ApiResponses({
             @ApiResponse(responseCode = "204", description = "Book content replaced successfully"),
             @ApiResponse(responseCode = "404", description = "Book not found")
@@ -303,13 +340,15 @@ public class BookController {
     @CheckBookAccess(bookIdParam = "bookId")
     public ResponseEntity<Void> replaceBookContent(
             @Parameter(description = "ID of the book") @PathVariable long bookId,
-            @Parameter(description = "Optional book type for alternative format") @RequestParam(required = false) String bookType,
+            @Parameter(description = "Optional book type for alternative format")
+            @RequestParam(required = false) String bookType,
             HttpServletRequest request) throws IOException {
         bookService.replaceBookContent(bookId, bookType, request.getInputStream());
         return ResponseEntity.noContent().build();
     }
 
-    @Operation(summary = "Download book", description = "Download the book file. Requires download permission or admin.")
+    @Operation(summary = "Download book",
+            description = "Download the book file. Requires download permission or admin.")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Book downloaded successfully"),
             @ApiResponse(responseCode = "403", description = "Forbidden")
@@ -317,11 +356,14 @@ public class BookController {
     @GetMapping("/{bookId}/download")
     @PreAuthorize("@securityUtil.canDownload() or @securityUtil.isAdmin()")
     @CheckBookAccess(bookIdParam = "bookId")
-    public ResponseEntity<StreamingResponseBody> downloadBook(@Parameter(description = "ID of the book to download") @PathVariable("bookId") Long bookId) {
+    public ResponseEntity<StreamingResponseBody> downloadBook(@Parameter(description = "ID of the book to download")
+                                                                  @PathVariable("bookId") Long bookId) {
         return bookService.downloadBook(bookId);
     }
 
-    @Operation(summary = "Download all book files", description = "Download all files for a book as a ZIP archive. For single-file books, downloads the file directly. Requires download permission or admin.")
+    @Operation(summary = "Download all book files",
+            description = "Download all files for a book as a ZIP archive. " +
+                    "For single-file books, downloads the file directly. Requires download permission or admin.")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Files downloaded successfully"),
             @ApiResponse(responseCode = "403", description = "Forbidden"),
@@ -350,7 +392,8 @@ public class BookController {
     @PutMapping("/{bookId}/viewer-setting")
     @CheckBookAccess(bookIdParam = "bookId")
     public ResponseEntity<Void> updateBookViewerSettings(
-            @Parameter(description = "Viewer settings to update") @RequestBody @Valid BookViewerSettings bookViewerSettings,
+            @Parameter(description = "Viewer settings to update")
+            @RequestBody @Valid BookViewerSettings bookViewerSettings,
             @Parameter(description = "ID of the book") @PathVariable long bookId) {
         bookService.updateBookViewerSetting(bookId, bookViewerSettings);
         return ResponseEntity.noContent().build();
@@ -360,8 +403,10 @@ public class BookController {
     @ApiResponse(responseCode = "200", description = "Books assigned/unassigned to shelves successfully")
     @PostMapping("/shelves")
     public ResponseEntity<List<Book>> addBookToShelf(
-            @Parameter(description = "Shelves assignment request") @RequestBody @Valid ShelvesAssignmentRequest request) {
-        List<Book> result = bookService.assignShelvesToBooks(request.getBookIds(), request.getShelvesToAssign(), request.getShelvesToUnassign());
+            @Parameter(description = "Shelves assignment request")
+            @RequestBody @Valid ShelvesAssignmentRequest request) {
+        List<Book> result = bookService.assignShelvesToBooks(request.getBookIds(),
+                request.getShelvesToAssign(), request.getShelvesToUnassign());
         BookCacheEvictionListener.evictBooksListView();
         return ResponseEntity.ok(result);
     }
@@ -382,7 +427,8 @@ public class BookController {
     @CheckBookAccess(bookIdParam = "id")
     public ResponseEntity<List<BookRecommendation>> getRecommendations(
             @Parameter(description = "ID of the book for recommendations") @PathVariable Long id,
-            @Parameter(description = "Maximum number of recommendations to return (max 25)") @RequestParam(defaultValue = "25") @Max(25) @Min(1) int limit) {
+            @Parameter(description = "Maximum number of recommendations to return (max 25)")
+            @RequestParam(defaultValue = "25") @Max(25) @Min(1) int limit) {
         return ResponseEntity.ok(bookRecommendationService.getRecommendations(id, limit));
     }
 
@@ -402,7 +448,8 @@ public class BookController {
     })
     @PostMapping("/reset-progress")
     public ResponseEntity<List<BookStatusUpdateResponse>> resetProgress(
-            @Parameter(description = "List of book IDs to reset progress for") @RequestBody @Size(max = 500) List<Long> bookIds,
+            @Parameter(description = "List of book IDs to reset progress for")
+            @RequestBody @Size(max = 500) List<Long> bookIds,
             @Parameter(description = "Type of progress reset") @RequestParam ResetProgressType type) {
         if (bookIds == null || bookIds.isEmpty()) {
             throw ApiError.GENERIC_BAD_REQUEST.createException("No book IDs provided");
@@ -416,8 +463,10 @@ public class BookController {
     @ApiResponse(responseCode = "200", description = "Personal rating updated successfully")
     @PutMapping("/personal-rating")
     public ResponseEntity<List<PersonalRatingUpdateResponse>> updatePersonalRating(
-            @Parameter(description = "Personal rating update request") @RequestBody @Valid PersonalRatingUpdateRequest request) {
-        List<PersonalRatingUpdateResponse> result = bookUpdateService.updatePersonalRating(request.ids(), request.rating());
+            @Parameter(description = "Personal rating update request")
+            @RequestBody @Valid PersonalRatingUpdateRequest request) {
+        List<PersonalRatingUpdateResponse> result =
+                bookUpdateService.updatePersonalRating(request.ids(), request.rating());
         BookCacheEvictionListener.evictBooksListView();
         return ResponseEntity.ok(result);
     }
@@ -429,7 +478,8 @@ public class BookController {
     })
     @PostMapping("/reset-personal-rating")
     public ResponseEntity<List<PersonalRatingUpdateResponse>> resetPersonalRating(
-            @Parameter(description = "List of book IDs to reset personal rating for") @RequestBody @Size(max = 500) List<Long> bookIds) {
+            @Parameter(description = "List of book IDs to reset personal rating for")
+            @RequestBody @Size(max = 500) List<Long> bookIds) {
         if (bookIds == null || bookIds.isEmpty()) {
             throw ApiError.GENERIC_BAD_REQUEST.createException("No book IDs provided");
         }
@@ -438,12 +488,14 @@ public class BookController {
         return ResponseEntity.ok(updatedBooks);
     }
 
-    @Operation(summary = "Find duplicate books", description = "Detect potential duplicate books in a library using configurable matching strategies.")
+    @Operation(summary = "Find duplicate books",
+            description = "Detect potential duplicate books in a library using configurable matching strategies.")
     @ApiResponse(responseCode = "200", description = "Duplicate groups returned successfully")
     @PostMapping("/duplicates")
     @PreAuthorize("@securityUtil.canManageLibrary() or @securityUtil.isAdmin()")
     public ResponseEntity<List<DuplicateGroup>> findDuplicates(
-            @Parameter(description = "Duplicate detection configuration") @RequestBody @Valid DuplicateDetectionRequest request) {
+            @Parameter(description = "Duplicate detection configuration")
+            @RequestBody @Valid DuplicateDetectionRequest request) {
         return ResponseEntity.ok(duplicateDetectionService.findDuplicates(request));
     }
 
@@ -461,10 +513,12 @@ public class BookController {
         return ResponseEntity.ok(physicalBookService.togglePhysicalFlag(bookId, physical));
     }
 
-    @Operation(summary = "Attach book files", description = "Attach book files from single-file source books to a target book as alternative formats.")
+    @Operation(summary = "Attach book files",
+            description = "Attach book files from single-file source books to a target book as alternative formats.")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Book files attached successfully"),
-            @ApiResponse(responseCode = "400", description = "Invalid request - books must be in same library, sources must have exactly one file each"),
+            @ApiResponse(responseCode = "400", description = "Invalid request - books must be in same library, " +
+                    "                                           sources must have exactly one file each"),
             @ApiResponse(responseCode = "403", description = "Forbidden - requires library management permission"),
             @ApiResponse(responseCode = "404", description = "Book not found")
     })
@@ -472,7 +526,9 @@ public class BookController {
     @PreAuthorize("@securityUtil.canManageLibrary() or @securityUtil.isAdmin()")
     public ResponseEntity<AttachBookFileResponse> attachBookFiles(
             @Parameter(description = "ID of the target book to attach the files to") @PathVariable Long targetBookId,
-            @Parameter(description = "Request containing source book IDs and delete option") @RequestBody @Valid AttachBookFileRequest request) {
-        return ResponseEntity.ok(bookFileAttachmentService.attachBookFiles(targetBookId, request.getSourceBookIds(), request.isMoveFiles()));
+            @Parameter(description = "Request containing source book IDs and delete option")
+            @RequestBody @Valid AttachBookFileRequest request) {
+        return ResponseEntity.ok(bookFileAttachmentService.attachBookFiles(targetBookId,
+                request.getSourceBookIds(), request.isMoveFiles()));
     }
 }

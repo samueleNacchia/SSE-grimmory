@@ -7,14 +7,32 @@ import org.booklore.config.security.service.AuthenticationService;
 import org.booklore.config.BookCacheEvictionListener;
 import org.booklore.exception.ApiError;
 import org.booklore.mapper.BookMapper;
-import org.booklore.model.dto.*;
+import org.booklore.model.dto.Book;
+import org.booklore.model.dto.BookLoreUser;
+import org.booklore.model.dto.BookViewerSettings;
+import org.booklore.model.dto.CbxViewerPreferences;
+import org.booklore.model.dto.EbookViewerPreferences;
+import org.booklore.model.dto.Library;
+import org.booklore.model.dto.NewPdfViewerPreferences;
+import org.booklore.model.dto.PdfViewerPreferences;
+import org.booklore.model.dto.Shelf;
 import org.booklore.model.dto.request.ReadProgressRequest;
 import org.booklore.model.dto.response.BookDeletionResponse;
 import org.booklore.model.dto.response.BookStatusUpdateResponse;
-import org.booklore.model.entity.*;
+import org.booklore.model.entity.BookEntity;
+import org.booklore.model.entity.BookFileEntity;
+import org.booklore.model.entity.LibraryPathEntity;
+import org.booklore.model.entity.UserBookFileProgressEntity;
+import org.booklore.model.entity.UserBookProgressEntity;
 import org.booklore.model.enums.AuditAction;
 import org.booklore.model.enums.BookFileType;
-import org.booklore.repository.*;
+import org.booklore.repository.BookFileRepository;
+import org.booklore.repository.BookRepository;
+import org.booklore.repository.CbxViewerPreferencesRepository;
+import org.booklore.repository.EbookViewerPreferenceRepository;
+import org.booklore.repository.NewPdfViewerPreferencesRepository;
+import org.booklore.repository.PdfViewerPreferencesRepository;
+import org.booklore.repository.UserBookProgressRepository;
 import org.booklore.service.FileStreamingService;
 import org.booklore.service.audit.AuditService;
 import org.booklore.service.metadata.sidecar.SidecarMetadataWriter;
@@ -28,7 +46,11 @@ import org.springframework.core.io.Resource;
 import org.springframework.core.io.UrlResource;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
-import org.springframework.http.*;
+import org.springframework.http.CacheControl;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
+import org.springframework.http.MediaTypeFactory;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.servlet.mvc.method.annotation.StreamingResponseBody;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -41,7 +63,14 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardCopyOption;
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 @Slf4j
@@ -209,7 +238,7 @@ public class BookService {
 
         return bookEntities.stream().map(bookEntity -> {
             Book book = bookMapper.toBook(bookEntity);
-            if (!withDescription) book.getMetadata().setDescription(null);
+            if (!withDescription) {book.getMetadata().setDescription(null);}
             readingProgressService.enrichBookWithProgress(
                     book,
                     progressMap.get(bookEntity.getId()),

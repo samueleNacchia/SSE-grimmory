@@ -1,7 +1,12 @@
 package org.booklore.mapper;
 
 import org.booklore.model.dto.ComicMetadata;
-import org.booklore.model.entity.*;
+import org.booklore.model.entity.ComicCharacterEntity;
+import org.booklore.model.entity.ComicCreatorEntity;
+import org.booklore.model.entity.ComicCreatorMappingEntity;
+import org.booklore.model.entity.ComicLocationEntity;
+import org.booklore.model.entity.ComicMetadataEntity;
+import org.booklore.model.entity.ComicTeamEntity;
 import org.booklore.model.enums.ComicCreatorRole;
 import org.mapstruct.AfterMapping;
 import org.mapstruct.BeanMapping;
@@ -103,11 +108,12 @@ public interface ComicMetadataMapper {
             ComicCreatorRole mappingRole = m.getRole();
             ComicCreatorEntity creator = m.getCreator();
             if (mappingRole == role && creator != null) {
-                if (result == null) result = new HashSet<>();
+                if (result == null) {result = new HashSet<>();}
                 result.add(creator.getName());
             }
         }
-        return result != null ? result : Collections.emptySet();
+        if (result != null) return result;
+        return Collections.emptySet();
     }
 
     @AfterMapping
@@ -137,27 +143,27 @@ public interface ComicMetadataMapper {
             String name = creator.getName();
             switch (role) {
                 case PENCILLER -> {
-                    if (pencillers == null) pencillers = new HashSet<>();
+                    if (pencillers == null) {pencillers = new HashSet<>();}
                     pencillers.add(name);
                 }
                 case INKER -> {
-                    if (inkers == null) inkers = new HashSet<>();
+                    if (inkers == null) {inkers = new HashSet<>();}
                     inkers.add(name);
                 }
                 case COLORIST -> {
-                    if (colorists == null) colorists = new HashSet<>();
+                    if (colorists == null) {colorists = new HashSet<>();}
                     colorists.add(name);
                 }
                 case LETTERER -> {
-                    if (letterers == null) letterers = new HashSet<>();
+                    if (letterers == null) {letterers = new HashSet<>();}
                     letterers.add(name);
                 }
                 case COVER_ARTIST -> {
-                    if (coverArtists == null) coverArtists = new HashSet<>();
+                    if (coverArtists == null) {coverArtists = new HashSet<>();}
                     coverArtists.add(name);
                 }
                 case EDITOR -> {
-                    if (editors == null) editors = new HashSet<>();
+                    if (editors == null) {editors = new HashSet<>();}
                     editors.add(name);
                 }
             }

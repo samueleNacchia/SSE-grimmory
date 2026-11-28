@@ -113,9 +113,10 @@ public class BookQueryService {
 
     private Specification<BookEntity> visibleBooks(Collection<Long> libraryIds, Long userId) {
         Specification<BookEntity> inLibraries = (root, query, cb) ->
-                libraryIds == null || libraryIds.isEmpty()
-                        ? cb.disjunction()
-                        : root.get("library").get("id").in(libraryIds);
+        {
+            if (libraryIds == null || libraryIds.isEmpty()) return cb.disjunction();
+            return root.get("library").get("id").in(libraryIds);
+        };
         return AppBookSpecification.notDeleted()
                 .and(inLibraries)
                 .and(ContentRestrictionSpecification.from(restrictionRepository.findByUserId(userId)));
