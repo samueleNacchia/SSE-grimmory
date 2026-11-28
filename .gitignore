@@ -67,3 +67,5 @@ deploy/compose/config/*
 deploy/compose/books/*
 sse-jmeter/results
 !summary_analysis.csv
+
+/backend/.sonar
