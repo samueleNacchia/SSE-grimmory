@@ -42,12 +42,12 @@ public class BookQueryService {
             cacheNames = CacheConfig.BOOKS_LIST_VIEW_CACHE,
             key = "'ALL_' + #includeDescription + '_' + #stripForListView"
     )
-    public List<Book> getAllBooks(boolean includeDescription, boolean stripForListView) {
-        List<BookEntity> books;
+    public List<Book> getAllBooks(final boolean includeDescription, final boolean stripForListView) {
+        final List<BookEntity> books;
         if (stripForListView) {
             books = bookRepository.findAllForListViewBase();
             if (!books.isEmpty()) {
-                List<Long> ids = books.stream().map(BookEntity::getId).toList();
+                final List<Long> ids = books.stream().map(BookEntity::getId).toList();
                 bookRepository.fetchMetadataCollectionsByBookIds(ids);
             }
         } else {
@@ -60,12 +60,12 @@ public class BookQueryService {
             cacheNames = CacheConfig.BOOKS_LIST_VIEW_CACHE,
             key = "'LIBS_' + #libraryIds.hashCode() + '_' + #userId + '_' + #includeDescription + '_' + #StripForListView"
     )
-    public List<Book> getAllBooksByLibraryIds(Set<Long> libraryIds, boolean includeDescription, boolean StripForListView, Long userId) {
+    public List<Book> getAllBooksByLibraryIds(final Set<Long> libraryIds, final boolean includeDescription, final boolean StripForListView, final Long userId) {
         List<BookEntity> books;
         if (StripForListView) {
             books = bookRepository.findAllForListViewBaseByLibraryIds(libraryIds);
             if (!books.isEmpty()) {
-                List<Long> ids = books.stream().map(BookEntity::getId).toList();
+                final List<Long> ids = books.stream().map(BookEntity::getId).toList();
                 bookRepository.fetchMetadataCollectionsByBookIds(ids);
             }
         } else {
@@ -75,16 +75,16 @@ public class BookQueryService {
         return mapBooksToDto(books, includeDescription, userId, StripForListView);
     }
 
-    public Page<Book> getAllBooksPaged(Pageable pageable) {
-        Page<BookEntity> page = bookRepository.findAllWithMetadataPage(pageable);
+    public Page<Book> getAllBooksPaged(final Pageable pageable) {
+        final Page<BookEntity> page = bookRepository.findAllWithMetadataPage(pageable);
         return page.map(book -> mapBookToDto(book, false, null, true));
     }
 
-    public Page<Book> getAllBooksByLibraryIdsPaged(Collection<Long> libraryIds, Long userId, Pageable pageable) {
+    public Page<Book> getAllBooksByLibraryIdsPaged(final Collection<Long> libraryIds, final Long userId, final Pageable pageable) {
         return findBooksPaged(visibleBooks(libraryIds, userId), pageable, userId);
     }
 
-    private static Specification<BookEntity> distinct(Specification<BookEntity> filter) {
+    private static Specification<BookEntity> distinct(final Specification<BookEntity> filter) {
         return (root, query, cb) -> {
             // We need to query distinct because otherwise the `JOIN` + `LIMIT` cause the page sizes to be wrong.
             //
@@ -97,13 +97,13 @@ public class BookQueryService {
         };
     }
 
-    public Page<Book> findBooksPaged(Specification<BookEntity> spec, Pageable pageable, Long userId) {
-        Page<BookEntity> page = bookRepository.findAll(distinct(spec), pageable);
-        Map<Long, BookEntity> booksById = bookRepository
+    public Page<Book> findBooksPaged(final Specification<BookEntity> spec, final Pageable pageable, final Long userId) {
+        final Page<BookEntity> page = bookRepository.findAll(distinct(spec), pageable);
+        final Map<Long, BookEntity> booksById = bookRepository
                 .findAllWithMetadataByIds(page.getContent().stream().map(BookEntity::getId).collect(Collectors.toSet()))
                 .stream()
                 .collect(Collectors.toMap(BookEntity::getId, book -> book));
-        List<Book> dtos = page.getContent().stream()
+        final List<Book> dtos = page.getContent().stream()
                 .map(book -> booksById.get(book.getId()))
                 .filter(Objects::nonNull)
                 .map(book -> mapBookToDto(book, false, userId, true))
@@ -111,8 +111,8 @@ public class BookQueryService {
         return new PageImpl<>(dtos, pageable, page.getTotalElements());
     }
 
-    private Specification<BookEntity> visibleBooks(Collection<Long> libraryIds, Long userId) {
-        Specification<BookEntity> inLibraries = (root, query, cb) ->
+    private Specification<BookEntity> visibleBooks(final Collection<Long> libraryIds, final Long userId) {
+        final Specification<BookEntity> inLibraries = (root, query, cb) ->
         {
             if (libraryIds == null || libraryIds.isEmpty()) return cb.disjunction();
             return root.get("library").get("id").in(libraryIds);
@@ -122,9 +122,9 @@ public class BookQueryService {
                 .and(ContentRestrictionSpecification.from(restrictionRepository.findByUserId(userId)));
     }
 
-    public List<BookEntity> getAllFullBookEntitiesBatch(Pageable pageable) {
-        List<BookEntity> books = bookRepository.findAllFullBooksBatch(pageable);
-        for (BookEntity book : books) {
+    public List<BookEntity> getAllFullBookEntitiesBatch(final Pageable pageable) {
+        final List<BookEntity> books = bookRepository.findAllFullBooksBatch(pageable);
+        for (final BookEntity book : books) {
             if (book.getMetadata() != null) {
                 Hibernate.initialize(book.getMetadata().getAuthors());
                 Hibernate.initialize(book.getMetadata().getCategories());
@@ -137,11 +137,11 @@ public class BookQueryService {
         return bookRepository.countNonDeleted();
     }
 
-    public List<BookEntity> findAllWithMetadataByIds(Set<Long> bookIds) {
+    public List<BookEntity> findAllWithMetadataByIds(final Set<Long> bookIds) {
         return bookRepository.findAllWithMetadataByIds(bookIds);
     }
 
-    public List<Book> mapEntitiesToDto(List<BookEntity> entities, boolean includeDescription, Long userId) {
+    public List<Book> mapEntitiesToDto(final List<BookEntity> entities, final boolean includeDescription, final Long userId) {
         return mapBooksToDto(entities, includeDescription, userId, !includeDescription);
     }
 
@@ -154,32 +154,31 @@ public class BookQueryService {
     }
 
     @Transactional
-    public void saveAll(List<BookEntity> books) {
+    public void saveAll(final List<BookEntity> books) {
         bookRepository.saveAll(books);
     }
 
     @Transactional
-    public void compareAndSaveEmbeddings(Map<Long, String> embeddingJsonByBookId) {
-        List<BookEntity> books = bookRepository.findAllWithMetadataByIds(new HashSet<>(embeddingJsonByBookId.keySet()));
-        for (BookEntity book : books) {
-            String embeddingJson = embeddingJsonByBookId.get(book.getId());
+    public void compareAndSaveEmbeddings(final Map<Long, String> embeddingJsonByBookId) {
+        final List<BookEntity> books = bookRepository.findAllWithMetadataByIds(new HashSet<>(embeddingJsonByBookId.keySet()));
+        for (final BookEntity book : books) {
+            final String embeddingJson = embeddingJsonByBookId.get(book.getId());
             if (embeddingJson != null && book.getMetadata() != null && !Objects.equals(book.getMetadata().getEmbeddingVector(), embeddingJson)) {
-                    book.getMetadata().setEmbeddingVector(embeddingJson);
-                    book.getMetadata().setEmbeddingUpdatedAt(Instant.now());
-                }
-
+                book.getMetadata().setEmbeddingVector(embeddingJson);
+                book.getMetadata().setEmbeddingUpdatedAt(Instant.now());
+            }
         }
     }
 
     @Transactional
-    public void saveRecommendationsInBatches(Map<Long, Set<BookRecommendationLite>> recommendations, int batchSize) {
-        List<Long> bookIds = new ArrayList<>(recommendations.keySet());
-        int bookIdsSize = bookIds.size();
+    public void saveRecommendationsInBatches(final Map<Long, Set<BookRecommendationLite>> recommendations, final int batchSize) {
+        final List<Long> bookIds = new ArrayList<>(recommendations.keySet());
+        final int bookIdsSize = bookIds.size();
         for (int i = 0; i < bookIdsSize; i += batchSize) {
-            List<Long> batchIds = bookIds.subList(i, Math.min(i + batchSize, bookIds.size()));
-            List<BookEntity> batch = bookRepository.findAllById(batchIds);
-            for (BookEntity book : batch) {
-                Set<BookRecommendationLite> recs = recommendations.get(book.getId());
+            final List<Long> batchIds = bookIds.subList(i, Math.min(i + batchSize, bookIds.size()));
+            final List<BookEntity> batch = bookRepository.findAllById(batchIds);
+            for (final BookEntity book : batch) {
+                final Set<BookRecommendationLite> recs = recommendations.get(book.getId());
                 if (recs != null) {
                     book.setSimilarBooksJson(recs);
                 }
@@ -188,19 +187,19 @@ public class BookQueryService {
         }
     }
 
-    private List<Book> mapBooksToDto(List<BookEntity> books, boolean includeDescription, Long userId, boolean stripForListView) {
-        int size = books.size();
-        List<Book> result = new ArrayList<>(size);
+    private List<Book> mapBooksToDto(final List<BookEntity> books, final boolean includeDescription, final Long userId, final boolean stripForListView) {
+        final int size = books.size();
+        final List<Book> result = new ArrayList<>(size);
         for (int i = 0; i < size; i++) {
             result.add(mapBookToDto(books.get(i), includeDescription, userId, stripForListView));
         }
         return result;
     }
 
-    private Book mapBookToDto(BookEntity bookEntity, boolean includeDescription, Long userId, boolean stripForListView) {
+    private Book mapBookToDto(final BookEntity bookEntity, final boolean includeDescription, final Long userId, final boolean stripForListView) {
         if (stripForListView) {
-            Book dto = bookMapperV2.toListViewDTO(bookEntity, true);
-            BookMetadataEntity me = bookEntity.getMetadata();
+            final Book dto = bookMapperV2.toListViewDTO(bookEntity, true);
+            final BookMetadataEntity me = bookEntity.getMetadata();
             if (dto.getMetadata() != null && me != null) {
                 if (includeDescription) {
                     dto.getMetadata().setDescription(me.getDescription());
@@ -210,7 +209,7 @@ public class BookQueryService {
             return dto;
         }
 
-        Book dto = bookMapperV2.toDTO(bookEntity, false);
+        final Book dto = bookMapperV2.toDTO(bookEntity, false);
 
         if (includeDescription && dto.getMetadata() != null && bookEntity.getMetadata() != null) {
             dto.getMetadata().setDescription(bookEntity.getMetadata().getDescription());
@@ -223,7 +222,7 @@ public class BookQueryService {
         return dto;
     }
 
-    static boolean computeAllMetadataLockedFromEntity(BookMetadataEntity m) {
+    static boolean computeAllMetadataLockedFromEntity(final BookMetadataEntity m) {
         return Boolean.TRUE.equals(m.getTitleLocked())
                 && Boolean.TRUE.equals(m.getSubtitleLocked())
                 && Boolean.TRUE.equals(m.getPublisherLocked())
@@ -272,10 +271,10 @@ public class BookQueryService {
                 && Boolean.TRUE.equals(m.getContentRatingLocked());
     }
 
-    private static void stripFieldsForListView(Book dto) {
+    private static void stripFieldsForListView(final Book dto) {
         dto.setLibraryPath(null);
 
-        BookMetadata m = dto.getMetadata();
+        final BookMetadata m = dto.getMetadata();
         if (m != null) {
             // Compute allMetadataLocked before stripping lock flags
             m.setAllMetadataLocked(computeAllMetadataLocked(m));
@@ -374,7 +373,7 @@ public class BookQueryService {
             if (m.getCategories() != null && m.getCategories().isEmpty()) m.setCategories(null);
 
             // Strip ComicMetadata fields
-            ComicMetadata cm = m.getComicMetadata();
+            final ComicMetadata cm = m.getComicMetadata();
             if (cm != null) {
                 // Strip comic lock flags
                 cm.setIssueNumberLocked(null);
@@ -425,8 +424,8 @@ public class BookQueryService {
         if (dto.getSupplementaryFiles() != null && dto.getSupplementaryFiles().isEmpty()) dto.setSupplementaryFiles(null);
     }
 
-    private static boolean computeAllMetadataLocked(BookMetadata m) {
-        Boolean[] bookLocks = {
+    private static boolean computeAllMetadataLocked(final BookMetadata m) {
+        final Boolean[] bookLocks = {
                 m.getTitleLocked(), m.getSubtitleLocked(), m.getPublisherLocked(),
                 m.getPublishedDateLocked(), m.getDescriptionLocked(), m.getSeriesNameLocked(),
                 m.getSeriesNumberLocked(), m.getSeriesTotalLocked(), m.getIsbn13Locked(),
@@ -448,7 +447,7 @@ public class BookQueryService {
         };
 
         boolean hasAnyLock = false;
-        for (Boolean lock : bookLocks) {
+        for (final Boolean lock : bookLocks) {
             if (Boolean.TRUE.equals(lock)) {
                 hasAnyLock = true;
             } else {

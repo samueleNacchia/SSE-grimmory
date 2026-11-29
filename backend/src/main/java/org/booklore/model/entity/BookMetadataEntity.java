@@ -388,9 +388,9 @@ public class BookMetadataEntity {
         this.narrator = trimOrNull(this.narrator);
     }
 
-    private static String trimOrNull(String value) {
+    private static String trimOrNull(final String value) {
         if (value == null) return null;
-        String trimmed = value.trim();
+        final String trimmed = value.trim();
         return trimmed.isEmpty() ? null : trimmed;
     }
 
@@ -449,7 +449,7 @@ public class BookMetadataEntity {
     @Builder.Default
     private Set<BookReviewEntity> reviews = new HashSet<>();
 
-    public void applyLockToAllFields(boolean lock) {
+    public void applyLockToAllFields(final boolean lock) {
         this.titleLocked = lock;
         this.subtitleLocked = lock;
         this.publisherLocked = lock;

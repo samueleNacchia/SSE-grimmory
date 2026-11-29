@@ -32,81 +32,81 @@ public interface ComicMetadataMapper {
     @Mapping(target = "letterers", ignore = true)
     @Mapping(target = "coverArtists", ignore = true)
     @Mapping(target = "editors", ignore = true)
-    ComicMetadata toComicMetadata(ComicMetadataEntity entity);
+    ComicMetadata toComicMetadata(final ComicMetadataEntity entity);
 
     @Named("toListViewComicMetadata")
     @BeanMapping(ignoreByDefault = true)
     @Mapping(target = "characters", source = "characters", qualifiedByName = "charactersToStrings")
     @Mapping(target = "teams", source = "teams", qualifiedByName = "teamsToStrings")
     @Mapping(target = "locations", source = "locations", qualifiedByName = "locationsToStrings")
-    ComicMetadata toListViewComicMetadata(ComicMetadataEntity entity);
+    ComicMetadata toListViewComicMetadata(final ComicMetadataEntity entity);
 
     @Named("charactersToStrings")
-    default Set<String> charactersToStrings(Set<ComicCharacterEntity> characters) {
+    default Set<String> charactersToStrings(final Set<ComicCharacterEntity> characters) {
         if (characters == null || characters.isEmpty()) return Collections.emptySet();
-        Set<String> result = HashSet.newHashSet(characters.size());
-        for (ComicCharacterEntity c : characters) {
+        final Set<String> result = HashSet.newHashSet(characters.size());
+        for (final ComicCharacterEntity c : characters) {
             result.add(c.getName());
         }
         return result;
     }
 
     @Named("teamsToStrings")
-    default Set<String> teamsToStrings(Set<ComicTeamEntity> teams) {
+    default Set<String> teamsToStrings(final Set<ComicTeamEntity> teams) {
         if (teams == null || teams.isEmpty()) return Collections.emptySet();
-        Set<String> result = HashSet.newHashSet(teams.size());
-        for (ComicTeamEntity t : teams) {
+        final Set<String> result = HashSet.newHashSet(teams.size());
+        for (final ComicTeamEntity t : teams) {
             result.add(t.getName());
         }
         return result;
     }
 
     @Named("locationsToStrings")
-    default Set<String> locationsToStrings(Set<ComicLocationEntity> locations) {
+    default Set<String> locationsToStrings(final Set<ComicLocationEntity> locations) {
         if (locations == null || locations.isEmpty()) return Collections.emptySet();
-        Set<String> result = HashSet.newHashSet(locations.size());
-        for (ComicLocationEntity l : locations) {
+        final Set<String> result = HashSet.newHashSet(locations.size());
+        for (final ComicLocationEntity l : locations) {
             result.add(l.getName());
         }
         return result;
     }
 
     @Named("pencillersToStrings")
-    default Set<String> pencillersToStrings(Set<ComicCreatorMappingEntity> mappings) {
+    default Set<String> pencillersToStrings(final Set<ComicCreatorMappingEntity> mappings) {
         return creatorsToStringsByRole(mappings, ComicCreatorRole.PENCILLER);
     }
 
     @Named("inkersToStrings")
-    default Set<String> inkersToStrings(Set<ComicCreatorMappingEntity> mappings) {
+    default Set<String> inkersToStrings(final Set<ComicCreatorMappingEntity> mappings) {
         return creatorsToStringsByRole(mappings, ComicCreatorRole.INKER);
     }
 
     @Named("coloristsToStrings")
-    default Set<String> coloristsToStrings(Set<ComicCreatorMappingEntity> mappings) {
+    default Set<String> coloristsToStrings(final Set<ComicCreatorMappingEntity> mappings) {
         return creatorsToStringsByRole(mappings, ComicCreatorRole.COLORIST);
     }
 
     @Named("letterersToStrings")
-    default Set<String> letterersToStrings(Set<ComicCreatorMappingEntity> mappings) {
+    default Set<String> letterersToStrings(final Set<ComicCreatorMappingEntity> mappings) {
         return creatorsToStringsByRole(mappings, ComicCreatorRole.LETTERER);
     }
 
     @Named("coverArtistsToStrings")
-    default Set<String> coverArtistsToStrings(Set<ComicCreatorMappingEntity> mappings) {
+    default Set<String> coverArtistsToStrings(final Set<ComicCreatorMappingEntity> mappings) {
         return creatorsToStringsByRole(mappings, ComicCreatorRole.COVER_ARTIST);
     }
 
     @Named("editorsToStrings")
-    default Set<String> editorsToStrings(Set<ComicCreatorMappingEntity> mappings) {
+    default Set<String> editorsToStrings(final Set<ComicCreatorMappingEntity> mappings) {
         return creatorsToStringsByRole(mappings, ComicCreatorRole.EDITOR);
     }
 
-    default Set<String> creatorsToStringsByRole(Set<ComicCreatorMappingEntity> mappings, ComicCreatorRole role) {
+    default Set<String> creatorsToStringsByRole(final Set<ComicCreatorMappingEntity> mappings, final ComicCreatorRole role) {
         if (mappings == null || mappings.isEmpty()) return Collections.emptySet();
         Set<String> result = null;
-        for (ComicCreatorMappingEntity m : mappings) {
-            ComicCreatorRole mappingRole = m.getRole();
-            ComicCreatorEntity creator = m.getCreator();
+        for (final ComicCreatorMappingEntity m : mappings) {
+            final ComicCreatorRole mappingRole = m.getRole();
+            final ComicCreatorEntity creator = m.getCreator();
             if (mappingRole == role && creator != null) {
                 if (result == null) {result = new HashSet<>();}
                 result.add(creator.getName());
@@ -117,9 +117,9 @@ public interface ComicMetadataMapper {
     }
 
     @AfterMapping
-    default void mapCreatorsSinglePass(ComicMetadataEntity entity, @MappingTarget ComicMetadata target) {
+    default void mapCreatorsSinglePass(final ComicMetadataEntity entity, @MappingTarget final ComicMetadata target) {
         if (entity == null) return;
-        Set<ComicCreatorMappingEntity> mappings = entity.getCreatorMappings();
+        final Set<ComicCreatorMappingEntity> mappings = entity.getCreatorMappings();
         if (mappings == null || mappings.isEmpty()) {
             target.setPencillers(Collections.emptySet());
             target.setInkers(Collections.emptySet());
@@ -136,11 +136,11 @@ public interface ComicMetadataMapper {
         Set<String> coverArtists = null;
         Set<String> editors = null;
 
-        for (ComicCreatorMappingEntity m : mappings) {
-            ComicCreatorRole role = m.getRole();
-            ComicCreatorEntity creator = m.getCreator();
+        for (final ComicCreatorMappingEntity m : mappings) {
+            final ComicCreatorRole role = m.getRole();
+            final ComicCreatorEntity creator = m.getCreator();
             if (role == null || creator == null) continue;
-            String name = creator.getName();
+            final String name = creator.getName();
             switch (role) {
                 case PENCILLER -> {
                     if (pencillers == null) {pencillers = new HashSet<>();}

@@ -104,7 +104,7 @@ public class BookEntity {
     private List<UserBookProgressEntity> userBookProgress = new ArrayList<>();
 
     public Path getFullFilePath() {
-        BookFileEntity primaryBookFile = getPrimaryBookFile();
+        final BookFileEntity primaryBookFile = getPrimaryBookFile();
         if (primaryBookFile == null || libraryPath == null || libraryPath.getPath() == null || primaryBookFile.getFileSubPath() == null || primaryBookFile.getFileName() == null) {
             return null;
         }
@@ -120,8 +120,8 @@ public class BookEntity {
             return null;
         }
         if (library != null && library.getFormatPriority() != null && !library.getFormatPriority().isEmpty()) {
-            for (BookFileType format : library.getFormatPriority()) {
-                var match = bookFiles.stream()
+            for (final BookFileType format : library.getFormatPriority()) {
+                final var match = bookFiles.stream()
                         .filter(bf -> bf.isBookFormat() && bf.getBookType() == format)
                         .min(Comparator.comparingLong(BookFileEntity::getId));
                 if (match.isPresent()) {
@@ -140,10 +140,10 @@ public class BookEntity {
     }
 
     @Override
-    public final boolean equals(Object o) {
+    public final boolean equals(final Object o) {
         if (this == o) return true;
         if (o == null || !Hibernate.getClass(this).equals(Hibernate.getClass(o))) return false;
-        BookEntity that = (BookEntity) o;
+        final BookEntity that = (BookEntity) o;
         return getId() != null && Objects.equals(getId(), that.getId());
     }
 

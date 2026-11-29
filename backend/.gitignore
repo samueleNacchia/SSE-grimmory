@@ -40,4 +40,5 @@ out/
 local/
 
 #### sonarlint
-.sonar/
+backend/.sonar/
+spring-context-model.json

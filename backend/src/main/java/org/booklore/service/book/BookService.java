@@ -99,11 +99,11 @@ public class BookService {
     private final FileStreamingService fileStreamingService;
     private final AuditService auditService;
 
-    public List<Book> getBookDTOs(boolean includeDescription, boolean stripForListView) {
-        BookLoreUser user = authenticationService.getAuthenticatedUser();
-        boolean isAdmin = user.getPermissions().isAdmin();
+    public List<Book> getBookDTOs(final boolean includeDescription, final boolean stripForListView) {
+        final BookLoreUser user = authenticationService.getAuthenticatedUser();
+        final boolean isAdmin = user.getPermissions().isAdmin();
 
-        List<Book> books = isAdmin
+        final List<Book> books = isAdmin
                 ? bookQueryService.getAllBooks(includeDescription, stripForListView)
                 : bookQueryService.getAllBooksByLibraryIds(
                 getUserLibraryIds(user),
@@ -112,11 +112,11 @@ public class BookService {
                 user.getId()
         );
 
-        Set<Long> bookIds = collectBookIds(books);
+        final Set<Long> bookIds = collectBookIds(books);
 
-        Map<Long, UserBookProgressEntity> progressMap =
+        final Map<Long, UserBookProgressEntity> progressMap =
                 readingProgressService.fetchUserProgress(user.getId(), bookIds);
-        Map<Long, UserBookFileProgressEntity> fileProgressMap =
+        final Map<Long, UserBookFileProgressEntity> fileProgressMap =
                 readingProgressService.fetchUserFileProgress(user.getId(), bookIds);
 
         return postProcessBookDTOs(
@@ -129,9 +129,9 @@ public class BookService {
         );
     }
 
-    static Set<Long> collectBookIds(List<Book> books) {
-        int size = books.size();
-        Set<Long> bookIds = HashSet.newHashSet(size);
+    static Set<Long> collectBookIds(final List<Book> books) {
+        final int size = books.size();
+        final Set<Long> bookIds = HashSet.newHashSet(size);
         for (int i = 0; i < size; i++) {
             bookIds.add(books.get(i).getId());
         }
@@ -139,31 +139,31 @@ public class BookService {
     }
 
     static List<Book> postProcessBookDTOs(
-            List<Book> books,
-            Long userId,
-            boolean includeDescription,
-            Map<Long, UserBookProgressEntity> progressMap,
-            Map<Long, UserBookFileProgressEntity> fileProgressMap,
-            ReadingProgressService readingProgressService) {
-        int size = books.size();
-        List<Book> result = new ArrayList<>(size);
+            final List<Book> books,
+            final Long userId,
+            final boolean includeDescription,
+            final Map<Long, UserBookProgressEntity> progressMap,
+            final Map<Long, UserBookFileProgressEntity> fileProgressMap,
+            final ReadingProgressService readingProgressService) {
+        final int size = books.size();
+        final List<Book> result = new ArrayList<>(size);
 
         for (int i = 0; i < size; i++) {
-            Book cachedBook = books.get(i);
-            Book book = cachedBook.toBuilder().build();
-            Long id = book.getId();
+            final Book cachedBook = books.get(i);
+            final Book book = cachedBook.toBuilder().build();
+            final Long id = book.getId();
             readingProgressService.enrichBookWithProgress(
                     book,
                     progressMap.get(id),
                     fileProgressMap.get(id)
             );
 
-            Set<Shelf> rawShelves = cachedBook.getShelves();
+            final Set<Shelf> rawShelves = cachedBook.getShelves();
             if (rawShelves == null || rawShelves.isEmpty()) {
                 book.setShelves(includeDescription ? Collections.emptySet() : null);
             } else {
                 Set<Shelf> filtered = null;
-                for (Shelf shelf : rawShelves) {
+                for (final Shelf shelf : rawShelves) {
                     if (userId.equals(shelf.getUserId())) {
                         if (filtered == null) {
                             filtered = HashSet.newHashSet(rawShelves.size());
@@ -179,11 +179,11 @@ public class BookService {
         return result;
     }
 
-    public Page<Book> getBookDTOsPaged(Pageable pageable) {
-        BookLoreUser user = authenticationService.getAuthenticatedUser();
-        boolean isAdmin = user.getPermissions().isAdmin();
+    public Page<Book> getBookDTOsPaged(final Pageable pageable) {
+        final BookLoreUser user = authenticationService.getAuthenticatedUser();
+        final boolean isAdmin = user.getPermissions().isAdmin();
 
-        Page<Book> bookPage = isAdmin
+        final Page<Book> bookPage = isAdmin
                 ? bookQueryService.getAllBooksPaged(pageable)
                 : bookQueryService.getAllBooksByLibraryIdsPaged(
                 getUserLibraryIds(user),
@@ -191,10 +191,10 @@ public class BookService {
                 pageable
         );
 
-        Set<Long> bookIds = bookPage.getContent().stream().map(Book::getId).collect(Collectors.toSet());
-        Map<Long, UserBookProgressEntity> progressMap =
+        final Set<Long> bookIds = bookPage.getContent().stream().map(Book::getId).collect(Collectors.toSet());
+        final Map<Long, UserBookProgressEntity> progressMap =
                 readingProgressService.fetchUserProgress(user.getId(), bookIds);
-        Map<Long, UserBookFileProgressEntity> fileProgressMap =
+        final Map<Long, UserBookFileProgressEntity> fileProgressMap =
                 readingProgressService.fetchUserFileProgress(user.getId(), bookIds);
 
         bookPage.getContent().forEach(book -> {
@@ -203,41 +203,41 @@ public class BookService {
                     progressMap.get(book.getId()),
                     fileProgressMap.get(book.getId())
             );
-            Set<Shelf> filtered = filterShelvesByUserId(book.getShelves(), user.getId());
+            final Set<Shelf> filtered = filterShelvesByUserId(book.getShelves(), user.getId());
             book.setShelves(filtered != null && filtered.isEmpty() ? null : filtered);
         });
 
         return bookPage;
     }
 
-    private static Set<Long> getUserLibraryIds(BookLoreUser user) {
+    private static Set<Long> getUserLibraryIds(final BookLoreUser user) {
         return user.getAssignedLibraries().stream()
                 .map(Library::getId)
                 .collect(Collectors.toSet());
     }
 
-    public List<Book> getBooksByIds(Set<Long> bookIds, boolean withDescription) {
-        BookLoreUser user = authenticationService.getAuthenticatedUser();
-        boolean isAdmin = user.getPermissions().isAdmin();
+    public List<Book> getBooksByIds(final Set<Long> bookIds, final boolean withDescription) {
+        final BookLoreUser user = authenticationService.getAuthenticatedUser();
+        final boolean isAdmin = user.getPermissions().isAdmin();
 
         List<BookEntity> bookEntities = bookQueryService.findAllWithMetadataByIds(bookIds);
 
         if (!isAdmin) {
-            Set<Long> userLibraryIds = getUserLibraryIds(user);
+            final Set<Long> userLibraryIds = getUserLibraryIds(user);
             bookEntities = bookEntities.stream()
                     .filter(book -> userLibraryIds.contains(book.getLibrary().getId()))
                     .toList();
         }
 
-        Set<Long> entityIds = bookEntities.stream().map(BookEntity::getId).collect(Collectors.toSet());
+        final Set<Long> entityIds = bookEntities.stream().map(BookEntity::getId).collect(Collectors.toSet());
 
-        Map<Long, UserBookProgressEntity> progressMap =
+        final Map<Long, UserBookProgressEntity> progressMap =
                 readingProgressService.fetchUserProgress(user.getId(), entityIds);
-        Map<Long, UserBookFileProgressEntity> fileProgressMap =
+        final Map<Long, UserBookFileProgressEntity> fileProgressMap =
                 readingProgressService.fetchUserFileProgress(user.getId(), entityIds);
 
         return bookEntities.stream().map(bookEntity -> {
-            Book book = bookMapper.toBook(bookEntity);
+            final Book book = bookMapper.toBook(bookEntity);
             if (!withDescription) {book.getMetadata().setDescription(null);}
             readingProgressService.enrichBookWithProgress(
                     book,
@@ -248,19 +248,19 @@ public class BookService {
         }).toList();
     }
 
-    public Book getBook(long bookId, boolean withDescription) {
-        BookLoreUser user = authenticationService.getAuthenticatedUser();
-        BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId).orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(bookId));
+    public Book getBook(final long bookId, final boolean withDescription) {
+        final BookLoreUser user = authenticationService.getAuthenticatedUser();
+        final BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId).orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(bookId));
 
-        UserBookProgressEntity userProgress = userBookProgressRepository
+        final UserBookProgressEntity userProgress = userBookProgressRepository
                 .findByUserIdAndBookId(user.getId(), bookId)
                 .orElseGet(UserBookProgressEntity::new);
 
-        UserBookFileProgressEntity fileProgress = readingProgressService
+        final UserBookFileProgressEntity fileProgress = readingProgressService
                 .fetchUserFileProgress(user.getId(), Set.of(bookId))
                 .get(bookId);
 
-        Book book = bookMapper.toBook(bookEntity);
+        final Book book = bookMapper.toBook(bookEntity);
         book.setShelves(filterShelvesByUserId(book.getShelves(), user.getId()));
         readingProgressService.enrichBookWithProgress(book, userProgress, fileProgress);
 
@@ -271,19 +271,19 @@ public class BookService {
         return book;
     }
 
-    public BookViewerSettings getBookViewerSetting(long bookId, long bookFileId) {
-        BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId)
+    public BookViewerSettings getBookViewerSetting(final long bookId, final long bookFileId) {
+        final BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId)
                 .orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(bookId));
-        BookLoreUser user = authenticationService.getAuthenticatedUser();
+        final BookLoreUser user = authenticationService.getAuthenticatedUser();
 
-        BookViewerSettings.BookViewerSettingsBuilder settingsBuilder = BookViewerSettings.builder();
+        final BookViewerSettings.BookViewerSettingsBuilder settingsBuilder = BookViewerSettings.builder();
 
-        BookFileEntity bookFile = bookEntity.getBookFiles().stream()
+        final BookFileEntity bookFile = bookEntity.getBookFiles().stream()
                 .filter(bf -> bf.getId().equals(bookFileId))
                 .findFirst()
                 .orElseThrow(() -> ApiError.FILE_NOT_FOUND.createException("Book file not found: " + bookFileId));
 
-        BookFileType bookType = bookFile.getBookType();
+        final BookFileType bookType = bookFile.getBookType();
         switch (bookType) {
             case EPUB, FB2, MOBI, AZW3 ->
                     ebookViewerPreferencesRepository.findByBookIdAndUserId(bookId, user.getId())
@@ -341,89 +341,89 @@ public class BookService {
     }
 
     @Transactional
-    public void updateBookViewerSetting(long bookId, BookViewerSettings bookViewerSettings) {
+    public void updateBookViewerSetting(final long bookId, final BookViewerSettings bookViewerSettings) {
         bookUpdateService.updateBookViewerSetting(bookId, bookViewerSettings);
     }
 
     @Transactional
-    public void updateReadProgress(ReadProgressRequest request) {
+    public void updateReadProgress(final ReadProgressRequest request) {
         readingProgressService.updateReadProgress(request);
     }
 
     @Transactional
-    public List<BookStatusUpdateResponse> updateReadStatus(List<Long> bookIds, String status) {
+    public List<BookStatusUpdateResponse> updateReadStatus(final List<Long> bookIds, final String status) {
         return bookUpdateService.updateReadStatus(bookIds, status);
     }
 
     @Transactional
-    public List<Book> assignShelvesToBooks(Set<Long> bookIds, Set<Long> shelfIdsToAssign, Set<Long> shelfIdsToUnassign) {
+    public List<Book> assignShelvesToBooks(final Set<Long> bookIds, final Set<Long> shelfIdsToAssign, final Set<Long> shelfIdsToUnassign) {
         return bookUpdateService.assignShelvesToBooks(bookIds, shelfIdsToAssign, shelfIdsToUnassign);
     }
 
-    public Optional<Resource> getBookThumbnailIfPresent(long bookId) {
+    public Optional<Resource> getBookThumbnailIfPresent(final long bookId) {
         return resolveImageResource(fileService.getThumbnailFile(bookId), bookId);
     }
 
-    public Resource getBookThumbnail(long bookId) {
+    public Resource getBookThumbnail(final long bookId) {
         return getBookThumbnailIfPresent(bookId).orElse(null);
     }
 
-    public Optional<Resource> getBookCoverIfPresent(long bookId) {
+    public Optional<Resource> getBookCoverIfPresent(final long bookId) {
         return resolveImageResource(fileService.getCoverFile(bookId), bookId);
     }
 
-    public Resource getBookCover(long bookId) {
+    public Resource getBookCover(final long bookId) {
         return getBookCoverIfPresent(bookId).orElse(null);
     }
 
-    public Resource getBookCover(String coverHash) {
-        BookEntity bookEntity = bookRepository.findByBookCoverHash(coverHash).orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(coverHash));
+    public Resource getBookCover(final String coverHash) {
+        final BookEntity bookEntity = bookRepository.findByBookCoverHash(coverHash).orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(coverHash));
         return getBookCover(bookEntity.getId());
     }
 
-    public Optional<Resource> getAudiobookThumbnailIfPresent(long bookId) {
+    public Optional<Resource> getAudiobookThumbnailIfPresent(final long bookId) {
         return resolveImageResource(fileService.getAudiobookThumbnailFile(bookId), bookId);
     }
 
-    public Optional<Resource> getAudiobookCoverIfPresent(long bookId) {
+    public Optional<Resource> getAudiobookCoverIfPresent(final long bookId) {
         return resolveImageResource(fileService.getAudiobookCoverFile(bookId), bookId);
     }
 
-    public Resource getAudiobookCover(long bookId) {
+    public Resource getAudiobookCover(final long bookId) {
         return getAudiobookCoverIfPresent(bookId).orElse(null);
     }
 
-    private Optional<Resource> resolveImageResource(String filePath, long bookId) {
-        Path path = Paths.get(filePath);
+    private Optional<Resource> resolveImageResource(final String filePath, final long bookId) {
+        final Path path = Paths.get(filePath);
         if (!Files.exists(path)) {
             return Optional.empty();
         }
         try {
             return Optional.of(new UrlResource(path.toUri()));
-        } catch (MalformedURLException e) {
+        } catch (final MalformedURLException e) {
             log.error("Failed to load image for bookId={} from path={}", bookId, filePath, e);
             throw ApiError.INTERNAL_SERVER_ERROR.createException("Failed to load image for bookId=" + bookId);
         }
     }
 
-    public ResponseEntity<StreamingResponseBody> downloadBook(Long bookId) {
+    public ResponseEntity<StreamingResponseBody> downloadBook(final Long bookId) {
         return bookDownloadService.downloadBook(bookId);
     }
 
-    public ResponseEntity<StreamingResponseBody> downloadAllBookFiles(Long bookId) {
+    public ResponseEntity<StreamingResponseBody> downloadAllBookFiles(final Long bookId) {
         return bookDownloadService.downloadAllBookFiles(bookId);
     }
 
-    public ResponseEntity<Resource> getBookContent(long bookId) {
+    public ResponseEntity<Resource> getBookContent(final long bookId) {
         return getBookContent(bookId, null);
     }
 
-    public ResponseEntity<Resource> getBookContent(long bookId, String bookType) {
-        BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId).orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(bookId));
-        String filePath;
+    public ResponseEntity<Resource> getBookContent(final long bookId, final String bookType) {
+        final BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId).orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(bookId));
+        final String filePath;
         if (bookType != null) {
-            BookFileType requestedType = BookFileType.valueOf(bookType.toUpperCase());
-            BookFileEntity bookFile = bookEntity.getBookFiles().stream()
+            final BookFileType requestedType = BookFileType.valueOf(bookType.toUpperCase());
+            final BookFileEntity bookFile = bookEntity.getBookFiles().stream()
                     .filter(bf -> bf.getBookType() == requestedType)
                     .findFirst()
                     .orElseThrow(() -> ApiError.FILE_NOT_FOUND.createException("No file of type " + bookType + " found for book"));
@@ -431,12 +431,12 @@ public class BookService {
         } else {
             filePath = FileUtils.getBookFullPath(bookEntity).toString();
         }
-        File file = new File(filePath);
+        final File file = new File(filePath);
         if (!file.exists()) {
             throw ApiError.FILE_NOT_FOUND.createException(filePath);
         }
-        Long lastModified = FileUtils.getFileLastModified(Path.of(filePath));
-        ResponseEntity.BodyBuilder builder = ResponseEntity.ok();
+        final Long lastModified = FileUtils.getFileLastModified(Path.of(filePath));
+        final ResponseEntity.BodyBuilder builder = ResponseEntity.ok();
 
         if (lastModified != null) {
             builder.lastModified(lastModified);
@@ -448,14 +448,14 @@ public class BookService {
                 .body(new FileSystemResource(file));
     }
 
-    public void replaceBookContent(long bookId, String bookType, InputStream content) throws IOException {
-        BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId)
+    public void replaceBookContent(final long bookId, final String bookType, final InputStream content) throws IOException {
+        final BookEntity bookEntity = bookRepository.findByIdWithBookFiles(bookId)
                 .orElseThrow(() -> ApiError.BOOK_NOT_FOUND.createException(bookId));
 
-        Path filePath;
+        final Path filePath;
         if (bookType != null) {
-            BookFileType requestedType = BookFileType.valueOf(bookType.toUpperCase());
-            BookFileEntity bookFile = bookEntity.getBookFiles().stream()
+            final BookFileType requestedType = BookFileType.valueOf(bookType.toUpperCase());
+            final BookFileEntity bookFile = bookEntity.getBookFiles().stream()
                     .filter(bf -> bf.getBookType() == requestedType)
                     .findFirst()
                     .orElseThrow(() -> ApiError.FILE_NOT_FOUND.createException("No file of type " + bookType + " found for book"));
@@ -468,25 +468,25 @@ public class BookService {
     }
 
     @Transactional
-    public ResponseEntity<BookDeletionResponse> deleteBooks(Set<Long> ids) {
-        BookLoreUser user = authenticationService.getAuthenticatedUser();
+    public ResponseEntity<BookDeletionResponse> deleteBooks(final Set<Long> ids) {
+        final BookLoreUser user = authenticationService.getAuthenticatedUser();
         List<BookEntity> books = bookQueryService.findAllWithMetadataByIds(ids);
 
         if (!user.getPermissions().isAdmin()) {
-            Set<Long> userLibraryIds = getUserLibraryIds(user);
+            final Set<Long> userLibraryIds = getUserLibraryIds(user);
             books = books.stream()
                     .filter(book -> userLibraryIds.contains(book.getLibrary().getId()))
                     .toList();
         }
-        List<Long> failedFileDeletions = new ArrayList<>();
-        for (BookEntity book : books) {
-            for (BookFileEntity bookFile : book.getBookFiles()) {
-                Path fullFilePath = bookFile.getFullFilePath();
+        final List<Long> failedFileDeletions = new ArrayList<>();
+        for (final BookEntity book : books) {
+            for (final BookFileEntity bookFile : book.getBookFiles()) {
+                final Path fullFilePath = bookFile.getFullFilePath();
                 try {
                     if (Files.exists(fullFilePath)) {
                         try {
                             monitoringRegistrationService.unregisterSpecificPath(fullFilePath.getParent());
-                        } catch (Exception ex) {
+                        } catch (final Exception ex) {
                             log.warn("Failed to unregister monitoring for path: {}", fullFilePath.getParent(), ex);
                         }
 
@@ -498,7 +498,7 @@ public class BookService {
                             log.info("Deleted book file: {}", fullFilePath);
                         }
 
-                        Set<Path> libraryRoots = book.getLibrary().getLibraryPaths().stream()
+                        final Set<Path> libraryRoots = book.getLibrary().getLibraryPaths().stream()
                                 .map(LibraryPathEntity::getPath)
                                 .map(Paths::get)
                                 .map(Path::normalize)
@@ -508,11 +508,11 @@ public class BookService {
 
                         try {
                             sidecarMetadataWriter.deleteSidecarFiles(fullFilePath);
-                        } catch (Exception e) {
+                        } catch (final Exception e) {
                             log.warn("Failed to delete sidecar files for: {}", fullFilePath, e);
                         }
                     }
-                } catch (IOException e) {
+                } catch (final IOException e) {
                     log.warn("Failed to delete book file: {}", fullFilePath, e);
                     failedFileDeletions.add(book.getId());
                 } finally {
@@ -528,13 +528,13 @@ public class BookService {
         BookCacheEvictionListener.evictBooksListView();
 
         auditService.log(AuditAction.BOOK_DELETED, "Deleted " + ids.size() + " book(s)");
-        BookDeletionResponse response = new BookDeletionResponse(ids, failedFileDeletions);
+        final BookDeletionResponse response = new BookDeletionResponse(ids, failedFileDeletions);
         return failedFileDeletions.isEmpty()
                 ? ResponseEntity.ok(response)
                 : ResponseEntity.status(HttpStatus.MULTI_STATUS).body(response);
     }
 
-    private static void deleteDirectoryRecursively(Path path) throws IOException {
+    private static void deleteDirectoryRecursively(final Path path) throws IOException {
         if (!Files.exists(path)) return;
 
         try (var walk = Files.walk(path)) {
@@ -544,25 +544,25 @@ public class BookService {
         }
     }
 
-    public void deleteEmptyParentDirsUpToLibraryFolders(Path currentDir, Set<Path> libraryRoots) {
+    public void deleteEmptyParentDirsUpToLibraryFolders(final Path currentDir, final Set<Path> libraryRoots) {
         Path dir = currentDir;
-        Set<String> ignoredFilenames = Set.of(".DS_Store", "Thumbs.db");
+        final Set<String> ignoredFilenames = Set.of(".DS_Store", "Thumbs.db");
         dir = dir.toAbsolutePath().normalize();
 
-        Set<Path> normalizedRoots = new HashSet<>();
-        for (Path root : libraryRoots) {
+        final Set<Path> normalizedRoots = new HashSet<>();
+        for (final Path root : libraryRoots) {
             normalizedRoots.add(root.toAbsolutePath().normalize());
         }
 
         while (dir != null) {
             boolean isLibraryRoot = false;
-            for (Path root : normalizedRoots) {
+            for (final Path root : normalizedRoots) {
                 try {
                     if (Files.isSameFile(root, dir)) {
                         isLibraryRoot = true;
                         break;
                     }
-                } catch (IOException _) {
+                } catch (final IOException _) {
                     log.warn("Failed to compare paths: {} and {}", root, dir);
                 }
             }
@@ -572,14 +572,14 @@ public class BookService {
                 break;
             }
 
-            File[] files = dir.toFile().listFiles();
+            final File[] files = dir.toFile().listFiles();
             if (files == null) {
                 log.warn("Cannot read directory: {}. Stopping cleanup.", dir);
                 break;
             }
 
             boolean hasImportantFiles = false;
-            for (File file : files) {
+            for (final File file : files) {
                 if (!ignoredFilenames.contains(file.getName())) {
                     hasImportantFiles = true;
                     break;
@@ -587,18 +587,18 @@ public class BookService {
             }
 
             if (!hasImportantFiles) {
-                for (File file : files) {
+                for (final File file : files) {
                     try {
                         Files.delete(file.toPath());
                         log.info("Deleted ignored file: {}", file.getAbsolutePath());
-                    } catch (IOException _) {
+                    } catch (final IOException _) {
                         log.warn("Failed to delete ignored file: {}", file.getAbsolutePath());
                     }
                 }
                 try {
                     Files.delete(dir);
                     log.info("Deleted empty directory: {}", dir);
-                } catch (IOException e) {
+                } catch (final IOException e) {
                     log.warn("Failed to delete directory: {}", dir, e);
                     break;
                 }
@@ -610,7 +610,7 @@ public class BookService {
         }
     }
 
-    public Set<Shelf> filterShelvesByUserId(Set<Shelf> shelves, Long userId) {
+    public Set<Shelf> filterShelvesByUserId(final Set<Shelf> shelves, final Long userId) {
         return BookUtils.filterShelvesByUserId(shelves, userId);
     }
 }

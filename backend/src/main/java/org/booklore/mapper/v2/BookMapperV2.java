@@ -43,8 +43,8 @@ public interface BookMapperV2 {
     @Mapping(target = "alternativeFormats", ignore = true)
     @Mapping(target = "supplementaryFiles", ignore = true)
     @Mapping(target = "metadata", qualifiedByName = "mapMetadata")
-    Book toDTO(BookEntity bookEntity, @Context boolean isListView);
-    default Book toDTO(BookEntity bookEntity) { return toDTO(bookEntity, false); }
+    Book toDTO(final BookEntity bookEntity, @Context final boolean isListView);
+    default Book toDTO(final BookEntity bookEntity) { return toDTO(bookEntity, false); }
 
     @Mapping(source = "library.id", target = "libraryId")
     @Mapping(source = "library.name", target = "libraryName")
@@ -53,7 +53,7 @@ public interface BookMapperV2 {
     @Mapping(target = "alternativeFormats", ignore = true)
     @Mapping(target = "supplementaryFiles", ignore = true)
     @Mapping(target = "metadata", qualifiedByName = "mapMetadataForListView")
-    Book toListViewDTO(BookEntity bookEntity, @Context boolean isListView);
+    Book toListViewDTO(final BookEntity bookEntity, @Context final boolean isListView);
 
     @Named("mapMetadata")
     @Mapping(target = "description", ignore = true)
@@ -61,42 +61,42 @@ public interface BookMapperV2 {
     @Mapping(target = "categories", source = "categories", qualifiedByName = "mapCategories")
     @Mapping(target = "moods", source = "moods", qualifiedByName = "mapMoods")
     @Mapping(target = "tags", source = "tags", qualifiedByName = "mapTags")
-    BookMetadata mapMetadata(BookMetadataEntity metadataEntity);
+    BookMetadata mapMetadata(final BookMetadataEntity metadataEntity);
 
     @Named("mapAuthors")
-    default List<String> mapAuthors(List<AuthorEntity> authors) {
+    default List<String> mapAuthors(final List<AuthorEntity> authors) {
         return authors == null ? List.of() :
                 authors.stream().map(AuthorEntity::getName).toList();
     }
 
     @Named("mapCategories")
-    default Set<String> mapCategories(Set<CategoryEntity> categories) {
+    default Set<String> mapCategories(final Set<CategoryEntity> categories) {
         return categories == null ? Set.of() :
                 categories.stream().map(CategoryEntity::getName).collect(Collectors.toSet());
     }
 
     @Named("mapMoods")
-    default Set<String> mapMoods(Set<MoodEntity> moods) {
+    default Set<String> mapMoods(final Set<MoodEntity> moods) {
         return moods == null ? Set.of() :
                 moods.stream().map(MoodEntity::getName).collect(Collectors.toSet());
     }
 
     @Named("mapTags")
-    default Set<String> mapTags(Set<TagEntity> tags) {
+    default Set<String> mapTags(final Set<TagEntity> tags) {
         return tags == null ? Set.of() :
                 tags.stream().map(TagEntity::getName).collect(Collectors.toSet());
     }
 
     @Named("mapPrimaryFile")
-    default BookFile mapPrimaryFile(Set<BookFileEntity> bookFiles) {
-        BookFileEntity primary = getPrimaryBookFile(bookFiles);
+    default BookFile mapPrimaryFile(final Set<BookFileEntity> bookFiles) {
+        final BookFileEntity primary = getPrimaryBookFile(bookFiles);
         return toBookFile(primary);
     }
 
     @Named("mapAlternativeFormats")
-    default List<BookFile> mapAlternativeFormats(Set<BookFileEntity> bookFiles) {
+    default List<BookFile> mapAlternativeFormats(final Set<BookFileEntity> bookFiles) {
         if (bookFiles == null) return Collections.emptyList();
-        BookFileEntity primary = getPrimaryBookFile(bookFiles);
+        final BookFileEntity primary = getPrimaryBookFile(bookFiles);
         return bookFiles.stream()
                 .filter(BookFileEntity::isBook)
                 .filter(bf -> !bf.equals(primary))
@@ -106,7 +106,7 @@ public interface BookMapperV2 {
     }
 
     @Named("mapSupplementaryFiles")
-    default List<BookFile> mapSupplementaryFiles(Set<BookFileEntity> bookFiles) {
+    default List<BookFile> mapSupplementaryFiles(final Set<BookFileEntity> bookFiles) {
         if (bookFiles == null) return Collections.emptyList();
         return bookFiles.stream()
                 .filter(bf -> !bf.isBook())
@@ -114,10 +114,10 @@ public interface BookMapperV2 {
                 .toList();
     }
 
-    default BookFileEntity getPrimaryBookFile(Set<BookFileEntity> bookFiles) {
+    default BookFileEntity getPrimaryBookFile(final Set<BookFileEntity> bookFiles) {
         if (bookFiles == null || bookFiles.isEmpty()) return null;
 
-        List<BookFileEntity> bookFormats = bookFiles.stream()
+        final List<BookFileEntity> bookFormats = bookFiles.stream()
                 .filter(BookFileEntity::isBook)
                 .sorted(Comparator.comparingLong(BookFileEntity::getId))
                 .toList();
@@ -125,15 +125,15 @@ public interface BookMapperV2 {
         return selectPrimaryBookFile(bookFormats);
     }
 
-    default BookFileEntity selectPrimaryBookFile(List<BookFileEntity> bookFormats) {
+    default BookFileEntity selectPrimaryBookFile(final List<BookFileEntity> bookFormats) {
         if (bookFormats == null || bookFormats.isEmpty()) return null;
 
-        BookFileEntity firstBook = bookFormats.getFirst();
-        LibraryEntity library = firstBook.getBook() != null ? firstBook.getBook().getLibrary() : null;
+        final BookFileEntity firstBook = bookFormats.getFirst();
+        final LibraryEntity library = firstBook.getBook() != null ? firstBook.getBook().getLibrary() : null;
 
         if (library != null && library.getFormatPriority() != null && !library.getFormatPriority().isEmpty()) {
-            for (BookFileType format : library.getFormatPriority()) {
-                var match = bookFormats.stream()
+            for (final BookFileType format : library.getFormatPriority()) {
+                final var match = bookFormats.stream()
                         .filter(bf -> bf.getBookType() == format)
                         .findFirst();
                 if (match.isPresent()) {
@@ -144,7 +144,7 @@ public interface BookMapperV2 {
         return firstBook;
     }
 
-    default BookFile toBookFile(BookFileEntity entity) {
+    default BookFile toBookFile(final BookFileEntity entity) {
         if (entity == null) return null;
         return BookFile.builder()
                 .id(entity.getId())
@@ -162,22 +162,22 @@ public interface BookMapperV2 {
                 .build();
     }
 
-    default String extractExtension(BookFileEntity entity) {
+    default String extractExtension(final BookFileEntity entity) {
         if (entity == null) return null;
-        String fileName;
+        final String fileName;
         if (entity.isFolderBased()) {
-            var firstFile = entity.getFirstAudioFile();
+            final var firstFile = entity.getFirstAudioFile();
             fileName = firstFile != null ? firstFile.getFileName().toString() : null;
         } else {
             fileName = entity.getFileName();
         }
         if (fileName == null) return null;
-        int lastDot = fileName.lastIndexOf('.');
+        final int lastDot = fileName.lastIndexOf('.');
         return lastDot > 0 ? fileName.substring(lastDot + 1).toLowerCase() : null;
     }
 
     @Named("mapLibraryPathIdOnly")
-    default LibraryPath mapLibraryPathIdOnly(LibraryPathEntity entity) {
+    default LibraryPath mapLibraryPathIdOnly(final LibraryPathEntity entity) {
         if (entity == null) return null;
         return LibraryPath.builder()
                 .id(entity.getId())
@@ -212,35 +212,35 @@ public interface BookMapperV2 {
     @Mapping(target = "moods", source = "moods", qualifiedByName = "mapMoodsNullable")
     @Mapping(target = "tags", source = "tags", qualifiedByName = "mapTagsNullable")
     @Mapping(target = "comicMetadata", source = "comicMetadata", qualifiedByName = "toListViewComicMetadata")
-    BookMetadata mapMetadataForListView(BookMetadataEntity metadataEntity);
+    BookMetadata mapMetadataForListView(final BookMetadataEntity metadataEntity);
 
     @Named("mapAuthorsNullable")
-    default List<String> mapAuthorsNullable(List<AuthorEntity> authors) {
+    default List<String> mapAuthorsNullable(final List<AuthorEntity> authors) {
         if (authors == null || authors.isEmpty()) return Collections.emptyList();
         return authors.stream().map(AuthorEntity::getName).toList();
     }
 
     @Named("mapCategoriesNullable")
-    default Set<String> mapCategoriesNullable(Set<CategoryEntity> categories) {
+    default Set<String> mapCategoriesNullable(final Set<CategoryEntity> categories) {
         if (categories == null || categories.isEmpty()) return Collections.emptySet();
         return categories.stream().map(CategoryEntity::getName).collect(Collectors.toSet());
     }
 
     @Named("mapMoodsNullable")
-    default Set<String> mapMoodsNullable(Set<MoodEntity> moods) {
+    default Set<String> mapMoodsNullable(final Set<MoodEntity> moods) {
         if (moods == null || moods.isEmpty()) return Collections.emptySet();
         return moods.stream().map(MoodEntity::getName).collect(Collectors.toSet());
     }
 
     @Named("mapTagsNullable")
-    default Set<String> mapTagsNullable(Set<TagEntity> tags) {
+    default Set<String> mapTagsNullable(final Set<TagEntity> tags) {
         if (tags == null || tags.isEmpty()) return Collections.emptySet();
         return tags.stream().map(TagEntity::getName).collect(Collectors.toSet());
     }
 
     @AfterMapping
-    default void mapFilesAndAudiobookSinglePass(BookEntity bookEntity, @MappingTarget Book book, @Context boolean isListView) {
-        Set<BookFileEntity> bookFiles = bookEntity.getBookFiles();
+    default void mapFilesAndAudiobookSinglePass(final BookEntity bookEntity, @MappingTarget final Book book, @Context final boolean isListView) {
+        final Set<BookFileEntity> bookFiles = bookEntity.getBookFiles();
         if (bookFiles == null) {
             if (!isListView) {
                 book.setPrimaryFile(null);
@@ -251,11 +251,11 @@ public interface BookMapperV2 {
             return;
         }
 
-        List<BookFileEntity> bookFormats = new ArrayList<>();
+        final List<BookFileEntity> bookFormats = new ArrayList<>();
         List<BookFile> supplementary = isListView ? null : new ArrayList<>();
         BookFileEntity firstAudiobook = null;
 
-        for (BookFileEntity bf : bookFiles) {
+        for (final BookFileEntity bf : bookFiles) {
             if (bf.isBook()) {
                 bookFormats.add(bf);
                 if (bf.getBookType() == BookFileType.AUDIOBOOK &&
@@ -270,12 +270,12 @@ public interface BookMapperV2 {
 
         if (!bookFormats.isEmpty()) {
             bookFormats.sort(Comparator.comparingLong(BookFileEntity::getId));
-            BookFileEntity primary = selectPrimaryBookFile(bookFormats);
+            final BookFileEntity primary = selectPrimaryBookFile(bookFormats);
             book.setPrimaryFile(toBookFile(primary));
 
             if (!isListView || bookFormats.size() > 1) {
-                List<BookFile> alternatives = new ArrayList<>(bookFormats.size() - 1);
-                for (BookFileEntity bf : bookFormats) {
+                final List<BookFile> alternatives = new ArrayList<>(bookFormats.size() - 1);
+                for (final BookFileEntity bf : bookFormats) {
                     if (isListView ? bf != primary : !bf.equals(primary)) {
                         alternatives.add(toBookFile(bf));
                     }
@@ -306,13 +306,13 @@ public interface BookMapperV2 {
         }
     }
 
-    default void mapFullAudiobookMetadata(BookEntity bookEntity, Book book, BookFileEntity audiobookFile) {
+    default void mapFullAudiobookMetadata(final BookEntity bookEntity, final Book book, final BookFileEntity audiobookFile) {
         if (book.getMetadata() == null) {
             return;
         }
 
-        BookMetadataEntity metadataEntity = bookEntity.getMetadata();
-        BookMetadata metadata = book.getMetadata();
+        final BookMetadataEntity metadataEntity = bookEntity.getMetadata();
+        final BookMetadata metadata = book.getMetadata();
         if (metadataEntity != null) {
             metadata.setNarrator(metadataEntity.getNarrator());
             metadata.setAbridged(metadataEntity.getAbridged());
@@ -324,17 +324,17 @@ public interface BookMapperV2 {
             return;
         }
 
-        List<AudiobookMetadata.ChapterInfo> chapters = audiobookFile.getChapters() == null
+        final List<AudiobookMetadata.ChapterInfo> chapters = audiobookFile.getChapters() == null
                 ? null
                 : audiobookFile.getChapters().stream()
-                        .map(ch -> AudiobookMetadata.ChapterInfo.builder()
-                                .index(ch.getIndex())
-                                .title(ch.getTitle())
-                                .startTimeMs(ch.getStartTimeMs())
-                                .endTimeMs(ch.getEndTimeMs())
-                                .durationMs(ch.getDurationMs())
-                                .build())
-                        .toList();
+                .map(ch -> AudiobookMetadata.ChapterInfo.builder()
+                        .index(ch.getIndex())
+                        .title(ch.getTitle())
+                        .startTimeMs(ch.getStartTimeMs())
+                        .endTimeMs(ch.getEndTimeMs())
+                        .durationMs(ch.getDurationMs())
+                        .build())
+                .toList();
 
         metadata.setAudiobookMetadata(
                 AudiobookMetadata.builder()
