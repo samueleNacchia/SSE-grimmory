@@ -101,9 +101,8 @@ public class BookMapperBenchmark {
         }
     }
 
-    // --- BASELINE: mapping completo toDTO(bookEntity) ---
     @Benchmark
-    public void baselineFullDtoMapping(Blackhole bh) {
+    public void fullDtoMapping(Blackhole bh) {
         int size = bookEntities.size();
         List<Book> result = new ArrayList<>(size);
         for (int i = 0; i < size; i++) {

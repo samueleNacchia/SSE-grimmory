@@ -52,6 +52,8 @@ public class ComicMetadataMapperBenchmark {
                     ComicCreatorRole.PENCILLER,
                     ComicCreatorRole.INKER,
                     ComicCreatorRole.COLORIST,
+                    ComicCreatorRole.LETTERER,
+                    ComicCreatorRole.COVER_ARTIST,
                     ComicCreatorRole.EDITOR
             };
             for (int r = 0; r < roles.length; r++) {
@@ -72,7 +74,7 @@ public class ComicMetadataMapperBenchmark {
     }
 
     @Benchmark
-    public void mapComicMetadata(Blackhole bh) {
+    public void mapFullComicMetadata(Blackhole bh) {
         int size = comicEntities.size();
         List<ComicMetadata> result = new ArrayList<>(size);
         for (int i = 0; i < size; i++) {

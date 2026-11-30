@@ -50,9 +50,8 @@ public class BookControllerSerializationBenchmark {
         }
     }
 
-    // Serialize the same Book DTO collection returned by BookController.
     @Benchmark
-    public void baselineSerialization(Blackhole bh) {
+    public void cacheMissBuild(Blackhole bh) {
         byte[] jsonBytes = objectMapper.writeValueAsBytes(books);
         bh.consume(jsonBytes);
     }

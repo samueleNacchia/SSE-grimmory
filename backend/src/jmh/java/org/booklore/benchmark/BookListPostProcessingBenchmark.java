@@ -2,8 +2,10 @@ package org.booklore.benchmark;
 
 import org.booklore.model.dto.Book;
 import org.booklore.model.dto.Shelf;
+import org.booklore.model.entity.BookFileEntity;
 import org.booklore.model.entity.UserBookFileProgressEntity;
 import org.booklore.model.entity.UserBookProgressEntity;
+import org.booklore.model.enums.BookFileType;
 import org.booklore.model.enums.ReadStatus;
 import org.booklore.service.progress.ReadingProgressService;
 import org.booklore.util.BookUtils;
@@ -33,7 +35,7 @@ public class BookListPostProcessingBenchmark {
     private boolean includeDescription;
 
     @Setup(Level.Invocation)
-    public void setupInvocation() {
+    public void setup() {
         userId = 1L;
         includeDescription = false;
         readingProgressService = createReadingProgressService();
@@ -63,27 +65,32 @@ public class BookListPostProcessingBenchmark {
 
             books.add(b);
 
-            if (i % 2 == 0) {
+            if (i % 10 == 0) {
                 progressMap.put(i, UserBookProgressEntity.builder()
-                        .readStatus(i % 4 == 0 ? ReadStatus.READ : ReadStatus.READING)
+                        .readStatus(ReadStatus.READING)
                         .personalRating(4)
-                        .koboProgressPercent(42.5f)
-                        .epubProgressPercent(37.5f)
+                        .koboProgressPercent(42.35f)
+                        .epubProgressPercent(35.5f)
                         .lastReadTime(Instant.parse("2026-01-01T12:00:00Z"))
                         .build());
             }
-            if (i % 3 == 0) {
+            if (i % 5 == 0) {
+                BookFileEntity bookFile = new BookFileEntity();
+                bookFile.setBookType(BookFileType.EPUB);
                 fileProgressMap.put(i, UserBookFileProgressEntity.builder()
-                        .progressPercent(65.0f)
+                        .bookFile(bookFile)
+                        .progressPercent(35.5f)
+                        .positionData("epubcfi(/6/4)")
+                        .positionHref("chapter.xhtml")
+                        .contentSourceProgressPercent(35.5f)
                         .lastReadTime(Instant.parse("2026-01-02T12:00:00Z"))
                         .build());
             }
         }
     }
 
-    // --- BASELINE: codice attuale in BookService.getBookDTOs ---
     @Benchmark
-    public void baselinePostProcessing(Blackhole bh) {
+    public void postProcessing(Blackhole bh) {
         Set<Long> bookIds = books.stream().map(Book::getId).collect(Collectors.toSet());
 
         books.forEach(book -> {
