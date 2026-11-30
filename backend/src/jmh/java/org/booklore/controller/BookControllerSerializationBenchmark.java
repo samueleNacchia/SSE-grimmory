@@ -81,6 +81,11 @@ public class BookControllerSerializationBenchmark {
 
     @Benchmark
     public void cacheMissBuild(Blackhole bh) throws IOException {
+        bh.consume(objectMapper.writeValueAsBytes(books));
+    }
+
+    @Benchmark
+    public void cachedResponseBuild(Blackhole bh) throws IOException {
         bh.consume(BookController.createCachedJsonResponse(objectMapper, books));
     }
 }

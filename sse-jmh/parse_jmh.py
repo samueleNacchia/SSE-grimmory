@@ -13,46 +13,46 @@ UNIT_TO_US = {
     "s/op": 1e6,
 }
 
+OPTIMIZED_ONLY = [
+    ("BookController (Cache hit)", "BookControllerSerializationBenchmark.cachedJsonHit"),
+    ("BookController (Cached response build)", "BookControllerSerializationBenchmark.cachedResponseBuild"),
+]
+
 COMPARISONS = [
     (
         "1a. BookMapperV2 (Full DTO)",
-        "BookMapperBenchmark.baselineFullDtoMapping",
+        "BookMapperBenchmark.fullDtoMapping",
         "BookMapperBenchmark.fullDtoMapping",
     ),
     (
         "1b. BookMapperV2 (ListView DTO)",
-        "BookMapperBenchmark.baselineFullDtoMapping",
+        "BookMapperBenchmark.fullDtoMapping",
         "BookMapperBenchmark.improvementsListViewDtoMapping",
     ),
     (
         "2a. ComicMetadataMapper (Full)",
-        "ComicMetadataMapperBenchmark.mapComicMetadata",
+        "ComicMetadataMapperBenchmark.mapFullComicMetadata",
         "ComicMetadataMapperBenchmark.mapFullComicMetadata",
     ),
     (
         "2b. ComicMetadataMapper (ListView)",
-        "ComicMetadataMapperBenchmark.mapComicMetadata",
+        "ComicMetadataMapperBenchmark.mapFullComicMetadata",
         "ComicMetadataMapperBenchmark.mapListViewComicMetadata",
     ),
     (
-        "3. BookQueryService.computeAllMetadataLocked",
-        "BookQueryStripBenchmark.baselineComputeAllMetadataLocked",
+        "3. BookMetadataEntity.areAllFieldsLocked",
+        "BookQueryMetadataLockBenchmark.computeAllMetadataLockedFromEntity",
         "BookQueryMetadataLockBenchmark.computeAllMetadataLockedFromEntity",
     ),
     (
         "4. BookService.getBookDTOs",
-        "BookListPostProcessingBenchmark.baselinePostProcessing",
+        "BookListPostProcessingBenchmark.postProcessing",
         "BookListPostProcessingBenchmark.postProcessing",
     ),
     (
         "5a. BookController (Cache Miss)",
-        "BookControllerSerializationBenchmark.baselineSerialization",
         "BookControllerSerializationBenchmark.cacheMissBuild",
-    ),
-    (
-        "5b. BookController (Cache Hit)",
-        "BookControllerSerializationBenchmark.baselineSerialization",
-        "BookControllerSerializationBenchmark.cachedJsonHit",
+        "BookControllerSerializationBenchmark.cacheMissBuild",
     ),
 ]
 
@@ -90,6 +90,15 @@ def main() -> None:
         o_us = opt[o_key]
         speedup = b_us / o_us if o_us > 0 else float("inf")
         print(f"{label:<44} {b_us:>11,.3f} {o_us:>11,.3f} {speedup:>9,.2f}x")
+
+    if IMPROVEMENTS_FILE.exists():
+        print(f"\n{'Benchmark ottimizzati senza equivalente baseline':<44} {'Opt (µs)':>11}")
+        print("-" * 57)
+        for label, key in OPTIMIZED_ONLY:
+            if key not in opt:
+                print(f"Benchmark ottimizzato non trovato: {key}", file=sys.stderr)
+                continue
+            print(f"{label:<44} {opt[key]:>11,.3f}")
 
 
 if __name__ == "__main__":
