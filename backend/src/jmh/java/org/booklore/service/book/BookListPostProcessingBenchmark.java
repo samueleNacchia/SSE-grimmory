@@ -26,7 +26,7 @@ public class BookListPostProcessingBenchmark {
     private Long userId;
     private boolean includeDescription;
 
-    @Setup(Level.Trial)
+    @Setup(Level.Invocation)
     public void setup() {
         userId = 1L;
         includeDescription = false;
