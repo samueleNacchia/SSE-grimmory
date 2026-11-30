@@ -76,7 +76,7 @@ def main() -> None:
     base = load_scores_us(BASELINE_FILE) if BASELINE_FILE.exists() else {}
     opt = load_scores_us(IMPROVEMENTS_FILE) if IMPROVEMENTS_FILE.exists() else {}
 
-    print(f"{'Benchmark':<44} {'Base (µs)':>11} {'Opt (µs)':>11} {'Speedup':>10}")
+    print(f"{'Benchmark':<44} {'Base (µs)':>11} {'Opt (µs)':>11} {'Speedup (%)':>12}")
     print("-" * 79)
 
     for label, b_key, o_key in COMPARISONS:
@@ -88,8 +88,8 @@ def main() -> None:
             continue
         b_us = base[b_key]
         o_us = opt[o_key]
-        speedup = b_us / o_us if o_us > 0 else float("inf")
-        print(f"{label:<44} {b_us:>11,.3f} {o_us:>11,.3f} {speedup:>9,.2f}x")
+        speedup_pct = ((b_us - o_us) / b_us) * 100 if b_us > 0 else float("nan")
+        print(f"{label:<44} {b_us:>11,.3f} {o_us:>11,.3f} {speedup_pct:>11,.2f}%")
 
     if IMPROVEMENTS_FILE.exists():
         print(f"\n{'Benchmark ottimizzati senza equivalente baseline':<44} {'Opt (µs)':>11}")
