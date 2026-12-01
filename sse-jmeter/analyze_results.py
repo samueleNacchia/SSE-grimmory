@@ -14,9 +14,11 @@ RUNS_HISTORY_CSV = os.path.join(SCRIPT_DIR, "runs_history.csv")
 SUMMARY_CSV = os.path.join(SCRIPT_DIR, "summary_analysis.csv")
 STRESS_CURVE_CSV = os.path.join(SCRIPT_DIR, "stress_curve_history.csv")
 SPIKE_CURVE_CSV = os.path.join(SCRIPT_DIR, "spike_curve_history.csv")
+SOAK_CURVE_CSV = os.path.join(SCRIPT_DIR, "soak_curve_history.csv")
 STRESS_PLOT_PNG = os.path.join(SCRIPT_DIR, "stress_elbow_point.png")
 SPIKE_PLOT_PNG = os.path.join(SCRIPT_DIR, "spike_response.png")
 STRESS_ERROR_PLOT_PNG = os.path.join(SCRIPT_DIR, "stress_error_rate.png")
+SOAK_PLOT_PNG = os.path.join(SCRIPT_DIR, "soak_throughput.png")
 
 KNOWN_TEST_TYPES = {"load", "stress", "spike", "soak"}
 FILENAME_RE = re.compile(r"^(eb|jm)_([a-zA-Z0-9_-]+)_run(\d+)_(\d{8}_\d{6}(?:_\d{3})?)\.(csv|jtl)$")
@@ -197,7 +199,8 @@ def parse_jmeter(filepath: str) -> dict:
         raise ValueError(f"File JMeter vuoto: {filepath}")
 
     total_reqs = len(df)
-    success_reqs = int((df["success"].astype(str).str.lower() == "true").sum())
+    success_mask = df["success"].astype(str).str.lower() == "true"
+    success_reqs = int(success_mask.to_numpy().sum())
     error_rate = ((total_reqs - success_reqs) / total_reqs * 100.0) if total_reqs > 0 else 0.0
 
     elapsed = pd.to_numeric(df["elapsed"], errors="coerce").dropna()
@@ -244,7 +247,7 @@ def _extract_time_windows(filepath: str, phase: str, window_s: int, is_stress: b
         if max_w > 0 and w_idx == max_w and span_s < (window_s * 0.5):
             continue
 
-        ok_reqs = int(w_df["is_ok"].sum())
+        ok_reqs = int(w_df["is_ok"].to_numpy().sum())
         total_w_reqs = len(w_df)
         err_reqs = total_w_reqs - ok_reqs
         error_rate_pct = (err_reqs / total_w_reqs * 100.0) if total_w_reqs > 0 else 0.0
@@ -283,26 +286,49 @@ def _detect_elbow_point(curve_df: pd.DataFrame) -> dict | None:
 
 
 def generate_stress_elbow_plot(curve_df: pd.DataFrame, output_png: str = STRESS_PLOT_PNG):
+    """Genera un unico grafico a 2 pannelli: Utenti vs Throughput e Utenti vs Error Rate."""
     if curve_df.empty:
         return
 
-    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(11, 8.5), sharex=True, dpi=150)
+    has_error = "error_rate_pct" in curve_df.columns
+    fig, axes = plt.subplots(
+        2 if has_error else 1,
+        1,
+        figsize=(11, 9.0 if has_error else 5.5),
+        sharex=True,
+        dpi=150,
+    )
+    ax1, ax2 = axes if has_error else (axes, None)
     colors = ["#1f77b4", "#2ca02c", "#d62728", "#9467bd"]
     phases = sorted(curve_df["phase"].unique(), key=lambda p: (0 if p == "baseline" else 1, p))
 
     for idx, phase in enumerate(phases):
         color = colors[idx % len(colors)]
+        agg_spec = {
+            "throughput_rps": ("throughput_rps", "median"),
+            "throughput_std": ("throughput_rps", "std"),
+        }
+        if has_error:
+            agg_spec["error_median"] = ("error_rate_pct", "median")
+            agg_spec["error_std"] = ("error_rate_pct", "std")
+
         agg = (
             curve_df[curve_df["phase"] == phase]
             .groupby("user_bin", as_index=False)
-            .agg(throughput_rps=("throughput_rps", "median"), throughput_std=("throughput_rps", "std"), latency_p95_ms=("latency_p95_ms", "median"))
+            .agg(**agg_spec)
             .sort_values("user_bin")
         )
         agg["throughput_std"] = agg["throughput_std"].fillna(0.0)
 
         y_thr = np.maximum(0.5, agg["throughput_rps"])
         ax1.plot(agg["user_bin"], y_thr, marker="o", linewidth=2.2, color=color, label=f"{phase} (mediana)")
-        ax1.fill_between(agg["user_bin"], np.maximum(0.5, agg["throughput_rps"] - agg["throughput_std"]), np.maximum(0.5, agg["throughput_rps"] + agg["throughput_std"]), color=color, alpha=0.14)
+        ax1.fill_between(
+            agg["user_bin"],
+            np.maximum(0.5, agg["throughput_rps"] - agg["throughput_std"]),
+            np.maximum(0.5, agg["throughput_rps"] + agg["throughput_std"]),
+            color=color,
+            alpha=0.14,
+        )
 
         elbow = _detect_elbow_point(agg)
         if elbow:
@@ -312,30 +338,51 @@ def generate_stress_elbow_plot(curve_df: pd.DataFrame, output_png: str = STRESS_
             y_offset = -42 if elbow["throughput_rps"] > (curve_df["throughput_rps"].max() * 0.25) else 22
             ax1.annotate(
                 f"elbow {phase}\n({elbow['user_bin']:.0f} utenti, {elbow['throughput_rps']:.1f} req/s)",
-                xy=(elbow["user_bin"], elbow_y), xytext=(14 + idx * 6, y_offset), textcoords="offset points",
-                fontsize=8.5, fontweight="bold", color=color, zorder=10,
+                xy=(elbow["user_bin"], elbow_y),
+                xytext=(14 + idx * 6, y_offset),
+                textcoords="offset points",
+                fontsize=8.5,
+                fontweight="bold",
+                color=color,
+                zorder=10,
                 bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=color, alpha=0.95),
                 arrowprops=dict(arrowstyle="->", color=color, lw=1.2),
             )
 
-        ax2.plot(agg["user_bin"], np.maximum(1.0, agg["latency_p95_ms"]), marker="s", linewidth=2.0, color=color, label=f"{phase} p95")
-        if elbow:
-            ax2.axvline(elbow["user_bin"], color=color, linestyle="--", alpha=0.55, linewidth=1.2)
+        if has_error and ax2 is not None:
+            agg["error_std"] = agg["error_std"].fillna(0.0)
+            ax2.plot(agg["user_bin"], agg["error_median"], marker="s", linewidth=2.2, color=color, label=f"{phase} (mediana)")
+            ax2.fill_between(
+                agg["user_bin"],
+                np.maximum(0.0, agg["error_median"] - agg["error_std"]),
+                np.minimum(100.0, agg["error_median"] + agg["error_std"]),
+                color=color,
+                alpha=0.14,
+            )
 
-    for ax, ylabel, yticks, ylim_max in [
-        (ax1, "Throughput (req/s - log)", [1, 2, 5, 10, 25, 50, 100, 150, 250], max(200, curve_df["throughput_rps"].max() * 1.5)),
-        (ax2, "Latenza p95 (ms - log)", [10, 25, 50, 100, 250, 500, 1000, 5000, 15000, 30000], max(40000, curve_df["latency_p95_ms"].max() * 1.5)),
-    ]:
-        ax.set_yscale("log")
-        ax.set_ylim(0.5 if ax == ax1 else 5, ylim_max)
-        ax.set_yticks(yticks)
-        ax.yaxis.set_major_formatter(ScalarFormatter())
-        ax.set_ylabel(ylabel, fontsize=10.5, fontweight="bold")
-        ax.grid(True, which="both", linestyle=":", alpha=0.55)
-        ax.legend(loc="center right", frameon=True)
+    ax1.set_yscale("log")
+    ax1.set_ylim(0.5, max(200, curve_df["throughput_rps"].max() * 1.5))
+    ax1.set_yticks([1, 2, 5, 10, 25, 50, 100, 150, 250])
+    ax1.yaxis.set_major_formatter(ScalarFormatter())
+    ax1.set_ylabel("Throughput (req/s - log)", fontsize=10.5, fontweight="bold")
+    ax1.grid(True, which="both", linestyle=":", alpha=0.55)
+    ax1.legend(loc="center right", frameon=True)
+    ax1.set_title("Stress Test: Throughput e Tasso di Errore vs Utenti Concorrenti", fontsize=12.5, fontweight="bold", pad=12)
 
-    ax1.set_title("Stress Test: Curva di Saturazione e Punto di Gomito (elbow Point)", fontsize=12.5, fontweight="bold", pad=12)
-    ax2.set_xlabel("Utenti Concorrenti (allThreads)", fontsize=10.5, fontweight="bold")
+    if has_error and ax2 is not None:
+        max_err = float(curve_df["error_rate_pct"].max())
+        err_top = max(5.0, max_err * 1.25)
+        # Offset negativo sotto lo 0% per mantenere visibile la linea dello 0% (nessun errore)
+        err_bottom = -max(0.25, err_top * 0.06)
+        ax2.axhline(0.0, color="#555555", linestyle=":", linewidth=1.0, alpha=0.8)
+        ax2.set_ylim(err_bottom, err_top)
+        ax2.set_ylabel("Tasso di Errore (%)", fontsize=10.5, fontweight="bold")
+        ax2.set_xlabel("Utenti Concorrenti / Thread (allThreads, bucket da 5)", fontsize=10.5, fontweight="bold")
+        ax2.grid(True, linestyle=":", alpha=0.55)
+        ax2.legend(loc="upper left", frameon=True)
+    else:
+        ax1.set_xlabel("Utenti Concorrenti / Thread (allThreads, bucket da 5)", fontsize=10.5, fontweight="bold")
+
     plt.tight_layout()
     fig.savefig(output_png)
     plt.close(fig)
@@ -406,6 +453,50 @@ def generate_spike_plot(spike_df: pd.DataFrame, output_png: str = SPIKE_PLOT_PNG
     print(f"Grafico Spike Test salvato: {output_png}")
 
 
+def generate_soak_plot(soak_df: pd.DataFrame, output_png: str = SOAK_PLOT_PNG):
+    """Genera il grafico del Soak Test: Secondi trascorsi vs Throughput (req/s)."""
+    if soak_df.empty:
+        return
+
+    fig, ax = plt.subplots(figsize=(11, 5.5), dpi=150)
+    colors = ["#1f77b4", "#2ca02c", "#d62728", "#9467bd"]
+    phases = sorted(soak_df["phase"].unique(), key=lambda p: (0 if p == "baseline" else 1, p))
+
+    for idx, phase in enumerate(phases):
+        color = colors[idx % len(colors)]
+        agg = (
+            soak_df[soak_df["phase"] == phase]
+            .groupby("elapsed_s", as_index=False)
+            .agg(
+                throughput_rps=("throughput_rps", "median"),
+                throughput_std=("throughput_rps", "std"),
+            )
+            .sort_values("elapsed_s")
+        )
+        agg["throughput_std"] = agg["throughput_std"].fillna(0.0)
+
+        ax.plot(agg["elapsed_s"], agg["throughput_rps"], marker="o", markersize=3.5, linewidth=2.0, color=color, label=f"{phase} (mediana)")
+        ax.fill_between(
+            agg["elapsed_s"],
+            np.maximum(0.0, agg["throughput_rps"] - agg["throughput_std"]),
+            agg["throughput_rps"] + agg["throughput_std"],
+            color=color,
+            alpha=0.14,
+            )
+
+    ax.set_title("Soak Test: Andamento del Throughput nel Tempo", fontsize=12.5, fontweight="bold", pad=12)
+    ax.set_xlabel("Tempo Trascorso (s)", fontsize=10.5, fontweight="bold")
+    ax.set_ylabel("Throughput (req/s)", fontsize=10.5, fontweight="bold")
+    ax.set_ylim(0.0, max(5.0, float(soak_df["throughput_rps"].max()) * 1.2))
+    ax.grid(True, linestyle=":", alpha=0.55)
+    ax.legend(loc="upper right", frameon=True)
+
+    plt.tight_layout()
+    fig.savefig(output_png)
+    plt.close(fig)
+    print(f"Grafico Soak Test salvato: {output_png}")
+
+
 def generate_stress_error_plot(curve_df: pd.DataFrame, output_png: str = STRESS_ERROR_PLOT_PNG):
     if curve_df.empty or "error_rate_pct" not in curve_df.columns or "user_bin" not in curve_df.columns:
         return
@@ -436,10 +527,14 @@ def generate_stress_error_plot(curve_df: pd.DataFrame, output_png: str = STRESS_
             alpha=0.14,
         )
 
+    max_err = float(curve_df["error_rate_pct"].max())
+    err_top = max(5.0, max_err * 1.25)
+    err_bottom = -max(0.25, err_top * 0.06)
+    ax.axhline(0.0, color="#555555", linestyle=":", linewidth=1.0, alpha=0.8)
     ax.set_title("Stress Test: Tasso di Errore al Variare dei Thread Attivi", fontsize=12.5, fontweight="bold", pad=12)
     ax.set_xlabel("Utenti Concorrenti / Thread (allThreads, bucket da 5)", fontsize=10.5, fontweight="bold")
     ax.set_ylabel("Tasso di Errore (%)", fontsize=10.5, fontweight="bold")
-    ax.set_ylim(0.0, max(5.0, float(curve_df["error_rate_pct"].max()) * 1.25))
+    ax.set_ylim(err_bottom, err_top)
     ax.grid(True, linestyle=":", alpha=0.55)
     ax.legend(loc="upper left", frameon=True)
 
@@ -463,6 +558,7 @@ def run_analysis():
     existing_df = pd.read_csv(RUNS_HISTORY_CSV) if os.path.isfile(RUNS_HISTORY_CSV) else pd.DataFrame()
     existing_stress_df = pd.read_csv(STRESS_CURVE_CSV) if os.path.isfile(STRESS_CURVE_CSV) else pd.DataFrame()
     existing_spike_df = pd.read_csv(SPIKE_CURVE_CSV) if os.path.isfile(SPIKE_CURVE_CSV) else pd.DataFrame()
+    existing_soak_df = pd.read_csv(SOAK_CURVE_CSV) if os.path.isfile(SOAK_CURVE_CSV) else pd.DataFrame()
 
     grouped = {}
     if os.path.isdir(RESULTS_DIR):
@@ -476,7 +572,7 @@ def run_analysis():
             grouped.setdefault(key, {})[kind] = os.path.join(RESULTS_DIR, fname)
             grouped[key]["timestamp"] = ts
 
-    rows, stress_parts, spike_parts = [], [], []
+    rows, stress_parts, spike_parts, soak_parts = [], [], [], []
     for (phase, test_type, run_num), files in sorted(grouped.items()):
         row = {"phase": phase, "test_type": test_type, "run": run_num, "timestamp": files.get("timestamp", "")}
         if "eb" in files:
@@ -487,6 +583,8 @@ def run_analysis():
                 stress_parts.append(_extract_time_windows(files["jm"], phase, window_s=3, is_stress=True))
             elif test_type == "spike":
                 spike_parts.append(_extract_time_windows(files["jm"], phase, window_s=2, is_stress=False))
+            elif test_type == "soak":
+                soak_parts.append(_extract_time_windows(files["jm"], phase, window_s=5, is_stress=False))
 
         if "total_energy_j" in row and row.get("success_reqs", 0) > 0:
             row["energy_per_req_mj"] = (row["total_energy_j"] / row["success_reqs"]) * 1000.0
@@ -497,8 +595,9 @@ def run_analysis():
     print("Righe stress estratte:", len(stress_new), stress_new["phase"].unique() if not stress_new.empty else [])
 
     df = _merge_history(existing_df, pd.DataFrame(rows), ["phase", "test_type"])
-    stress_df = _merge_history(existing_stress_df, pd.concat(stress_parts, ignore_index=True) if stress_parts else pd.DataFrame(), ["phase"])
+    stress_df = _merge_history(existing_stress_df, stress_new, ["phase"])
     spike_df = _merge_history(existing_spike_df, pd.concat(spike_parts, ignore_index=True) if spike_parts else pd.DataFrame(), ["phase"])
+    soak_df = _merge_history(existing_soak_df, pd.concat(soak_parts, ignore_index=True) if soak_parts else pd.DataFrame(), ["phase"])
 
     if df.empty:
         print("Nessun dato da analizzare.")
@@ -555,6 +654,9 @@ def run_analysis():
     if not spike_df.empty:
         spike_df.to_csv(SPIKE_CURVE_CSV, index=False)
         generate_spike_plot(spike_df, SPIKE_PLOT_PNG)
+    if not soak_df.empty:
+        soak_df.to_csv(SOAK_CURVE_CSV, index=False)
+        generate_soak_plot(soak_df, SOAK_PLOT_PNG)
     print("-" * 76 + "\n")
 
 
