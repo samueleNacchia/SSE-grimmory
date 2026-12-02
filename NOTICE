@@ -4,3 +4,2544 @@ Copyright 2026 The Grimmory Contributors
 The Initial Developer of some parts of the software, which are copied from, derived from, or
 inspired by BookLore, is BookLore and its contributors (https://github.com/booklore-app/booklore).
 Copyright 2024 - 2026 BookLore.  All rights reserved.
+
+
+THIRD-PARTY NOTICES
+===================
+
+This project includes third-party software components. The following inventory
+is based on the FOSSA attribution report for:
+https://github.com/samueleNacchia/SSE-grimmory
+
+The report contains 335 dependency entries. Package names, versions,
+project URLs, license identifiers, and copyright notices below are reproduced
+from that report. A package may be subject to additional terms in its own
+distribution; consult its upstream license and notice files.
+
+@angular/aria 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/components#readme
+  Copyright:
+    2026 Google LLC.
+
+@angular/cdk 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/components#readme
+  Copyright:
+    2026 Google LLC.
+    Google LLC All Rights Reserved.
+
+@angular/common 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+    Google LLC All Rights Reserved.
+
+@angular/compiler 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+
+@angular/core 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+    2025 mcp-b contributors
+    Google LLC All Rights Reserved.
+    Microsoft Corporation. All rights reserved. Read more
+
+@angular/forms 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+
+@angular/platform-browser 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+
+@angular/router 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular/tree/main/packages/router
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+
+@angular/service-worker 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC. https://angular.dev/license
+    Google LLC All Rights Reserved.
+
+@embedpdf/pdfium 2.15.0
+  License(s): Apache-2.0, BSD-3-Clause, MIT
+  Project: https://www.embedpdf.com/docs/pdfium/introduction
+  Copyright:
+    2014 PDFium Authors. All rights reserved.
+
+@embedpdf/snippet 2.15.0
+  License(s): MIT
+  Project: None
+  Copyright:
+    2025 CloudPDF
+
+@jsverse/transloco 8.4.0
+  License(s): MIT
+  Project: https://jsverse.gitbook.io/transloco/
+  Copyright:
+    2019-2024 Netanel Basal, Shahar Kazaz, and Itay Oded.
+    Google Inc. All Rights Reserved.
+
+@lucide/angular 1.31.0
+  License(s): ISC, MIT
+  Project: https://lucide.dev/
+  Copyright:
+    2013 present Cole Bemis
+    2026 Lucide Icons and Contributors
+
+@openng/icons 1.0.0
+  License(s): MIT
+  Project: https://www.openng.org/
+  Copyright:
+    2018-2021 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui 2.0.1
+  License(s): MIT
+  Project: https://www.openng.org/
+  Copyright:
+    2007-2014 Josh Bush (digitalbush.com)
+    2016-2026 PrimeTek (as per the PrimeNG community version license)
+    2026 OpenNG
+
+@openng/optimus-ui-themes 2.0.1
+  License(s): MIT
+  Project: None
+  Copyright:
+    2016-2026
+    2026 OpenNG
+
+@stomp/rx-stomp 2.4.0
+  License(s): Apache-2.0
+  Project: https://github.com/stomp-js/rx-stomp#readme
+  Copyright:
+    2018-2020 Deepak Kumar <deepak@kreatio.com>
+
+@stomp/stompjs 7.3.0
+  License(s): Apache-2.0
+  Project: https://github.com/stomp-js/stompjs#readme
+  Copyright:
+    2018-2020 Deepak Kumar <deepak@kreatio.com>
+
+@tanstack/angular-query-experimental 5.102.8
+  License(s): MIT
+  Project: https://tanstack.com/query
+  Copyright:
+    2021 present Tanner Linsley
+
+@tanstack/angular-table 8.21.4
+  License(s): MIT
+  Project: https://tanstack.com/table
+  Copyright:
+    2016 Tanner Linsley
+
+@tanstack/angular-virtual 6.0.2
+  License(s): MIT
+  Project: https://tanstack.com/virtual
+  Copyright:
+    2021 present Tanner Linsley
+
+Apache Commons Compress 1.28.0
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://commons.apache.org/proper/commons-compress/
+  Copyright:
+    Copyright © 2002-2025 The Apache Software Foundation
+
+Apache Commons Text 1.15.0
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://commons.apache.org/proper/commons-text
+  Copyright:
+    Copyright © 2014-2025 The Apache Software Foundation
+
+Apache FreeMarker 2.3.35
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://freemarker.apache.org/
+  Copyright:
+    Copyright © 2015-2018 The Apache Software Foundation
+
+Apache Tika core 4.0.0
+  License(s): Apache-2.0, BSD-2-Clause, META-INF/NOTICE, bsd-simplified-darwin, proprietary-license
+  Project: https://tika.apache.org/
+  Copyright:
+    Copyright © 2007-2026 The Apache Software Foundation
+
+Caffeine cache 3.2.4
+  License(s): Apache-2.0, CC0-1.0
+  Project: https://github.com/ben-manes/caffeine
+  Copyright:
+    2015 Ben Manes. All Rights Reserved.
+
+chart.js 4.5.1
+  License(s): MIT
+  Project: https://www.chartjs.org/
+  Copyright:
+    2014-2024 Chart.js Contributors
+
+chartjs-chart-matrix 3.0.5
+  License(s): MIT
+  Project: https://chartjs-chart-matrix.pages.dev/
+  Copyright:
+    2019-2025 Jukka Kurkela
+
+class-variance-authority 0.7.1
+  License(s): Apache-2.0
+  Project: https://github.com/joe-bell/cva#readme
+  Copyright:
+    2022 Joe Bell
+    2022 Joe Bell. All rights reserved.
+
+com.github.RouHim:jaudiotagger 2.0.27
+  License(s): LGPL 2.1 or later
+  Project: https://github.com/RouHim/jaudiotagger
+
+date-fns 4.4.0
+  License(s): MIT
+  Project: https://github.com/date-fns/date-fns#readme
+  Copyright:
+    2021 Sasha Koss and Lesha Koss https://kossnocorp.mit-license.org
+
+dompurify 3.4.13
+  License(s): Apache-2.0, MPL-2.0
+  Project: https://github.com/cure53/DOMPurify
+  Copyright:
+    None
+
+epub4j 2.1.0
+  License(s): AGPL-3.0-only, AGPL-3.0-or-later, Apache-2.0, BSD-3-Clause
+  Project: https://github.com/grimmory-tools/epub4j
+  Copyright:
+    2006 John Kristian
+    2025-2026 Booklore contributors
+    2025-2026 Grimmory contributors
+    Paul Siegmund and epub4j contributors
+    can be granted or later transferred to another person or organization, at which time
+    page, etc.
+    protectio Read more
+
+flyway-mysql 13.6.0
+  License(s): Apache-2.0
+  Project: https://flywaydb.org/
+  Copyright:
+    2010 - 2026 Red Gate Software Ltd
+
+H2 Database Engine 2.4.240
+  License(s): BSD-3-Clause, EPL-1.0, LGPL-3.0-or-later, MPL-2.0
+  Project: https://h2database.com/
+  Copyright:
+    2000-2005 Marc Alexander Lehmann <schmorp@schmorp.de>
+    2004-2025 H2 Group. Multiple-Licensed under the MPL 2.0,
+    2005 Oren J. Maurice <oymaurice@hazorea.org.il>
+    info: Read more
+
+Hibernate ORM - hibernate-core 7.4.8.Final
+  License(s): Apache-2.0, BSD-3-Clause, CC0-1.0, EPL-2.0
+  Project: https://hibernate.org/orm
+  Copyright:
+    Red Hat Inc. and Hibernate Authors
+
+Jackson BOM 3.2.2
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson-bom
+  Copyright:
+    None
+
+Jackson-annotations 2.21
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/FasterXML/jackson
+  Copyright:
+    Copyright © 2007 Tatu Saloranta (tatu.saloranta@iki.fi)
+
+Jackson-core 3.1.5
+  License(s): Apache-2.0, BSD-2-Clause, BSL-1.0, MIT
+  Project: https://github.com/FasterXML/jackson-core
+  Copyright:
+    2020 Tim Buktu. 2-clause BSD License.
+    2021 The fast_float authors
+    2021 The fast_float authors. MIT License.
+    2022 Tim Buktu
+    Daniel Lemire Read more
+
+jackson-databind 3.1.5
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/FasterXML/jackson
+  Copyright:
+    Copyright © 2007 Tatu Saloranta (tatu.saloranta@iki.fi)
+
+Jakarta XML Binding API 4.0.5
+  License(s): BSD-3-Clause, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: https://github.com/jakartaee/jaxb-api
+  Copyright:
+    None
+
+Java Unrar 8.1.1
+  License(s): unrar
+  Project: https://github.com/junrar/junrar
+  Copyright:
+    None
+
+JAXB Runtime 4.0.9
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception, SAX-PD
+  Project: https://eclipse-ee4j.github.io/jaxb-ri/
+  Copyright:
+    1997, 2021 Oracle and/or its affiliates. All rights reserved.
+    1997, 2022 Oracle and/or its affiliates. All rights reserved.
+    1997, 2023 Oracle and/or its affiliates. All rights reserved.
+    1997, 2025 Oracle and/or its affiliates. All rights reserved.
+    2013, 2022 Oracle and/or its affiliates. All rights reserved.
+    2013, 2023 Oracle and/or its affiliates. All rights reserved.
+    2014, 2021 Oracle and/or its affiliates. All rights reserved.
+    2017, 2021 Oracle and/or its affiliates. All rights reserved.
+    2017, 2022 Oracle and/or its affiliates. All rights reserved.
+    2021, 2022 Oracle and/or its affiliates. All rights reserved.
+    2025 Contributors to the Eclipse Foundation. All rights reserved.
+    2026 Contributors to the Eclipse Foundation. All rights reserved.
+    2026 Oracle and/or its affiliates. All rights reserved.
+    template}"
+    template}</license> Read more
+
+JMH Core 1.37
+  License(s): Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-2.0-with-classpath-exception, MIT, gpl-2.0 WITH oracle-openjdk-classpath-exception-2.0
+  Project: http://openjdk.java.net/projects/code-tools/jmh/
+  Copyright:
+    2000-2011 INRIA, France Telecom
+    2004-2021 Paul R. Holser, Jr.
+
+JMH Generators: Bytecode 1.37
+  License(s): Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-2.0-with-classpath-exception, MIT, gpl-2.0 WITH oracle-openjdk-classpath-exception-2.0
+  Project: http://openjdk.java.net/projects/code-tools/jmh/
+  Copyright:
+    2005, 2014 Oracle and/or its affiliates. All rights reserved.
+
+jsoup Java HTML Parser 1.23.2
+  License(s): Apache-2.0, MIT
+  Project: https://jsoup.org/
+  Copyright:
+    None
+
+lucide-static 1.40.0
+  License(s): ISC, MIT
+  Project: https://lucide.dev/
+  Copyright:
+    2013 present Cole Bemis
+    2026 Lucide Icons and Contributors
+
+MapStruct Core 1.6.3
+  License(s): Apache-2.0
+  Project: https://mapstruct.org/mapstruct/
+  Copyright:
+    MapStruct Authors.
+
+MapStruct Processor 1.6.3
+  License(s): Apache-2.0
+  Project: https://mapstruct.org/mapstruct-processor/
+  Copyright:
+    MapStruct Authors.
+
+mariadb-java-client 3.5.10
+  License(s): LGPL-2.1-or-later
+  Project: https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/
+  Copyright:
+    2012-2014 Monty Program Ab
+    2015-2023 MariaDB Corporation Ab
+    2015-2026 MariaDB Corporation Ab
+
+markdown-it 15.0.1
+  License(s): MIT
+  Project: https://github.com/markdown-it/markdown-it#readme
+  Copyright:
+    2014 Vitaly Puzrin, Alex Kocharin.
+
+Neo Visionaries Internationalization Package 1.29
+  License(s): Apache-2.0
+  Project: https://github.com/TakahikoKawasaki/nv-i18n
+  Copyright:
+    2012-2014 Neo Visionaries Inc.
+    2012-2015 Neo Visionaries Inc.
+    2012-2017 Neo Visionaries Inc.
+    2012-2019 Neo Visionaries Inc.
+    2013-2014 Neo Visionaries Inc.
+    2014-2019 Neo Visionaries Inc. Read more
+
+ng-lazyload-image 9.1.3
+  License(s): MIT
+  Project: https://github.com/tjoskar/ng-lazyload-image#readme
+  Copyright:
+    2016 Oskar Karlsson
+
+ng2-charts 10.0.0
+  License(s): MIT
+  Project: https://github.com/valor-software/ng2-charts#readme
+  Copyright:
+    2023 Dmitriy Shekhovtsov<valorkin@gmail.com>
+    2023 Valor Labs
+    2023 Valor Software
+
+ngx-infinite-scroll 22.0.0
+  License(s): MIT
+  Project: https://github.com/orizens/ngx-infinite-scroll
+  Copyright:
+    None
+
+ngx-sse-client 21.0.0
+  License(s): MIT
+  Project: https://github.com/marcospds/ngx-sse-client
+  Copyright:
+    None
+
+Nimbus JOSE+JWT 10.9.1
+  License(s): Apache-2.0
+  Project: https://bitbucket.org/connect2id/nimbus-jose-jwt
+  Copyright:
+    2012-2016 Connect2id Ltd and contributors.
+    2012-2016 Connect2id Ltd.
+    2012-2018 Connect2id Ltd and contributors.
+    2012-2018 Connect2id Ltd.
+    2012-2019 Connect2id Ltd and contributors.
+    2012-2019 Connect2id Ltd.
+    2012-2020 Connect2id Ltd.
+    2012-2021 Connect2id Ltd and contributors.
+    2012-2021 Connect2id Ltd.
+    2012-2022 Connect2id Ltd.
+    2012-2023 Connect2id Ltd and contributors.
+    2012-2023 Connect2id Ltd.
+    2012-2024 Connect2id Ltd and contributors.
+    2012-2024 Connect2id Ltd.
+    2012-2025 Connect2id Ltd and contributors.
+    2012-2025 Connect2id Ltd.
+    2012-2026 Connect2id Ltd. Read more
+
+Non-Blocking Reactive Foundation for the JVM 3.8.7
+  License(s): Apache-2.0
+  Project: https://github.com/reactor/reactor-core
+  Copyright:
+    2002-2017 the original author or authors.
+    2011-2021 VMware Inc. or its affiliates, All Rights Reserved.
+    2011-2022 VMware Inc. or its affiliates, All Rights Reserved.
+    2015-2021 VMware Inc. or its affiliates, All Rights Reserved.
+    2015-2022 VMware Inc. or its affiliates, All Rights Reserved.
+    2015-2023 VMware Inc. or its affiliates, All Rights Reserved.
+    2015-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2016-2021 VMware Inc. or its affiliates, All Rights Reserved.
+    2016-2022 VMware Inc. or its affiliates, All Rights Reserved.
+    2016-2023 VMware Inc. or its affiliates, All Rights Reserved.
+    2016-2024 VMware Inc. or its affiliates, All Rights Reserved.
+    2016-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2016-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2017-2021 VMware Inc. or its affiliates, All Rights Reserved.
+    2017-2022 VMware Inc. or its affiliates, All Rights Reserved.
+    2017-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2017-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2018-2022 VMware Inc. or its affiliates, All Rights Reserved.
+    2018-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2018-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2019-2021 VMware Inc. or its affiliates, All Rights Reserved.
+    2019-2023 VMware Inc. or its affiliates, All Rights Reserved.
+    2019-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2019-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2020-2021 VMware Inc. or its affiliates, All Rights Reserved.
+    2020-2023 VMware Inc. or its affiliates, All Rights Reserved.
+    2020-2024 VMware Inc. or its affiliates, All Rights Reserved.
+    2020-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2020-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2021-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2021-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2022 VMware Inc. or its affiliates, All Rights Reserved.
+    2022-2024 VMware Inc. or its affiliates, All Rights Reserved.
+    2022-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2022-2026 VMware Inc. or its affiliates, All Rights Reserved.
+    2023 VMware Inc. or its affiliates, All Rights Reserved.
+    2023-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2024 VMware Inc. or its affiliates, All Rights Reserved.
+    2024-2025 VMware Inc. or its affiliates, All Rights Reserved.
+    2025 VMware Inc. or its affiliates, All Rights Reserved. Read more
+
+PDFium4j 1.2.0
+  License(s): Apache-2.0
+  Project: https://github.com/grimmory-tools/PDFium4j
+  Copyright:
+    None
+
+postcss 8.5.26
+  License(s): MIT
+  Project: https://postcss.org/
+  Copyright:
+    2013 Andrey Sitnik <andrey@sitnik.es>
+
+Project Lombok 1.18.48
+  License(s): MIT
+  Project: https://projectlombok.org/
+  Copyright:
+    2009 The Project Lombok Authors.
+    2009-2010 The Project Lombok Authors.
+    2009-2011 The Project Lombok Authors.
+    2009-2012 The Project Lombok Authors.
+    2009-2014 The Project Lombok Authors.
+    2009-2016 The Project Lombok Authors.
+    2009-2017 The Project Lombok Authors.
+    2009-2018 The Project Lombok Authors.
+    2009-2019 The Project Lombok Authors.
+    2009-2020 The Project Lombok Authors.
+    2009-2021 The Project Lombok Authors.
+    2009-2023 The Project Lombok Authors.
+    2009-2024 The Project Lombok Authors.
+    2009-2025 The Project Lombok Authors.
+    2009-2026 The Project Lombok Authors.
+    2010 The Project Lombok Authors.
+    2010-2011 The Project Lombok Authors.
+    2010-2012 The Project Lombok Authors.
+    2010-2013 The Project Lombok Authors.
+    2010-2017 The Project Lombok Authors.
+    2010-2018 The Project Lombok Authors.
+    2010-2019 The Project Lombok Authors.
+    2010-2020 The Project Lombok Authors.
+    2010-2021 The Project Lombok Authors.
+    2010-2023 The Project Lombok Authors.
+    2010-2024 The Project Lombok Authors.
+    2010-2025 The Project Lombok Authors.
+    2010-2026 The Project Lombok Authors.
+    2011 The Project Lombok Authors.
+    2011-2013 The Project Lombok Authors.
+    2011-2015 The Project Lombok Authors.
+    2011-2020 The Project Lombok Authors.
+    2011-2021 The Project Lombok Authors.
+    2011-2025 The Project Lombok Authors.
+    2011-2026 The Project Lombok Authors.
+    2012 The Project Lombok Authors.
+    2012-2013 The Project Lombok Authors.
+    2012-2014 The Project Lombok Authors.
+    2012-2017 The Project Lombok Authors.
+    2012-2019 The Project Lombok Authors.
+    2012-2021 The Project Lombok Authors.
+    2012-2022 The Project Lombok Authors.
+    2012-2024 The Project Lombok Authors.
+    2012-2025 The Project Lombok Authors.
+    2013 The Project Lombok Authors.
+    2013-2014 The Project Lombok Authors.
+    2013-2015 The Project Lombok Authors.
+    2013-2017 The Project Lombok Authors.
+    2013-2018 The Project Lombok Authors.
+    2013-2019 The Project Lombok Authors.
+    2013-2020 The Project Lombok Authors.
+    2013-2021 The Project Lombok Authors.
+    2013-2025 The Project Lombok Authors.
+    2013-2026 The Project Lombok Authors.
+    2014 The Project Lombok Authors.
+    2014-2015 The Project Lombok Authors.
+    2014-2018 The Project Lombok Authors.
+    2014-2020 The Project Lombok Authors.
+    2014-2021 The Project Lombok Authors.
+    2014-2022 The Project Lombok Authors.
+    2014-2023 The Project Lombok Authors.
+    2014-2024 The Project Lombok Authors.
+    2014-2025 The Project Lombok Authors.
+    2014-2026 The Project Lombok Authors.
+    2015 The Project Lombok Authors.
+    2015-2017 The Project Lombok Authors.
+    2015-2019 The Project Lombok Authors.
+    2015-2020 The Project Lombok Authors.
+    2015-2021 The Project Lombok Authors.
+    2015-2024 The Project Lombok Authors.
+    2015-2025 The Project Lombok Authors.
+    2016 The Project Lombok Authors.
+    2016-2021 The Project Lombok Authors.
+    2016-2025 The Project Lombok Authors.
+    2016-2026 The Project Lombok Authors.
+    2017 The Project Lombok Authors.
+    2017-2021 The Project Lombok Authors.
+    2018 The Project Lombok Authors.
+    2018-2021 The Project Lombok Authors.
+    2018-2023 The Project Lombok Authors.
+    2018-2025 The Project Lombok Authors.
+    2018-2026 The Project Lombok Authors.
+    2019 The Project Lombok Authors.
+    2019-2020 The Project Lombok Authors.
+    2019-2025 The Project Lombok Authors.
+    2020 The Project Lombok Authors.
+    2020-2021 The Project Lombok Authors.
+    2020-2022 The Project Lombok Authors.
+    2020-2025 The Project Lombok Authors.
+    2020-2026 The Project Lombok Authors.
+    2021 The Project Lombok Authors.
+    2021-2023 The Project Lombok Authors.
+    2021-2024 The Project Lombok Authors.
+    2022 The Project Lombok Authors.
+    2023 The Project Lombok Authors.
+    2024 The Project Lombok Authors.
+    2024-2025 The Project Lombok Authors.
+    2025 The Project Lombok Authors.
+    2025-2026 The Project Lombok Authors.
+    2026 The Project Lombok Authors. Read more
+
+rxjs 7.8.2
+  License(s): 0BSD, Apache-2.0
+  Project: https://rxjs.dev/
+  Copyright:
+    Microsoft Corporation.
+
+spring-boot-http-client 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-actuator 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-cache 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-data-jpa 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-flyway 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-mail 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-security 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-validation 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-web 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-websocket 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+springdoc-openapi-starter-webmvc-api 3.1.1
+  License(s): Apache-2.0
+  Project: https://springdoc.org/
+  Copyright:
+    2019-2026 the original author or authors.
+
+tailwind-merge 3.6.0
+  License(s): MIT
+  Project: https://github.com/dcastil/tailwind-merge
+  Copyright:
+    2021 Dany Castillo
+
+tslib 2.8.1
+  License(s): 0BSD
+  Project: https://www.typescriptlang.org/
+  Copyright:
+    Microsoft Corporation.
+
+TwelveMonkeys » ImageIO » BMP plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2009 Harald Kuhr
+    2011 Harald Kuhr
+    2014 Harald Kuhr
+    2015 Harald Kuhr
+    2017 Harald Kuhr Read more
+
+TwelveMonkeys » ImageIO » JPEG plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2004 Helmut Dersch
+    2011 Harald Kuhr
+    2012 Harald Kuhr
+    2013 Harald Kuhr
+    2015 Harald Kuhr
+    2015 Michael Martinez
+    2016 Harald Kuhr
+    2016 Herman Kroll
+    2021 Harald Kuhr Read more
+
+TwelveMonkeys » ImageIO » TIFF plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2012 Harald Kuhr
+    2013 Harald Kuhr
+    2014 Harald Kuhr
+    2015 Harald Kuhr
+    2016 Harald Kuhr
+    2017 Harald Kuhr
+    2021 Harald Kuhr
+    2022 Harald Kuhr
+    2023 Harald Kuhr Read more
+
+TwelveMonkeys » ImageIO » WebP plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2017 Brooss, Harald Kuhr
+    2017 Harald Kuhr
+    2020 Harald Kuhr
+    2022 Harald Kuhr Read more
+
+typescript 6.0.3
+  License(s): Apache-2.0, CC-BY-4.0, MIT, Unicode-DFS-2016, W3C-20150513
+  Project: https://www.typescriptlang.org/
+  Copyright:
+    1991-2017 Unicode, Inc. All rights reserved.
+    2018 The Khronos Group Inc.
+    2018 WHATWG (Apple, Google, Mozilla, Microsoft). This work is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International
+    Grant. I grant to you a perpetual (for the duration of the applicable copyright), worldwide, non-exclusive, no-charge, royalty-free, copyright license, without any obligation for accounting to me, to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, distribute, and implement the Specification to the full extent of my copyright interest in the Specification.
+    More considerations for licensors:
+    and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image. b. Adapter's License means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License. c. Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights. d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements. e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License. c. Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights. d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements. e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights. d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements. e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image. b. Adapter's License means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License. c. Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights. d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements. e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and Similar Rights. d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements. e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    and certain other rights specified in the public license below. The following considerations are for informational purposes only, are not exhaustive, and do not form part of our licenses. Considerations for licensors: Our public licenses are intended for use by those authorized to give the public permission to use material in ways otherwise restricted by copyright and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC- licensed material, or material used under an exception or limitation to copyright. More considerations for licensors:
+    and certain other rights that a licensor has authority to grant. Use of the licensed material may still be restricted for other reasons, including because others have copyright or other rights in the material. A licensor may make special requests, such as asking that all changes be marked or described. Although not required by our licenses, you are encouraged to respect those requests where reasonable. More_considerations for the public: wiki.creativecommons.org/Considerations_for_licensees
+    and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC- licensed material, or material used under an exception or limitation to copyright. More considerations for licensors:
+    and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights. d. Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements. e. Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material. f. Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License. g. Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license. h. Licensor means the individual(s) or entity(ies) granting rights under this Public License. i. Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them. j. Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world. k. You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning. Section 2 -- Scope. a. License grant. 1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: a. reproduce and Share the Licensed Material, in whole or in part; and b. produce, reproduce, and Share Adapted Material. 2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions. 3. Term. The term of this Public License is specified in Section 6(a). 4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a) (4) never produces Adapted Material. 5. Downstream recipients. a. Offer from the Licensor -- Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License. b. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material. 6. No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i). b. Other rights. 1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise. 2. Patent and trademark rights are not licensed under this Public License. 3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties. Section 3 -- License Conditions. Your exercise of the Licensed Rights is expressly made subject to the following conditions. a. Attribution. 1. If You Share the Licensed Material (including in modified form), You must: a. retain the following if it is supplied by the Licensor with the Licensed Material: i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated); ii. a copyright notice; iii. a notice that refers to this Public License; iv. a notice that refers to the disclaimer of warranties; v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable; b. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and c. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License. 2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information. 3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable. 4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License. Section 4 -- Sui Generis Database Rights. Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material: a. for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database; b. if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and c. You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database. For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights. Section 5 -- Disclaimer of Warranties and Limitation of Liability. a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU. b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR IN PART, THIS LIMITATION MAY NOT APPLY TO YOU. c. The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability. Section 6 -- Term and Termination. a. This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. b. Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates: 1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or 2. upon express reinstatement by the Licensor. For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License. c. For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License. d. Sections 1, 5, 6, 7, and 8 survive termination of this Public License. Section 7 -- Other Terms and Conditions. a. The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed. b. Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License. Section 8 -- Interpretation. a. For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License. b. To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions. c. No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor. d. Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. ======================================================================= Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the "Licensor." Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark "Creative Commons" or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses. Creative Commons may be contacted at creativecommons.org.
+    grant, you must include an attribution to the Specification in any derivative work you make based on the Specification. That attribution must include, at minimum, the Specification name and version number.
+    or patent rights granted under this Agreement, and any person that person or entity controls.
+    then that use is not regulated by the license. Our licenses grant only permissions under copyright and certain other rights that a licensor has authority to grant. Use of the licensed material may still be restricted for other reasons, including because others have copyright or other rights in the material. A licensor may make special requests, such as asking that all changes be marked or described. Although not required by our licenses, you are encouraged to respect those requests where reasonable. More_considerations for the public: wiki.creativecommons.org/Considerations_for_licensees
+    worldwide, non-exclusive, no-charge, royalty-free, copyright license, without any obligation for accounting to me, to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, distribute, and implement the Specification to the full extent of my copyright interest in the Specification. Read more
+
+uuid 14.0.2
+  License(s): MIT
+  Project: https://github.com/uuidjs/uuid#readme
+  Copyright:
+    2010-2020 Robert Kieffer and other contributors
+
+XZ for Java 1.12
+  License(s): 0BSD
+  Project: https://tukaani.org/xz/java.html
+  Copyright:
+    The XZ for Java authors and contributors
+
+@babel/code-frame 7.29.7
+  License(s): MIT
+  Project: https://babel.dev/docs/en/next/babel-code-frame
+  Copyright:
+    2014 present Sebastian McKenzie and other contributors
+
+@babel/helper-string-parser 7.29.7
+  License(s): MIT
+  Project: https://babel.dev/docs/en/next/babel-helper-string-parser
+  Copyright:
+    2014 present Sebastian McKenzie and other contributors
+
+@babel/helper-validator-identifier 7.29.7
+  License(s): MIT
+  Project: https://www.npmjs.com/package/@babel/helper-validator-identifier
+  Copyright:
+    2014 present Sebastian McKenzie and other contributors
+
+@babel/parser 7.29.8
+  License(s): MIT
+  Project: https://babel.dev/docs/en/next/babel-parser
+  Copyright:
+    2012-2014 by various contributors (see AUTHORS)
+
+@babel/types 7.29.8
+  License(s): MIT
+  Project: https://babel.dev/docs/en/next/babel-types
+  Copyright:
+    2014 present Sebastian McKenzie and other contributors
+
+@embedpdf/core 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/engines 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs/engines/introduction
+  Copyright:
+    2024 CloudPDF, Ji Chang
+
+@embedpdf/fonts-arabic 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-arabic
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-hebrew 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-hebrew
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-jp 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-jp
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-kr 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-kr
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-latin 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-latin
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-sc 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-sc
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-tc 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-tc
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/models 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2024 CloudPDF, Ji Chang
+
+@embedpdf/plugin-annotation 2.15.0
+  License(s): Apache-2.0, MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2026 CloudPDF / EmbedPDF
+
+@embedpdf/plugin-attachment 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-bookmark 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-capture 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-commands 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-document-manager 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-export 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-form 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-fullscreen 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-history 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-i18n 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-interaction-manager 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-pan 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-print 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-redaction 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-render 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-rotate 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-scroll 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-search 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-selection 2.15.0
+  License(s): BSD-3-Clause, MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2010 The Chromium Authors
+
+@embedpdf/plugin-signature 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-spread 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-stamp 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-thumbnail 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-tiling 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-ui 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-viewport 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-zoom 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/utils 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@jridgewell/gen-mapping 0.3.13
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping
+  Copyright:
+    2024 Justin Ridgewell <justin@ridgewell.name>
+
+@jridgewell/remapping 2.3.5
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping
+  Copyright:
+    2024 Justin Ridgewell <justin@ridgewell.name>
+
+@jridgewell/resolve-uri 3.1.2
+  License(s): MIT
+  Project: https://github.com/jridgewell/resolve-uri#readme
+  Copyright:
+    2019 Justin Ridgewell <jridgewell@google.com>
+
+@jridgewell/sourcemap-codec 1.5.5
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec
+  Copyright:
+    2024 Justin Ridgewell <justin@ridgewell.name>
+
+@jridgewell/trace-mapping 0.3.31
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping
+  Copyright:
+    2024 Justin Ridgewell <justin@ridgewell.name>
+
+@jsverse/transloco-utils 8.4.0
+  License(s): MIT
+  Project: https://jsverse.github.io/transloco/
+  Copyright:
+    None
+
+@jsverse/utils 1.0.0-beta.5
+  License(s): MIT
+  Project: https://github.com/jsverse/utils#readme
+  Copyright:
+    None
+
+@kurkle/color 0.3.4
+  License(s): MIT
+  Project: https://github.com/kurkle/color#readme
+  Copyright:
+    2018-2024 Jukka Kurkela
+
+@openng/optimus-ui-motion 2.0.1
+  License(s): MIT
+  Project: None
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-styled 2.0.1
+  License(s): MIT
+  Project: None
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-styles 2.0.1
+  License(s): MIT
+  Project: None
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-utils 2.0.1
+  License(s): MIT
+  Project: None
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@standard-schema/spec 1.1.0
+  License(s): MIT
+  Project: https://standardschema.dev/
+  Copyright:
+    2024 Colin McDonnell
+
+@sveltejs/acorn-typescript 1.0.11
+  License(s): MIT
+  Project: https://github.com/sveltejs/acorn-typescript#readme
+  Copyright:
+    2022 Tyreal Hu
+    2025 The Svelte Team
+
+@tanstack/query-core 5.102.8
+  License(s): MIT
+  Project: https://tanstack.com/query
+  Copyright:
+    2021 present Tanner Linsley
+
+@tanstack/query-devtools 5.102.8
+  License(s): MIT
+  Project: https://tanstack.com/query
+  Copyright:
+    2021 present Tanner Linsley
+    209  Kent C.
+    2099 Kent C. Dodds
+    TanStack Read more
+
+@tanstack/table-core 8.21.3
+  License(s): MIT
+  Project: https://tanstack.com/table
+  Copyright:
+    2016 Tanner Linsley
+    TanStack
+
+@tanstack/virtual-core 3.17.7
+  License(s): MIT
+  Project: https://tanstack.com/virtual
+  Copyright:
+    2021 present Tanner Linsley
+
+@types/estree 1.0.9
+  License(s): MIT
+  Project: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree
+  Copyright:
+    Microsoft Corporation.
+
+@types/trusted-types 2.0.7
+  License(s): MIT
+  Project: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/trusted-types
+  Copyright:
+    Microsoft Corporation.
+
+@typescript-eslint/types 8.67.0
+  License(s): MIT
+  Project: https://typescript-eslint.io/
+  Copyright:
+    2019 typescript-eslint and other contributors
+
+@vue/compiler-core 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/compiler-core#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/compiler-dom 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/compiler-dom#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/compiler-sfc 3.5.34
+  License(s): BSD-3-Clause, MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/compiler-sfc#readme
+  Copyright:
+    2
+    2009-2011 Mozilla Foundation and contributors
+    2011 Mozilla Foundation and contributor
+    2011 Mozilla Foundation and contributors
+    2011 The Closure Compiler Authors. All rights reserved.
+    2014 Mozilla Foundation and contributors
+    jQuery Foundation and other contributors <https://jquery.org/> Read more
+
+@vue/compiler-ssr 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/compiler-ssr#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/reactivity 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/reactivity#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/runtime-core 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/runtime-core#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/runtime-dom 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/runtime-dom#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/server-renderer 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/server-renderer#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+@vue/shared 3.5.34
+  License(s): MIT
+  Project: https://github.com/vuejs/core/tree/main/packages/shared#readme
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+acorn 8.18.0
+  License(s): MIT
+  Project: https://github.com/acornjs/acorn
+  Copyright:
+    2012-2022 by various contributors (see AUTHORS)
+
+Angus Activation Registries 2.0.3
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  Project: https://github.com/eclipse-ee4j/angus-activation
+  Copyright:
+    1997, 2023 Oracle and/or its affiliates. All rights reserved.
+    1997, 2025 Oracle and/or its affiliates. All rights reserved.
+    2021, 2023 Oracle and/or its affiliates. All rights reserved.
+    2022, 2023 Oracle and/or its affiliates. All rights reserved.
+    2022, 2025 Oracle and/or its affiliates. All rights reserved. Read more
+
+Angus Mail Provider 2.0.5
+  License(s): BSD-3-Clause, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: http://eclipse-ee4j.github.io/angus-mail
+  Copyright:
+    1989, 1991 Free Software Foundation, Inc.
+    1997, 2022 Oracle and/or its affiliates. All rights reserved.
+    1997, 2023 Oracle and/or its affiliates. All rights reserved.
+    1997, 2024 Oracle and/or its affiliates. All rights reserved.
+    1997, 2025 Oracle and/or its affiliates. All rights reserved.
+    2005, 2023 Oracle and/or its affiliates. All rights reserved.
+    2005, 2024 Oracle and/or its affiliates. All rights reserved.
+    2008, 2023 Oracle and/or its affiliates. All rights reserved.
+    2009, 2024 Jason Mehrens. All rights reserved.
+    2009, 2024 Oracle and/or its affiliates. All rights reserved.
+    2010, 2023 Oracle and/or its affiliates. All rights reserved.
+    2012, 2023 Oracle and/or its affiliates. All rights reserved.
+    2013, 2023 Jason Mehrens. All rights reserved.
+    2013, 2023 Oracle and/or its affiliates. All rights reserved.
+    2013, 2024 Jason Mehrens. All rights reserved.
+    2013, 2024 Oracle and/or its affiliates. All rights reserved.
+    2014, 2023 Oracle and/or its affiliates. All rights reserved.
+    2015, 2023 Jason Mehrens. All rights reserved.
+    2015, 2023 Oracle and/or its affiliates. All rights reserved.
+    2019, 2023 Oracle and/or its affiliates. All rights reserved.
+    2021 Oracle and/or its affiliates. All rights reserved.
+    2021, 2023 Oracle and/or its affiliates. All rights reserved.
+    2021, 2024 Oracle and/or its affiliates. All rights reserved.
+    2022 Oracle and/or its affiliates. All rights reserved.
+    the software, and Read more
+
+ANTLR 4 Runtime 4.13.2
+  License(s): BSD-3-Clause
+  Project: https://www.antlr.org/
+  Copyright:
+    None
+
+Apache Commons Codec 1.21.0
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://commons.apache.org/proper/commons-codec/
+  Copyright:
+    Copyright © 2002-2026 The Apache Software Foundation
+
+Apache Commons IO 2.22.0
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://commons.apache.org/proper/commons-io/
+  Copyright:
+    Copyright © 2002-2026 The Apache Software Foundation
+
+Apache Commons Lang 3.20.0
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://commons.apache.org/proper/commons-lang/
+  Copyright:
+    Copyright © 2001-2025 The Apache Software Foundation
+
+Apache Commons Logging 1.3.6
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://commons.apache.org/proper/commons-logging/
+  Copyright:
+    Copyright © 2001-2026 The Apache Software Foundation
+
+Apache Commons Math 3.6.1
+  License(s): Apache-2.0, BSD-2-Clause, BSD-3-Clause, META-INF/NOTICE.txt
+  Project: http://commons.apache.org/proper/commons-math/
+  Copyright:
+    Copyright © 2001-2016 The Apache Software Foundation Copyright © 2010-2012 CS Systèmes d'Information
+
+Apache Log4j API 2.25.5
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://logging.apache.org/log4j/3.x/
+  Copyright:
+    Copyright © 1999-2026 The Apache Software Foundation
+
+Apache Log4j to SLF4J Adapter 2.25.5
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://logging.apache.org/log4j/3.x/
+  Copyright:
+    Copyright © 1999-2026 The Apache Software Foundation
+
+argparse 2.0.1
+  License(s): Python-2.0
+  Project: https://github.com/nodeca/argparse#readme
+  Copyright:
+    1991 - 1995 Stichting Mathematisch Centrum Amsterdam,
+    2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010
+    i.e., "Copyright (c)
+
+argparse 3.0.1
+  License(s): PSF-2.0
+  Project: https://github.com/nodeca/argparse#readme
+  Copyright:
+    2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010
+
+aria-query 5.3.1
+  License(s): Apache-2.0
+  Project: https://github.com/A11yance/aria-query#readme
+  Copyright:
+    2020 A11yance
+
+asm 9.0
+  License(s): Apache-2.0, BSD-3-Clause
+  Project: http://asm.ow2.io/
+  Copyright:
+    2000-2011 INRIA, France Telecom
+
+AspectJ Weaver 1.9.25.1
+  License(s): Apache-1.1, BSD-3-Clause, EPL-2.0
+  Project: https://www.eclipse.org/aspectj/
+  Copyright:
+    2000-2011 INRIA, France Telecom
+    2001 The Apache Software Foundation.  All rights
+
+axobject-query 4.1.0
+  License(s): Apache-2.0
+  Project: https://github.com/A11yance/axobject-query#readme
+  Copyright:
+    2020 A11yance
+
+biz.aQute.bnd.annotation 7.1.0
+  License(s): Apache-2.0, EPL-2.0
+  Project: https://bnd.bndtools.org/
+  Copyright:
+    None
+
+Byte Buddy (without dependencies) 1.18.11
+  License(s): Apache-2.0, BSD-3-Clause, META-INF/NOTICE
+  Project: https://bytebuddy.net/
+  Copyright:
+    Copyright ©  project.inceptionYear} - Present ${copyright.holder}
+
+callsites 3.1.0
+  License(s): MIT
+  Project: https://github.com/sindresorhus/callsites#readme
+  Copyright:
+    Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+ClassMate 1.7.3
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/FasterXML/java-classmate
+  Copyright:
+    Copyright © 2007 Tatu Saloranta (tatu.saloranta@iki.fi)
+
+clsx 2.1.1
+  License(s): MIT
+  Project: https://github.com/lukeed/clsx#readme
+  Copyright:
+    Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+
+commonmark-java core 0.30.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/commonmark/commonmark-java
+  Copyright:
+    2015 Atlassian Pty Ltd
+
+commonmark-java extension for strikethrough 0.30.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/commonmark/commonmark-java
+  Copyright:
+    2015 Atlassian Pty Ltd
+
+commonmark-java extension for tables 0.30.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/commonmark/commonmark-java
+  Copyright:
+    2015 Atlassian Pty Ltd
+
+cosmiconfig 8.3.6
+  License(s): MIT
+  Project: https://github.com/cosmiconfig/cosmiconfig#readme
+  Copyright:
+    2015 David Clark
+
+csstype 3.2.3
+  License(s): MIT
+  Project: https://github.com/frenic/csstype#readme
+  Copyright:
+    2017-2018 Fredrik Nicol
+
+devalue 5.8.2
+  License(s): MIT
+  Project: https://github.com/sveltejs/devalue#readme
+  Copyright:
+    2018 19 [these people](https://github.com/rich-harris/devalue/graphs/contributors)
+
+entities 7.0.1
+  License(s): BSD-2-Clause
+  Project: https://github.com/fb55/entities#readme
+  Copyright:
+    Felix Böhm
+
+entities 8.0.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/fb55/entities#readme
+  Copyright:
+    Felix Böhm
+
+error-ex 1.3.4
+  License(s): MIT
+  Project: https://github.com/qix-/node-error-ex#readme
+  Copyright:
+    2015 JD Ballard
+
+error-prone annotations 2.49.0
+  License(s): Apache-2.0
+  Project: https://errorprone.info/
+  Copyright:
+    2014 The Error Prone Authors.
+    2015 The Error Prone Authors.
+    2016 The Error Prone Authors.
+    2017 The Error Prone Authors.
+    2018 The Error Prone Authors.
+    2021 The Error Prone Authors.
+    2023 The Error Prone Authors. Read more
+
+es-toolkit 1.45.1
+  License(s): MIT
+  Project: https://es-toolkit.dev/
+  Copyright:
+    2024 Viva Republica, Inc
+    OpenJS Foundation and other contributors
+
+esm-env 1.2.2
+  License(s): MIT
+  Project: https://github.com/benmccann/esm-env
+  Copyright:
+    2022 Benjamin McCann
+
+esrap 2.3.0
+  License(s): MIT
+  Project: https://github.com/sveltejs/esrap#readme
+  Copyright:
+    2023-2025 these people](https://github.com/sveltejs/esrap/graphs/contributors)
+
+estree-walker 2.0.2
+  License(s): MIT
+  Project: https://github.com/Rich-Harris/estree-walker#readme
+  Copyright:
+    2015 20 [these people](https://github.com/Rich-Harris/estree-walker/graphs/contributors)
+
+flyway-core 12.4.0
+  License(s): Apache-2.0
+  Project: https://flywaydb.org/
+  Copyright:
+    2010 - 2026 Red Gate Software Ltd
+
+HdrHistogram 2.2.2
+  License(s): BSD-2-Clause, CC0-1.0
+  Project: http://hdrhistogram.github.io/HdrHistogram/
+  Copyright:
+    2012, 2013, 2014, 2015, 2016 Gil Tene
+    2014 Matt Warren
+    2014 Michael Barker
+
+Hibernate Models 1.1.2
+  License(s): Apache-2.0
+  Project: https://github.com/hibernate/hibernate-models
+  Copyright:
+    Red Hat Inc. and Hibernate Authors
+
+Hibernate ORM - hibernate-platform 7.4.8.Final
+  License(s): Apache-2.0
+  Project: https://hibernate.org/orm
+  Copyright:
+    None
+
+Hibernate Validator Engine 9.1.3.Final
+  License(s): Apache-2.0, CC0-1.0
+  Project: https://hibernate.org/validator
+  Copyright:
+    Red Hat Inc. and Hibernate Authors
+
+HikariCP 7.0.2
+  License(s): Apache-2.0
+  Project: https://github.com/brettwooldridge/HikariCP
+  Copyright:
+    2013 Brett Wooldridge
+    2013, 2014 Brett Wooldridge
+    2013,2014 Brett Wooldridge
+    2014 Brett Wooldridge
+    2015 Brett Wooldridge
+    2016 Brett Wooldridge
+    2017 Brett Wooldridge
+    2019 Brett Wooldridge
+    2025 Brett Wooldridge
+    inceptionYear}–{currentYear} Brett Wooldridge. All rights reserved.]]></bottom> Read more
+
+import-fresh 3.3.1
+  License(s): MIT
+  Project: https://github.com/sindresorhus/import-fresh#readme
+  Copyright:
+    Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+
+is-arrayish 0.2.1
+  License(s): MIT
+  Project: https://github.com/qix-/node-is-arrayish#readme
+  Copyright:
+    2015 JD Ballard
+
+is-reference 3.0.3
+  License(s): MIT
+  Project: https://github.com/Rich-Harris/is-reference#readme
+  Copyright:
+    None
+
+istack common utility code runtime 4.1.2
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  Project: https://projects.eclipse.org/projects/ee4j
+  Copyright:
+    1997, 2021 Oracle and/or its affiliates. All rights reserved.
+    1997, 2022 Oracle and/or its affiliates. All rights reserved.
+    1997, 2023 Oracle and/or its affiliates. All rights reserved.
+    2017, 2021 Oracle and/or its affiliates. All rights reserved.
+    2019, 2022 Oracle and/or its affiliates. All rights reserved. Read more
+
+Jackson BOM 2.21.5
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson-bom
+  Copyright:
+    None
+
+Jackson datatype: JSR310 2.21.5
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/FasterXML/jackson-modules-java8
+  Copyright:
+    2013 FasterXML.com
+
+Jackson-core 2.21.5
+  License(s): Apache-2.0, BSD-2-Clause, BSL-1.0, MIT
+  Project: https://github.com/FasterXML/jackson-core
+  Copyright:
+    2020 Tim Buktu. 2-clause BSD License.
+    2021 The fast_float authors
+    2021 The fast_float authors. MIT License.
+    2022 Tim Buktu
+    Daniel Lemire Read more
+
+jackson-databind 2.21.5
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/FasterXML/jackson
+  Copyright:
+    Copyright © 2007 Tatu Saloranta (tatu.saloranta@iki.fi)
+
+Jackson-dataformat-YAML 2.21.5
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/FasterXML/jackson-dataformats-text
+  Copyright:
+    Copyright © 2007 Tatu Saloranta (tatu.saloranta@iki.fi)
+
+Jakarta Activation API 2.1.4
+  License(s): BSD-3-Clause, EDL-1.0, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: https://github.com/jakartaee/jaf-api
+  Copyright:
+    None
+
+Jakarta Annotations API 3.0.0
+  License(s): BSD-3-Clause, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: https://projects.eclipse.org/projects/ee4j.ca
+  Copyright:
+    None
+
+Jakarta Dependency Injection 2.0.1
+  License(s): Apache-2.0, GPL-2.0-with-classpath-exception
+  Project: https://github.com/eclipse-ee4j/injection-api
+  Copyright:
+    None
+
+Jakarta Mail API 2.1.5
+  License(s): BSD-3-Clause, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: https://projects.eclipse.org/projects/ee4j
+  Copyright:
+    1989, 1991 Free Software Foundation, Inc.
+    1997, 2021 Oracle and/or its affiliates. All rights reserved.
+    1997, 2023 Oracle and/or its affiliates. All rights reserved.
+    1997, 2025 Oracle and/or its affiliates. All rights reserved.
+    2010, 2023 Oracle and/or its affiliates. All rights reserved.
+    2012, 2023 Oracle and/or its affiliates. All rights reserved.
+    2018, 2023 Oracle and/or its affiliates. All rights reserved.
+    2019 current.year} Eclipse Foundation. All rights reserved.<br>
+    2021 Oracle and/or its affiliates. All rights reserved.
+    2021, 2023 Oracle and/or its affiliates. All rights reserved.
+    exclude</copyright.exclude>
+    exclude>
+    exclude>${project.basedir}/../copyright-exclude</copyright.exclude>
+    exclude}</excludeFile>
+    groupId>
+    ignoreyear>
+    ignoreyear>false</copyright.ignoreyear>
+    ignoreyear}</ignoreYear>
+    maven-plugin</artifactId>
+    scmonly>
+    scmonly>true</copyright.scmonly>
+    scmonly}</scmOnly>
+    the software, and
+    update>
+    update>false</copyright.update>
+    update}</update> Read more
+
+Jakarta Persistence API 3.2.0
+  License(s): BSD-3-Clause, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: https://github.com/jakartaee/persistence
+  Copyright:
+    2007 Eclipse Foundation, Inc. and its licensors.
+    2008, 2019 Oracle and/or its affiliates. All rights reserved.
+    2008, 2020 Oracle and/or its affiliates. All rights reserved.
+    2008, 2023 Oracle and/or its affiliates. All rights reserved.
+    2008, 2024 Oracle and/or its affiliates. All rights reserved.
+    2011, 2023 Oracle and/or its affiliates. All rights reserved.
+    2011, 2024 Oracle and/or its affiliates. All rights reserved.
+    2013, 2023 Oracle and/or its affiliates. All rights reserved.
+    2017, 2023 Oracle and/or its affiliates. All rights reserved.
+    2018, 2024 Oracle and/or its affiliates. All rights reserved.
+    2019 current.year} Eclipse Foundation. All rights reserved.<br>
+    2019, 2023 Oracle and/or its affiliates. All rights reserved.
+    2020, 2021 Oracle and/or its affiliates. All rights reserved.
+    2021, 2023 Oracle and/or its affiliates. All rights reserved.
+    2022 Oracle and/or its affiliates. All rights reserved.
+    2022, 2023 Contributors to the Eclipse Foundation
+    2023 Oracle and/or its affiliates. All rights reserved.
+    2023, 2024 Oracle and/or its affiliates. All rights reserved.
+    exclude</copyright.exclude>
+    exclude>
+    exclude>${project.basedir}/copyright-exclude</copyright.exclude>
+    exclude}</excludeFile>
+    groupId>
+    ignoreyear>
+    ignoreyear>false</copyright.ignoreyear>
+    ignoreyear}</ignoreYear>
+    maven-plugin</artifactId>
+    scmonly>
+    scmonly>true</copyright.scmonly>
+    scmonly}</scmOnly>
+    template</copyright.template>
+    template>
+    template>${project.basedir}/copyright-template</copyright.template>
+    template}</templateFile>
+    update>
+    update>false</copyright.update>
+    update}</update> Read more
+
+Jakarta Validation API 3.1.1
+  License(s): Apache-2.0, GPL-2.0-with-classpath-exception
+  Project: https://beanvalidation.org/
+  Copyright:
+    2019,2023 Eclipse Foundation.<br>
+
+jakarta.transaction API 2.0.1
+  License(s): BSD-3-Clause, EPL-2.0, GPL-2.0-with-classpath-exception
+  Project: https://projects.eclipse.org/projects/ee4j.jta
+  Copyright:
+    None
+
+JAXB Core 4.0.9
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  Project: https://eclipse-ee4j.github.io/jaxb-ri/
+  Copyright:
+    1997, 2021 Oracle and/or its affiliates. All rights reserved.
+    1997, 2022 Oracle and/or its affiliates. All rights reserved.
+    1997, 2023 Oracle and/or its affiliates. All rights reserved.
+    2011, 2021 Oracle and/or its affiliates. All rights reserved.
+    2013, 2022 Oracle and/or its affiliates. All rights reserved.
+    2017, 2021 Oracle and/or its affiliates. All rights reserved.
+    2017, 2022 Oracle and/or its affiliates. All rights reserved.
+    2018, 2022 Oracle and/or its affiliates. All rights reserved.
+    2020, 2022 Oracle and/or its affiliates. All rights reserved.
+    2020, 2023 Oracle and/or its affiliates. All rights reserved.
+    2021 Oracle and/or its affiliates. All rights reserved.
+    2021, 2022 Oracle and/or its affiliates. All rights reserved.
+    2025 Contributors to the Eclipse Foundation. All rights reserved.
+    2025-2026 Contributors to the Eclipse Foundation. All rights reserved.
+    2026 Contributors to the Eclipse Foundation. All rights reserved. Read more
+
+JBoss Logging 3 3.6.3.Final
+  License(s): Apache-2.0
+  Project: https://www.jboss.org/
+  Copyright:
+    2023 Red Hat, Inc.
+
+JetBrains Java Annotations 13.0
+  License(s): Apache-2.0
+  Project: https://github.com/JetBrains/java-annotations
+  Copyright:
+    2000-2009 JetBrains s.r.o.
+    2000-2012 JetBrains s.r.o.
+    2000-2013 JetBrains s.r.o.
+    2006 Sascha Weinreuter Read more
+
+JMH Generators: ASM 1.37
+  License(s): Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-2.0-with-classpath-exception, MIT, gpl-2.0 WITH oracle-openjdk-classpath-exception-2.0
+  Project: http://openjdk.java.net/projects/code-tools/jmh/
+  Copyright:
+    2005, 2014 Oracle and/or its affiliates. All rights reserved.
+
+JMH Generators: Reflection 1.37
+  License(s): Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-2.0-with-classpath-exception, MIT, gpl-2.0 WITH oracle-openjdk-classpath-exception-2.0
+  Project: http://openjdk.java.net/projects/code-tools/jmh/
+  Copyright:
+    2000-2011 INRIA, France Telecom
+    2004-2021 Paul R. Holser, Jr.
+
+JOpt Simple 5.0.4
+  License(s): Apache-2.0, MIT
+  Project: http://jopt-simple.github.io/jopt-simple
+  Copyright:
+    2007-2011 Sonatype, Inc. All rights reserved.
+
+js-tokens 4.0.0
+  License(s): MIT
+  Project: https://github.com/lydell/js-tokens#readme
+  Copyright:
+    2014, 2015, 2016, 2017, 2018 Simon Lydell
+
+js-yaml 4.3.0
+  License(s): MIT
+  Project: https://github.com/nodeca/js-yaml#readme
+  Copyright:
+    2011-2015 by Vitaly Puzrin
+
+JSON in Java 20250517
+  License(s): public-domain
+  Project: https://github.com/douglascrockford/JSON-java
+  Copyright:
+    None
+
+json-parse-even-better-errors 2.3.1
+  License(s): MIT
+  Project: https://github.com/npm/json-parse-even-better-errors#readme
+  Copyright:
+    2017 Kat Marchán
+    npm, Inc.
+
+JSpecify annotations 1.0.1
+  License(s): Apache-2.0
+  Project: https://jspecify.dev/
+  Copyright:
+    2018-2020 The JSpecify Authors.
+    2022 The JSpecify Authors.
+
+JUL to SLF4J bridge 2.0.18
+  License(s): MIT
+  Project: http://www.slf4j.org/
+  Copyright:
+    2004-2011 QOS.ch
+    2004-2022 QOS.ch Sarl (Switzerland)
+
+Kotlin Stdlib 2.3.21
+  License(s): Apache-2.0
+  Project: https://kotlinlang.org/
+  Copyright:
+    2007 Google Inc.
+    2007 present, Stephen Colebourne & Michael Nascimento Santos
+    2010-2015 JetBrains s.r.o.
+    2010-2016 JetBrains s.r.o.
+    2010-2017 JetBrains s.r.o.
+    2010-2018 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license
+    2010-2018 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2019 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2020 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2021 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2022 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2023 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2024 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2025 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2010-2026 JetBrains s.r.o. and Kotlin Programming Language contributors.
+    2011 The Guava Authors
+    Eric Ford & Hubert Holin 2001. Read more
+
+kXML 2 2.3.0
+  License(s): BSD-3-Clause, MIT, public-domain
+  Project: http://kxml.sourceforge.net/kxml2
+  Copyright:
+    2002,2003 Stefan Haustein, Oberhausen, Rhld., Germany
+    2002,2003,2004 Stefan Haustein, Oberhausen, Rhld., Germany
+
+lines-and-columns 1.2.4
+  License(s): MIT
+  Project: https://github.com/eventualbuddha/lines-and-columns#readme
+  Copyright:
+    2015 Brian Donovan
+
+linkify-it 6.1.0
+  License(s): MIT
+  Project: https://github.com/markdown-it/linkify-it#readme
+  Copyright:
+    2015 Vitaly Puzrin.
+
+locate-character 3.0.0
+  License(s): MIT
+  Project: https://gitlab.com/Rich-Harris/locate-character#README
+  Copyright:
+    None
+
+Logback Classic Module 1.5.38
+  License(s): EPL-1.0, EPL-2.0, LGPL-2.1-only
+  Project: http://logback.qos.ch/
+  Copyright:
+    1999-2015 QOS.ch. All rights
+    1999-2015 QOS.ch. All rights reserved.
+    1999-2026 QOS.ch. All rights reserved.
+
+Logback Core Module 1.5.38
+  License(s): EPL-1.0, EPL-2.0, LGPL-2.1-only
+  Project: http://logback.qos.ch/
+  Copyright:
+    1999-2015 QOS.ch. All rights
+    1999-2026 QOS.ch. All rights reserved.
+
+magic-string 0.30.21
+  License(s): MIT
+  Project: https://github.com/Rich-Harris/magic-string#readme
+  Copyright:
+    2018 Rich Harris
+
+mdurl 2.1.0
+  License(s): MIT
+  Project: https://github.com/markdown-it/mdurl#readme
+  Copyright:
+    2015 Vitaly Puzrin, Alex Kocharin.
+    Joyent, Inc. and other Node contributors.
+    Joyent, Inc. and other Node contributors. All rights reserved.
+
+micrometer-commons 1.17.1
+  License(s): Apache-2.0, MIT
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2004-2011 QOS.ch
+    2012 The Netty Project
+    2013 The Netty Project
+    2019 VMware, Inc. Read more
+
+micrometer-core 1.17.1
+  License(s): Apache-2.0, MIT
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2004-2011 QOS.ch
+    2012 The Netty Project
+    2013 The Netty Project
+    2019 VMware, Inc. Read more
+
+micrometer-jakarta9 1.17.1
+  License(s): Apache-2.0
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2002-2023 the original author or authors.
+    2023 VMware, Inc.
+    2024 VMware, Inc.
+    2025 VMware, Inc. Read more
+
+micrometer-observation 1.17.1
+  License(s): Apache-2.0
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2002-2021 the original author or authors.
+    2021 VMware, Inc.
+    2022 VMware, Inc.
+    2023 VMware, Inc.
+    2024 VMware, Inc.
+    2025 VMware, Inc.
+    2026 VMware, Inc. Read more
+
+nanoid 3.3.18
+  License(s): MIT
+  Project: https://github.com/ai/nanoid#readme
+  Copyright:
+    2017 Andrey Sitnik <andrey@sitnik.ru>
+
+okio 3.17.0
+  License(s): Apache-2.0
+  Project: https://github.com/lysine-dev/okio/
+  Copyright:
+    2014 Square Inc.
+    2014 Square, Inc.
+    2015 Square, Inc.
+    2016 Square, Inc.
+    2017 Square, Inc.
+    2018 Square, Inc.
+    2019 Square, Inc.
+    2020 Square, Inc.
+    2020 Square, Inc. and others.
+    2021 Square, Inc.
+    2023 Square, Inc.
+    2024 Square, Inc.
+    2025 Square, Inc. Read more
+
+okio 3.17.0
+  License(s): Apache-2.0
+  Project: https://github.com/lysine-dev/okio/
+  Copyright:
+    2014 Square, Inc.
+    2015 Square, Inc.
+    2016 Square, Inc.
+    2017 Square, Inc.
+    2018 Square, Inc.
+    2019 Square, Inc.
+    2020 Square, Inc.
+    2020 Square, Inc. and others.
+    2021 Square, Inc.
+    2024 Square, Inc.
+    2025 Square, Inc. Read more
+
+org.osgi:org.osgi.annotation.bundle 2.0.0
+  License(s): Apache-2.0
+  Project: https://docs.osgi.org/
+  Copyright:
+    Contributors to the Eclipse Foundation
+
+org.osgi:org.osgi.annotation.versioning 1.1.2
+  License(s): Apache-2.0
+  Project: https://docs.osgi.org/
+  Copyright:
+    Contributors to the Eclipse Foundation
+
+org.osgi:org.osgi.resource 1.0.0
+  License(s): Apache-2.0
+  Project: https://www.osgi.org/
+  Copyright:
+    OSGi Alliance (2011, 2013). All Rights Reserved.
+    OSGi Alliance (2012, 2013). All Rights Reserved.
+    OSGi Alliance (2012, 2014). All Rights Reserved.
+    OSGi Alliance (2014). All Rights Reserved.
+    yyyy] [name of copyright owner] Read more
+
+org.osgi:org.osgi.service.serviceloader 1.0.0
+  License(s): Apache-2.0
+  Project: http://www.osgi.org/
+  Copyright:
+    OSGi Alliance (2012, 2013). All Rights Reserved.
+    OSGi Alliance (2012, 2014). All Rights Reserved.
+    yyyy] [name of copyright owner]
+
+parent-module 1.0.1
+  License(s): MIT
+  Project: https://github.com/sindresorhus/parent-module#readme
+  Copyright:
+    Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+parse-json 5.2.0
+  License(s): MIT
+  Project: https://github.com/sindresorhus/parse-json#readme
+  Copyright:
+    Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+
+parse5 8.0.1
+  License(s): MIT
+  Project: https://parse5.js.org/
+  Copyright:
+    2013-2019 Ivan Nikulin (ifaaan@gmail.com, https://github.com/inikulin)
+
+path-type 4.0.0
+  License(s): MIT
+  Project: https://www.npmjs.com/package/path-type
+  Copyright:
+    Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+picocolors 1.1.1
+  License(s): ISC
+  Project: https://github.com/alexeyraspopov/picocolors#readme
+  Copyright:
+    2021-2024 Oleksii Raspopov, Kostiantyn Denysov, Anton Verinov
+
+preact 10.29.8
+  License(s): MIT
+  Project: https://preactjs.com/
+  Copyright:
+    2015 present Jason Miller
+
+punycode.js 2.3.1
+  License(s): MIT
+  Project: https://mths.be/punycode
+  Copyright:
+    Mathias Bynens <https://mathiasbynens.be/>
+
+react 19.2.6
+  License(s): MIT
+  Project: https://react.dev/
+  Copyright:
+    Meta Platforms, Inc. and affiliates.
+
+react-dom 19.2.6
+  License(s): MIT
+  Project: https://react.dev/
+  Copyright:
+    2011 Gary Court
+    Meta Platforms, Inc. and affiliates.
+
+reactive-streams 1.0.4
+  License(s): CC-BY-1.0, mit-0
+  Project: http://www.reactive-streams.org/
+  Copyright:
+    None
+
+resolve-from 4.0.0
+  License(s): MIT
+  Project: https://www.npmjs.com/package/resolve-from
+  Copyright:
+    Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+scheduler 0.27.0
+  License(s): MIT
+  Project: https://react.dev/
+  Copyright:
+    Meta Platforms, Inc. and affiliates.
+
+SLF4J API Module 2.0.18
+  License(s): MIT
+  Project: http://www.slf4j.org/
+  Copyright:
+    2004-2011 QOS.ch
+    2004-2019 QOS.ch
+    2004-2021 QOS.ch
+    2004-2022 QOS.ch
+    2004-2022 QOS.ch Sarl (Switzerland)
+    2004-2024 QOS.ch Read more
+
+SnakeYAML 2.6
+  License(s): Apache-2.0
+  Project: https://codeberg.org/snakeyaml/snakeyaml
+  Copyright:
+    2008 Google Inc.
+    2008 SnakeYAML
+
+source-map-js 1.2.1
+  License(s): BSD-3-Clause
+  Project: https://github.com/7rulnik/source-map-js
+  Copyright:
+    2009-2011 Mozilla Foundation and contributors
+    2011 Mozilla Foundation and contributors
+    2011 The Closure Compiler Authors. All rights reserved.
+    2014 Mozilla Foundation and contributors Read more
+
+Spring AOP 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring Aspects 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring Beans 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring Context 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring Context Support 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+    2002-2019 the original author or authors.
+
+Spring Core 7.0.9
+  License(s): Apache-2.0, BSD-3-Clause
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2000-2005 INRIA, France Telecom
+    2000-2011 INRIA, France Telecom
+
+Spring Data Core 4.1.1
+  License(s): Apache-2.0, META-INF/notice.txt
+  Project: https://spring.io/projects/spring-data
+  Copyright:
+    Copyright © 2010-2026 Pivotal Software, Inc.
+
+Spring Data JPA 4.1.1
+  License(s): Apache-2.0, META-INF/notice.txt
+  Project: https://projects.spring.io/spring-data-jpa
+  Copyright:
+    Copyright © 2015-2026 Pivotal Software, Inc.
+
+Spring Expression Language (SpEL) 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring JDBC 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+    2025 present the original author or authors.
+
+Spring Messaging 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+    2024 present the original author or authors.
+
+Spring Object/Relational Mapping 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+    2025 present the original author or authors.
+
+Spring Transaction 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring Web 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+    2002-2021 the original author or authors.
+    2023 present the original author or authors.
+
+Spring Web MVC 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+Spring WebSocket 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002 present the original author or authors.
+
+spring-boot 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-actuator 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-actuator-autoconfigure 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-autoconfigure 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-cache 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-data-commons 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-data-jpa 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-flyway 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-health 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-hibernate 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-http-converter 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-jackson 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-jdbc 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-jpa 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-mail 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-micrometer-metrics 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-micrometer-observation 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-persistence 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-security 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-servlet 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-sql 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-jackson 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-jdbc 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-logging 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-micrometer-metrics 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-tomcat 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-tomcat-runtime 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-starter-webmvc 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-tomcat 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-transaction 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-validation 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-web-server 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-webmvc 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-boot-websocket 4.1.1
+  License(s): Apache-2.0, META-INF/NOTICE.txt
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright © 2012-2026 VMware, Inc.
+
+spring-security-config 7.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2004 present the original author or authors.
+
+spring-security-core 7.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2004 present the original author or authors.
+    2004, 2005, 2006 Acegi Technology Pty Limited
+
+spring-security-crypto 7.1.1
+  License(s): Apache-2.0, ISC
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2006 Damien Miller <djm@mindrot.org>
+
+spring-security-web 7.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2004 present the original author or authors.
+    2004, 2005, 2006 Acegi Technology Pty Limited
+    2004, 2005, 2006, 2009 Acegi Technology Pty Limited
+
+springdoc-openapi-starter-common 3.1.1
+  License(s): Apache-2.0
+  Project: https://springdoc.org/
+  Copyright:
+    2019-2026 the original author or authors.
+    2025 the original author or authors.
+
+svelte 5.55.9
+  License(s): MIT
+  Project: https://svelte.dev/
+  Copyright:
+    2016-2025 Svelte Contributors](https://github.com/sveltejs/svelte/graphs/contributors)
+
+swagger-annotations-jakarta 2.2.55
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/swagger-api/swagger-core
+  Copyright:
+    Copyright © 2015 SmartBear Software Inc.
+
+swagger-core-jakarta 2.2.55
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/swagger-api/swagger-core
+  Copyright:
+    Copyright © 2015 SmartBear Software Inc.
+
+swagger-models-jakarta 2.2.55
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://github.com/swagger-api/swagger-core
+  Copyright:
+    Copyright © 2015 SmartBear Software Inc.
+
+tomcat-embed-core 11.0.24
+  License(s): Apache-2.0, CC0-1.0, CDDL-1.0, CDDL-1.1, EPL-2.0, GPL-2.0-with-classpath-exception, META-INF/NOTICE
+  Project: https://tomcat.apache.org/
+  Copyright:
+    Copyright © 1999-2026 The Apache Software Foundation
+
+tomcat-embed-el 11.0.24
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://tomcat.apache.org/
+  Copyright:
+    Copyright © 1999-2026 The Apache Software Foundation
+
+tomcat-embed-websocket 11.0.24
+  License(s): Apache-2.0, META-INF/NOTICE
+  Project: https://tomcat.apache.org/
+  Copyright:
+    Copyright © 1999-2026 The Apache Software Foundation
+
+TwelveMonkeys » Common » Image 3.15.0
+  License(s): Apache-1.1, BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys
+  Copyright:
+    2000 The Apache Software Foundation. All rights reserved.
+    2008 Harald Kuhr
+
+TwelveMonkeys » Common » IO 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys
+  Copyright:
+    2008 Harald Kuhr
+    2013 Harald Kuhr
+
+TwelveMonkeys » Common » Language support 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys
+  Copyright:
+    2008 Harald Kuhr
+    2009 Harald Kuhr
+
+TwelveMonkeys » ImageIO » Core 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2008 Harald Kuhr
+    2009 Harald Kuhr
+    2011 Harald Kuhr
+    2013 Harald Kuhr
+    2014 Harald Kuhr
+    2015 Harald Kuhr
+    2016 Harald Kuhr
+    2021 Harald Kuhr
+    2022 Harald Kuhr
+    2026 Harald Kuhr Read more
+
+TwelveMonkeys » ImageIO » Metadata 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2009 Harald Kuhr
+    2010 Harald Kuhr
+    2011 Harald Kuhr
+    2012 Harald Kuhr
+    2013 Harald Kuhr
+    2014 Harald Kuhr
+    2015 Harald Kuhr
+    2018 Harald Kuhr Read more
+
+TXW2 Runtime 4.0.9
+  License(s): BSD-3-Clause, EDL-1.0, GPL-2.0-with-classpath-exception, SAX-PD
+  Project: https://eclipse-ee4j.github.io/jaxb-ri/
+  Copyright:
+    None
+
+uc.micro 3.0.0
+  License(s): MIT
+  Project: https://github.com/markdown-it/uc.micro#readme
+  Copyright:
+    Mathias Bynens <https://mathiasbynens.be/>
+
+vue 3.5.34
+  License(s): MIT
+  Project: https://vuejs.org/
+  Copyright:
+    2018 present, Yuxi (Evan) You
+
+XML Pull Parsing API 1.1.3.4d_b4_min
+  License(s): public-domain
+  Project: http://www.xmlpull.org/
+  Copyright:
+    None
+
+zimmerframe 1.1.4
+  License(s): MIT
+  Project: https://github.com/sveltejs/zimmerframe#readme
+  Copyright:
+    2023 these people](https://github.com/Rich-Harris/zimmerframe/graphs/contributors)
+
+zod 4.3.6
+  License(s): MIT
+  Project: https://zod.dev/
+  Copyright:
+    2025 Colin McDonnell
+
+LICENSE LOCATION
+-------------------
+Full licenses text can be found in folder third-party/licenses.
+
