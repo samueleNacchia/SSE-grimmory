@@ -1292,6 +1292,14 @@ export class MetadataViewerComponent implements OnInit, AfterViewChecked {
       : this.urlHelper.getCoverUrl(book.id, book.metadata?.coverUpdatedOn);
   }
 
+  getBookDirectThumbnailUrl(book: Book): string | null {
+    const isAudiobook = book.primaryFile?.bookType === 'AUDIOBOOK';
+    return isAudiobook
+      ? this.urlHelper.getAudiobookCoverUrl(book.id, book.metadata?.audiobookCoverUpdatedOn)
+      : this.urlHelper.getDirectThumbnailUrl(book.id, book.metadata?.coverUpdatedOn);
+
+  }
+
   // Comic metadata helpers
   isComicBook(book: Book): boolean {
     return book?.primaryFile?.bookType === 'CBX';

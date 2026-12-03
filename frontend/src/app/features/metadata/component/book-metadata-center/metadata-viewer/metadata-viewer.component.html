@@ -6,7 +6,7 @@
         <div class="cover-wrapper">
 
           <app-cover
-            [src]="getBookCoverUrl(book)"
+            [src]="getBookDirectThumbnailUrl(book)"
             [title]="book.metadata?.title"
             [authors]="book.metadata?.authors ?? []"
             [natural]="true"
@@ -441,7 +441,7 @@
             <div class="metadata-item">
               <span class="metadata-key">{{ t('metadataMatchLabel') }}</span>
               @if (book?.metadataMatchScore !== null && book?.metadataMatchScore !== undefined) {
-                <span role="button" tabindex="0" (click)="goToMatchScoreRange(book?.metadataMatchScore!)" (keydown.enter)="goToMatchScoreRange(book?.metadataMatchScore!)" style="cursor: pointer;">
+                <span class="clickable-metadata-value" role="button" tabindex="0" (click)="goToMatchScoreRange(book?.metadataMatchScore!)" (keydown.enter)="goToMatchScoreRange(book?.metadataMatchScore!)">
                   <app-tag size="3xs" variant="pill" [color]="getMatchScoreColor(book?.metadataMatchScore!)">
                     {{ (book?.metadataMatchScore!) | number:'1.0-0' }}%
                   </app-tag>
@@ -469,7 +469,7 @@
             <div class="metadata-item">
               <span class="metadata-key">{{ t('readStatusLabel') }}</span>
               <span class="metadata-value-group">
-                <span role="button" tabindex="0" (click)="goToReadStatus(selectedReadStatus)" (keydown.enter)="goToReadStatus(selectedReadStatus)" style="cursor: pointer;">
+                <span class="clickable-metadata-value" role="button" tabindex="0" (click)="goToReadStatus(selectedReadStatus)" (keydown.enter)="goToReadStatus(selectedReadStatus)">
                   <app-tag size="3xs" variant="pill" [color]="getStatusColor(selectedReadStatus)">
                     {{ getStatusLabel(selectedReadStatus) }}
                   </app-tag>
@@ -533,13 +533,13 @@
                   } @else {
                     <span class="metadata-value-group">
                       <p-datepicker
+                        class="finished-date-picker"
                         [(ngModel)]="editDateFinished"
                         dateFormat="dd-M-yy"
                         size="small"
                         [showIcon]="true"
                         [iconDisplay]="'input'"
-                        appendTo="body"
-                        [style]="{ 'width': '125px', 'font-size': '12px' }">
+                        appendTo="body">
                       </p-datepicker>
                       <p-button rounded icon="pi pi-check" size="small" severity="success" text (onClick)="saveDateFinished(book)" [pTooltip]="t('saveDate')"></p-button>
                       <p-button rounded icon="pi pi-times" size="small" severity="danger" text (onClick)="cancelDateFinishedEdit()" [pTooltip]="'common.cancel' | transloco"></p-button>

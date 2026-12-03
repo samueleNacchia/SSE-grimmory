@@ -54,7 +54,7 @@
                 <i class="pi pi-book"></i> {{ t('ebookCover') }}
               </div>
               <app-cover
-                style="width: 200px; height: 280px;"
+                class="ebook-cover-preview"
                 [src]="urlHelper.getCoverUrl(currentBook.id, currentBook.metadata?.coverUpdatedOn)"
                 [title]="currentBook.metadata?.title"
                 [authors]="currentBook.metadata?.authors ?? []"
@@ -67,8 +67,7 @@
                 <i class="pi pi-headphones"></i> {{ t('audiobookCover') }}
               </div>
               <app-cover
-                class="square-cover"
-                style="width: 200px; height: 200px;"
+                class="square-cover audiobook-cover-preview"
                 [src]="urlHelper.getAudiobookCoverUrl(currentBook.id, currentBook.metadata?.audiobookCoverUpdatedOn)"
                 [title]="currentBook.metadata?.title"
                 [authors]="currentBook.metadata?.authors ?? []"
