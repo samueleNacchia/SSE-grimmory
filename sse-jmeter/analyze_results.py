@@ -478,11 +478,11 @@ def generate_stress_elbow_plot(curve_df: pd.DataFrame, output_png: str = STRESS_
         ax2.axhline(0.0, color="#555555", linestyle=":", linewidth=1.0, alpha=0.8)
         ax2.set_ylim(err_bottom, err_top)
         ax2.set_ylabel("Tasso di Errore (%)", fontsize=10.5, fontweight="bold")
-        ax2.set_xlabel("Utenti Concorrenti / Thread (allThreads, bucket da 5)", fontsize=10.5, fontweight="bold")
+        ax2.set_xlabel("Utenti Concorrenti / Thread", fontsize=10.5, fontweight="bold")
         ax2.grid(True, linestyle=":", alpha=0.55)
         ax2.legend(loc="upper left", frameon=True)
     else:
-        ax1.set_xlabel("Utenti Concorrenti / Thread (allThreads, bucket da 5)", fontsize=10.5, fontweight="bold")
+        ax1.set_xlabel("Utenti Concorrenti / Thread", fontsize=10.5, fontweight="bold")
 
     plt.tight_layout()
     fig.savefig(output_png)
@@ -494,7 +494,7 @@ def generate_spike_plot(spike_df: pd.DataFrame, output_png: str = SPIKE_PLOT_PNG
     if spike_df.empty:
         return
 
-    fig, (ax1, ax2, ax3) = plt.subplots(3, 1, figsize=(11, 10), sharex=True, dpi=150, gridspec_kw={"height_ratios": [2.2, 2.2, 1.1]})
+    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(11, 8.2), sharex=True, dpi=150)
     colors = ["#1f77b4", "#2ca02c", "#d62728", "#9467bd"]
     phases = sorted(spike_df["phase"].unique(), key=lambda p: (0 if p == "baseline" else 1, p))
 
@@ -503,7 +503,11 @@ def generate_spike_plot(spike_df: pd.DataFrame, output_png: str = SPIKE_PLOT_PNG
         agg = (
             spike_df[spike_df["phase"] == phase]
             .groupby("elapsed_s", as_index=False)
-            .agg(throughput_rps=("throughput_rps", "median"), throughput_std=("throughput_rps", "std"), latency_p95_ms=("latency_p95_ms", "median"), active_users=("active_users", "median"))
+            .agg(
+                throughput_rps=("throughput_rps", "median"),
+                throughput_std=("throughput_rps", "std"),
+                latency_p95_ms=("latency_p95_ms", "median"),
+            )
             .sort_values("elapsed_s")
         )
         agg["throughput_std"] = agg["throughput_std"].fillna(0.0)
@@ -531,9 +535,6 @@ def generate_spike_plot(spike_df: pd.DataFrame, output_png: str = SPIKE_PLOT_PNG
             arrowprops=dict(arrowstyle="->", color=color, lw=1.1),
         )
 
-        if agg["active_users"].notna().any():
-            ax3.step(agg["elapsed_s"], agg["active_users"], where="post", linewidth=2.0, color=color, label=f"{phase} utenti")
-
     ax1.set_title("Spike Test: Risposta al Picco Improvviso e Tempo di Recupero", fontsize=12.5, fontweight="bold", pad=12)
     ax1.set_ylabel("Throughput (req/s)", fontsize=10.5, fontweight="bold")
     ax2.set_yscale("log")
@@ -541,10 +542,9 @@ def generate_spike_plot(spike_df: pd.DataFrame, output_png: str = SPIKE_PLOT_PNG
     ax2.set_yticks([10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 15000, 30000])
     ax2.yaxis.set_major_formatter(ScalarFormatter())
     ax2.set_ylabel("Latenza p95 (ms - log)", fontsize=10.5, fontweight="bold")
-    ax3.set_xlabel("Tempo Trascorso (s)", fontsize=10.5, fontweight="bold")
-    ax3.set_ylabel("Utenti Attivi", fontsize=10.5, fontweight="bold")
+    ax2.set_xlabel("Tempo Trascorso (s)", fontsize=10.5, fontweight="bold")
 
-    for ax in (ax1, ax2, ax3):
+    for ax in (ax1, ax2):
         ax.grid(True, which="both", linestyle=":", alpha=0.55)
         ax.legend(loc="upper right", frameon=True)
 
@@ -552,7 +552,6 @@ def generate_spike_plot(spike_df: pd.DataFrame, output_png: str = SPIKE_PLOT_PNG
     fig.savefig(output_png)
     plt.close(fig)
     print(f"Grafico Spike Test salvato: {output_png}")
-
 
 def generate_soak_plot(soak_df: pd.DataFrame, output_png: str = SOAK_PLOT_PNG):
     """Genera il grafico del Soak Test: Secondi trascorsi vs Throughput (req/s)."""
