@@ -30,10 +30,7 @@ type CoverAuthors = string | string[];
   imports: [Image],
   templateUrl: './cover.component.html',
   host: {
-    class: 'block w-full',
-    '[class.h-full]': '!natural()',
-    '[class.h-auto]': 'natural()',
-    '(window:popstate)': 'closePreview()',
+    class: 'block w-auto h-auto',
   },
 })
 export class CoverComponent {
@@ -56,9 +53,7 @@ export class CoverComponent {
   });
   protected readonly color = computed(() => coverColorFor(this.title() ?? '', this.authorsLabel()));
   protected readonly imageClass = computed(() => [
-    'cover-img block w-full rounded-[inherit]',
-    this.natural() ? 'h-auto' : 'h-full',
-    this.fit() === 'cover' ? 'object-cover' : 'object-contain',
+    'cover-img block w-auto h-auto max-w-none rounded-[inherit]',
   ].join(' '));
 
   protected readonly showImage = computed(() => !!this.src() && this.failedSrc() !== this.src());

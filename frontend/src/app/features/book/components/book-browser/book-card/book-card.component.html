@@ -95,7 +95,7 @@
            role="button"
            tabindex="0"
            [attr.aria-label]="'book.card.alt.readStatusMenu' | transloco">
-        <i [class]="readStatusIcon()" style="font-size: 0.9rem"></i>
+        <i [class]="readStatusIcon()" class="read-status-icon"></i>
       </div>
       <p-tieredmenu #readStatusMenu [model]="readStatusMenuItems()" [popup]="true" appendTo="body"></p-tieredmenu>
       <h4 class="book-title"
