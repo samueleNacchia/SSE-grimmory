@@ -2,8 +2,9 @@ import json
 import sys
 from pathlib import Path
 
-BASELINE_FILE = Path("jmh-baseline.json")
-IMPROVEMENTS_FILE = Path("jmh-improvements.json")
+JMH_DIR = Path(__file__).resolve().parent / "sse-reports/jmh"
+BASELINE_FILE = JMH_DIR / "jmh-baseline.json"
+IMPROVEMENTS_FILE = JMH_DIR / "jmh-improvements.json"
 
 UNIT_TO_US = {
     "ns/op": 1e-3,

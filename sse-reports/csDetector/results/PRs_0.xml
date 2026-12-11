@@ -1,0 +1,847 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="imajes" />
+    <node id="Michael-Tanzer" />
+    <node id="Copilot" />
+    <node id="WorldTeacher" />
+    <node id="N00byKing" />
+    <node id="jborza" />
+    <node id="jpdck" />
+    <node id="JVT038" />
+    <node id="judelgadoc" />
+    <node id="afairgiant" />
+    <node id="astappiev" />
+    <node id="Zacxen" />
+    <node id="piffio" />
+    <node id="utafrali" />
+    <node id="imnotjames" />
+    <node id="graypawn" />
+    <node id="github-advanced-security[bot]" />
+    <node id="dsmouse" />
+    <node id="tuomasmakinen" />
+    <node id="ZYancey" />
+    <node id="WestwardWinds" />
+    <node id="peterfortuin" />
+    <node id="obviouslyallie" />
+    <node id="altotin" />
+    <node id="balazs-szucs" />
+    <node id="gtronset" />
+    <node id="nicr9" />
+    <node id="riccardo-casazza" />
+    <node id="semantic-release-bot" />
+    <node id="Extragulp" />
+    <node id="acx10" />
+    <node id="zachyale" />
+    <node id="alexhb1" />
+    <node id="pedronave" />
+    <node id="NamLe029" />
+    <node id="moaedy" />
+    <node id="jmatraszek" />
+    <node id="weblate" />
+    <node id="DeeWooo" />
+    <node id="dpieski" />
+    <node id="TheBrandonMorris" />
+    <node id="AnonTester" />
+    <node id="0xstillb" />
+    <node id="pyrox0" />
+    <node id="AliAbuelkheir" />
+    <node id="sabrina553" />
+    <node id="KuntaMallikRaj" />
+    <node id="milktoastrat" />
+    <node id="oleastre" />
+    <node id="bussardrobbie" />
+    <node id="rkram5424" />
+    <node id="ghostdiverr" />
+    <node id="rubengarciam" />
+    <node id="Wendigogo" />
+    <node id="monsagri" />
+    <node id="thibaultamartin" />
+    <node id="opisaac9001" />
+    <node id="lukas-hetzenecker" />
+    <node id="hwine" />
+    <node id="kemko" />
+    <node id="dissonantP" />
+    <node id="podalanga" />
+    <node id="cdome" />
+    <node id="sporkbyspork" />
+    <node id="abhinavdiwakar42" />
+    <node id="aisaiev" />
+    <node id="CounterClops" />
+    <node id="Rvby1" />
+    <node id="mhlgio" />
+    <node id="TeKK39" />
+    <node id="pkuehne" />
+    <node id="benjitobz" />
+    <node id="chernesk" />
+    <node id="crowdin-bot" />
+    <node id="xthree" />
+    <node id="ZeroDot1" />
+    <node id="black-dragon74" />
+    <node id="mohithvardhan002" />
+    <node id="nfvelten" />
+    <node id="prakunin" />
+    <node id="itsalljustdata" />
+    <node id="a10kiloham" />
+    <node id="Terminal-Grasshopper" />
+    <node id="pixelsquared" />
+    <node id="lixiaoyu0123" />
+    <node id="webysther" />
+    <node id="king-407" />
+    <node id="gaetan-petit" />
+    <node id="paulbovbel" />
+    <node id="wesamjabali" />
+    <node id="dawidgora" />
+    <node id="Fryuni" />
+    <node id="Marcelwalter" />
+    <node id="farfromrefug" />
+    <node id="fxousselin" />
+    <node id="idriss-mechkene" />
+    <node id="malopez00" />
+    <node id="im-eliminator" />
+    <node id="lugaetsch" />
+    <node id="petite-montagne" />
+    <node id="munawiki" />
+    <node id="SergeiAK" />
+    <node id="ftibi93" />
+    <node id="RawatDevanshu" />
+    <node id="terminalchai" />
+    <node id="pgaskin" />
+    <node id="nightt5879" />
+    <node id="jo2904" />
+    <node id="leandroltz0" />
+    <node id="SoulFirePhoenix" />
+    <node id="geneliu" />
+    <node id="rdatajunk-star" />
+    <node id="liquidate" />
+    <node id="nitinveeramalla" />
+    <node id="Bantako" />
+    <node id="davemachado" />
+    <node id="warreth" />
+    <node id="doors-of-perspective" />
+    <node id="irenesilvadev" />
+    <node id="AhmedAyman77" />
+    <node id="santigut123" />
+    <node id="shu-chen-dot-ca" />
+    <node id="zanivann" />
+    <node id="Hakumarachi" />
+    <node id="jstoneky" />
+    <node id="NichaesMol" />
+    <node id="narayandesai" />
+    <node id="cra21k" />
+    <node id="alphasquare404" />
+    <node id="Kabika82" />
+    <node id="kyndadumb" />
+    <node id="koma52" />
+    <node id="RealSkinnyBoy" />
+    <node id="Stixil" />
+    <node id="scootsy" />
+    <node id="claude" />
+    <node id="Stillb" />
+    <node id="wyi184246-creator" />
+    <node id="s0len" />
+    <node id="Abhivic000" />
+    <node id="Feb999" />
+    <node id="RoelandK" />
+    <node id="simkin" />
+    <node id="mvanhorn" />
+    <node id="elafargue" />
+    <node id="samson30" />
+    <node id="raphkun" />
+    <node id="ChococookieOS" />
+    <node id="bferd" />
+    <node id="entropi" />
+    <node id="Martreides" />
+    <node id="viradiyashivali-cmd" />
+    <node id="himanchalkaushale" />
+    <node id="dschafer" />
+    <node id="iamntz" />
+    <node id="ssskay" />
+    <node id="hakan42" />
+    <node id="pedroespecial101" />
+    <node id="beudbeud" />
+    <edge source="imajes" target="Michael-Tanzer" />
+    <edge source="imajes" target="Copilot" />
+    <edge source="imajes" target="WorldTeacher" />
+    <edge source="imajes" target="N00byKing" />
+    <edge source="imajes" target="jborza" />
+    <edge source="imajes" target="jpdck" />
+    <edge source="imajes" target="JVT038" />
+    <edge source="imajes" target="judelgadoc" />
+    <edge source="imajes" target="afairgiant" />
+    <edge source="imajes" target="astappiev" />
+    <edge source="imajes" target="Zacxen" />
+    <edge source="imajes" target="piffio" />
+    <edge source="imajes" target="utafrali" />
+    <edge source="imajes" target="imnotjames" />
+    <edge source="imajes" target="graypawn" />
+    <edge source="imajes" target="github-advanced-security[bot]" />
+    <edge source="imajes" target="dsmouse" />
+    <edge source="imajes" target="tuomasmakinen" />
+    <edge source="imajes" target="ZYancey" />
+    <edge source="imajes" target="WestwardWinds" />
+    <edge source="imajes" target="peterfortuin" />
+    <edge source="imajes" target="obviouslyallie" />
+    <edge source="imajes" target="altotin" />
+    <edge source="imajes" target="balazs-szucs" />
+    <edge source="imajes" target="gtronset" />
+    <edge source="imajes" target="nicr9" />
+    <edge source="imajes" target="riccardo-casazza" />
+    <edge source="imajes" target="semantic-release-bot" />
+    <edge source="imajes" target="Extragulp" />
+    <edge source="imajes" target="acx10" />
+    <edge source="imajes" target="zachyale" />
+    <edge source="imajes" target="alexhb1" />
+    <edge source="imajes" target="pedronave" />
+    <edge source="imajes" target="NamLe029" />
+    <edge source="Michael-Tanzer" target="balazs-szucs" />
+    <edge source="Michael-Tanzer" target="imnotjames" />
+    <edge source="Michael-Tanzer" target="N00byKing" />
+    <edge source="Michael-Tanzer" target="zachyale" />
+    <edge source="Michael-Tanzer" target="afairgiant" />
+    <edge source="Michael-Tanzer" target="NamLe029" />
+    <edge source="Michael-Tanzer" target="pedronave" />
+    <edge source="Michael-Tanzer" target="alexhb1" />
+    <edge source="Michael-Tanzer" target="peterfortuin" />
+    <edge source="Michael-Tanzer" target="ZYancey" />
+    <edge source="Michael-Tanzer" target="graypawn" />
+    <edge source="Michael-Tanzer" target="Zacxen" />
+    <edge source="Michael-Tanzer" target="riccardo-casazza" />
+    <edge source="Michael-Tanzer" target="JVT038" />
+    <edge source="Michael-Tanzer" target="piffio" />
+    <edge source="Michael-Tanzer" target="dsmouse" />
+    <edge source="Michael-Tanzer" target="rubengarciam" />
+    <edge source="Michael-Tanzer" target="thibaultamartin" />
+    <edge source="Michael-Tanzer" target="hwine" />
+    <edge source="Michael-Tanzer" target="astappiev" />
+    <edge source="Michael-Tanzer" target="TheBrandonMorris" />
+    <edge source="Michael-Tanzer" target="aisaiev" />
+    <edge source="Michael-Tanzer" target="bussardrobbie" />
+    <edge source="Copilot" target="balazs-szucs" />
+    <edge source="Copilot" target="imnotjames" />
+    <edge source="Copilot" target="zachyale" />
+    <edge source="Copilot" target="alexhb1" />
+    <edge source="Copilot" target="AliAbuelkheir" />
+    <edge source="Copilot" target="astappiev" />
+    <edge source="Copilot" target="opisaac9001" />
+    <edge source="Copilot" target="warreth" />
+    <edge source="WorldTeacher" target="obviouslyallie" />
+    <edge source="WorldTeacher" target="semantic-release-bot" />
+    <edge source="WorldTeacher" target="balazs-szucs" />
+    <edge source="WorldTeacher" target="imnotjames" />
+    <edge source="WorldTeacher" target="acx10" />
+    <edge source="WorldTeacher" target="zachyale" />
+    <edge source="WorldTeacher" target="jpdck" />
+    <edge source="N00byKing" target="balazs-szucs" />
+    <edge source="N00byKing" target="imnotjames" />
+    <edge source="N00byKing" target="jborza" />
+    <edge source="N00byKing" target="JVT038" />
+    <edge source="N00byKing" target="astappiev" />
+    <edge source="N00byKing" target="afairgiant" />
+    <edge source="N00byKing" target="Zacxen" />
+    <edge source="N00byKing" target="piffio" />
+    <edge source="N00byKing" target="utafrali" />
+    <edge source="N00byKing" target="graypawn" />
+    <edge source="N00byKing" target="github-advanced-security[bot]" />
+    <edge source="N00byKing" target="dsmouse" />
+    <edge source="N00byKing" target="tuomasmakinen" />
+    <edge source="N00byKing" target="ZYancey" />
+    <edge source="N00byKing" target="WestwardWinds" />
+    <edge source="N00byKing" target="cdome" />
+    <edge source="N00byKing" target="peterfortuin" />
+    <edge source="N00byKing" target="altotin" />
+    <edge source="N00byKing" target="obviouslyallie" />
+    <edge source="N00byKing" target="gtronset" />
+    <edge source="N00byKing" target="riccardo-casazza" />
+    <edge source="N00byKing" target="CounterClops" />
+    <edge source="N00byKing" target="zachyale" />
+    <edge source="N00byKing" target="alexhb1" />
+    <edge source="N00byKing" target="pedronave" />
+    <edge source="N00byKing" target="NamLe029" />
+    <edge source="jborza" target="balazs-szucs" />
+    <edge source="jborza" target="zachyale" />
+    <edge source="jborza" target="afairgiant" />
+    <edge source="jborza" target="pedronave" />
+    <edge source="jborza" target="peterfortuin" />
+    <edge source="jpdck" target="balazs-szucs" />
+    <edge source="jpdck" target="acx10" />
+    <edge source="jpdck" target="semantic-release-bot" />
+    <edge source="jpdck" target="imnotjames" />
+    <edge source="JVT038" target="balazs-szucs" />
+    <edge source="JVT038" target="imnotjames" />
+    <edge source="JVT038" target="obviouslyallie" />
+    <edge source="JVT038" target="zachyale" />
+    <edge source="JVT038" target="afairgiant" />
+    <edge source="JVT038" target="gtronset" />
+    <edge source="JVT038" target="NamLe029" />
+    <edge source="JVT038" target="github-advanced-security[bot]" />
+    <edge source="JVT038" target="pedronave" />
+    <edge source="JVT038" target="alexhb1" />
+    <edge source="JVT038" target="peterfortuin" />
+    <edge source="JVT038" target="ZYancey" />
+    <edge source="JVT038" target="graypawn" />
+    <edge source="JVT038" target="Zacxen" />
+    <edge source="JVT038" target="riccardo-casazza" />
+    <edge source="JVT038" target="astappiev" />
+    <edge source="JVT038" target="piffio" />
+    <edge source="JVT038" target="utafrali" />
+    <edge source="JVT038" target="dsmouse" />
+    <edge source="JVT038" target="tuomasmakinen" />
+    <edge source="JVT038" target="WestwardWinds" />
+    <edge source="JVT038" target="altotin" />
+    <edge source="judelgadoc" target="balazs-szucs" />
+    <edge source="judelgadoc" target="zachyale" />
+    <edge source="judelgadoc" target="alphasquare404" />
+    <edge source="judelgadoc" target="weblate" />
+    <edge source="afairgiant" target="balazs-szucs" />
+    <edge source="afairgiant" target="imnotjames" />
+    <edge source="afairgiant" target="obviouslyallie" />
+    <edge source="afairgiant" target="zachyale" />
+    <edge source="afairgiant" target="astappiev" />
+    <edge source="afairgiant" target="Zacxen" />
+    <edge source="afairgiant" target="piffio" />
+    <edge source="afairgiant" target="utafrali" />
+    <edge source="afairgiant" target="graypawn" />
+    <edge source="afairgiant" target="github-advanced-security[bot]" />
+    <edge source="afairgiant" target="dsmouse" />
+    <edge source="afairgiant" target="tuomasmakinen" />
+    <edge source="afairgiant" target="ZYancey" />
+    <edge source="afairgiant" target="WestwardWinds" />
+    <edge source="afairgiant" target="cdome" />
+    <edge source="afairgiant" target="peterfortuin" />
+    <edge source="afairgiant" target="altotin" />
+    <edge source="afairgiant" target="gtronset" />
+    <edge source="afairgiant" target="riccardo-casazza" />
+    <edge source="afairgiant" target="alexhb1" />
+    <edge source="afairgiant" target="pedronave" />
+    <edge source="afairgiant" target="NamLe029" />
+    <edge source="astappiev" target="balazs-szucs" />
+    <edge source="astappiev" target="imnotjames" />
+    <edge source="astappiev" target="obviouslyallie" />
+    <edge source="astappiev" target="zachyale" />
+    <edge source="astappiev" target="gtronset" />
+    <edge source="astappiev" target="NamLe029" />
+    <edge source="astappiev" target="github-advanced-security[bot]" />
+    <edge source="astappiev" target="pedronave" />
+    <edge source="astappiev" target="alexhb1" />
+    <edge source="astappiev" target="peterfortuin" />
+    <edge source="astappiev" target="ZYancey" />
+    <edge source="astappiev" target="graypawn" />
+    <edge source="astappiev" target="Zacxen" />
+    <edge source="astappiev" target="riccardo-casazza" />
+    <edge source="astappiev" target="tuomasmakinen" />
+    <edge source="astappiev" target="piffio" />
+    <edge source="astappiev" target="dsmouse" />
+    <edge source="astappiev" target="utafrali" />
+    <edge source="astappiev" target="WestwardWinds" />
+    <edge source="astappiev" target="altotin" />
+    <edge source="Zacxen" target="balazs-szucs" />
+    <edge source="Zacxen" target="imnotjames" />
+    <edge source="Zacxen" target="obviouslyallie" />
+    <edge source="Zacxen" target="zachyale" />
+    <edge source="Zacxen" target="gtronset" />
+    <edge source="Zacxen" target="NamLe029" />
+    <edge source="Zacxen" target="github-advanced-security[bot]" />
+    <edge source="Zacxen" target="pedronave" />
+    <edge source="Zacxen" target="alexhb1" />
+    <edge source="Zacxen" target="peterfortuin" />
+    <edge source="Zacxen" target="ZYancey" />
+    <edge source="Zacxen" target="graypawn" />
+    <edge source="Zacxen" target="piffio" />
+    <edge source="Zacxen" target="utafrali" />
+    <edge source="Zacxen" target="dsmouse" />
+    <edge source="Zacxen" target="tuomasmakinen" />
+    <edge source="Zacxen" target="WestwardWinds" />
+    <edge source="Zacxen" target="altotin" />
+    <edge source="Zacxen" target="riccardo-casazza" />
+    <edge source="piffio" target="balazs-szucs" />
+    <edge source="piffio" target="imnotjames" />
+    <edge source="piffio" target="obviouslyallie" />
+    <edge source="piffio" target="zachyale" />
+    <edge source="piffio" target="gtronset" />
+    <edge source="piffio" target="NamLe029" />
+    <edge source="piffio" target="github-advanced-security[bot]" />
+    <edge source="piffio" target="pedronave" />
+    <edge source="piffio" target="alexhb1" />
+    <edge source="piffio" target="peterfortuin" />
+    <edge source="piffio" target="ZYancey" />
+    <edge source="piffio" target="graypawn" />
+    <edge source="piffio" target="riccardo-casazza" />
+    <edge source="piffio" target="tuomasmakinen" />
+    <edge source="piffio" target="utafrali" />
+    <edge source="piffio" target="dsmouse" />
+    <edge source="piffio" target="WestwardWinds" />
+    <edge source="piffio" target="altotin" />
+    <edge source="utafrali" target="balazs-szucs" />
+    <edge source="utafrali" target="imnotjames" />
+    <edge source="utafrali" target="obviouslyallie" />
+    <edge source="utafrali" target="zachyale" />
+    <edge source="utafrali" target="gtronset" />
+    <edge source="utafrali" target="NamLe029" />
+    <edge source="utafrali" target="pedronave" />
+    <edge source="utafrali" target="alexhb1" />
+    <edge source="utafrali" target="peterfortuin" />
+    <edge source="utafrali" target="ZYancey" />
+    <edge source="utafrali" target="graypawn" />
+    <edge source="utafrali" target="riccardo-casazza" />
+    <edge source="utafrali" target="dsmouse" />
+    <edge source="utafrali" target="WestwardWinds" />
+    <edge source="utafrali" target="altotin" />
+    <edge source="imnotjames" target="balazs-szucs" />
+    <edge source="imnotjames" target="acx10" />
+    <edge source="imnotjames" target="semantic-release-bot" />
+    <edge source="imnotjames" target="pkuehne" />
+    <edge source="imnotjames" target="benjitobz" />
+    <edge source="imnotjames" target="chernesk" />
+    <edge source="imnotjames" target="crowdin-bot" />
+    <edge source="imnotjames" target="xthree" />
+    <edge source="imnotjames" target="ZeroDot1" />
+    <edge source="imnotjames" target="black-dragon74" />
+    <edge source="imnotjames" target="mohithvardhan002" />
+    <edge source="imnotjames" target="nfvelten" />
+    <edge source="imnotjames" target="moaedy" />
+    <edge source="imnotjames" target="jmatraszek" />
+    <edge source="imnotjames" target="prakunin" />
+    <edge source="imnotjames" target="weblate" />
+    <edge source="imnotjames" target="DeeWooo" />
+    <edge source="imnotjames" target="itsalljustdata" />
+    <edge source="imnotjames" target="a10kiloham" />
+    <edge source="imnotjames" target="TheBrandonMorris" />
+    <edge source="imnotjames" target="Terminal-Grasshopper" />
+    <edge source="imnotjames" target="sabrina553" />
+    <edge source="imnotjames" target="pixelsquared" />
+    <edge source="imnotjames" target="lixiaoyu0123" />
+    <edge source="imnotjames" target="zachyale" />
+    <edge source="imnotjames" target="alexhb1" />
+    <edge source="imnotjames" target="oleastre" />
+    <edge source="imnotjames" target="rkram5424" />
+    <edge source="imnotjames" target="ghostdiverr" />
+    <edge source="imnotjames" target="rubengarciam" />
+    <edge source="imnotjames" target="webysther" />
+    <edge source="imnotjames" target="king-407" />
+    <edge source="imnotjames" target="thibaultamartin" />
+    <edge source="imnotjames" target="gaetan-petit" />
+    <edge source="imnotjames" target="paulbovbel" />
+    <edge source="imnotjames" target="wesamjabali" />
+    <edge source="imnotjames" target="dawidgora" />
+    <edge source="imnotjames" target="Fryuni" />
+    <edge source="imnotjames" target="Marcelwalter" />
+    <edge source="imnotjames" target="farfromrefug" />
+    <edge source="imnotjames" target="aisaiev" />
+    <edge source="imnotjames" target="fxousselin" />
+    <edge source="imnotjames" target="idriss-mechkene" />
+    <edge source="imnotjames" target="Rvby1" />
+    <edge source="imnotjames" target="malopez00" />
+    <edge source="imnotjames" target="im-eliminator" />
+    <edge source="imnotjames" target="NamLe029" />
+    <edge source="imnotjames" target="lugaetsch" />
+    <edge source="imnotjames" target="petite-montagne" />
+    <edge source="imnotjames" target="munawiki" />
+    <edge source="imnotjames" target="SergeiAK" />
+    <edge source="imnotjames" target="ftibi93" />
+    <edge source="imnotjames" target="RawatDevanshu" />
+    <edge source="imnotjames" target="terminalchai" />
+    <edge source="imnotjames" target="pgaskin" />
+    <edge source="imnotjames" target="github-advanced-security[bot]" />
+    <edge source="imnotjames" target="graypawn" />
+    <edge source="imnotjames" target="dsmouse" />
+    <edge source="imnotjames" target="nightt5879" />
+    <edge source="imnotjames" target="ZYancey" />
+    <edge source="imnotjames" target="jo2904" />
+    <edge source="imnotjames" target="peterfortuin" />
+    <edge source="imnotjames" target="obviouslyallie" />
+    <edge source="imnotjames" target="dpieski" />
+    <edge source="imnotjames" target="leandroltz0" />
+    <edge source="imnotjames" target="SoulFirePhoenix" />
+    <edge source="imnotjames" target="geneliu" />
+    <edge source="imnotjames" target="AnonTester" />
+    <edge source="imnotjames" target="gtronset" />
+    <edge source="imnotjames" target="rdatajunk-star" />
+    <edge source="imnotjames" target="pyrox0" />
+    <edge source="imnotjames" target="AliAbuelkheir" />
+    <edge source="imnotjames" target="liquidate" />
+    <edge source="imnotjames" target="KuntaMallikRaj" />
+    <edge source="imnotjames" target="bussardrobbie" />
+    <edge source="imnotjames" target="pedronave" />
+    <edge source="imnotjames" target="nitinveeramalla" />
+    <edge source="imnotjames" target="monsagri" />
+    <edge source="imnotjames" target="opisaac9001" />
+    <edge source="imnotjames" target="hwine" />
+    <edge source="imnotjames" target="Bantako" />
+    <edge source="imnotjames" target="davemachado" />
+    <edge source="imnotjames" target="tuomasmakinen" />
+    <edge source="imnotjames" target="warreth" />
+    <edge source="imnotjames" target="WestwardWinds" />
+    <edge source="imnotjames" target="doors-of-perspective" />
+    <edge source="imnotjames" target="altotin" />
+    <edge source="imnotjames" target="sporkbyspork" />
+    <edge source="imnotjames" target="irenesilvadev" />
+    <edge source="imnotjames" target="AhmedAyman77" />
+    <edge source="imnotjames" target="santigut123" />
+    <edge source="imnotjames" target="shu-chen-dot-ca" />
+    <edge source="imnotjames" target="riccardo-casazza" />
+    <edge source="imnotjames" target="zanivann" />
+    <edge source="imnotjames" target="Hakumarachi" />
+    <edge source="imnotjames" target="jstoneky" />
+    <edge source="imnotjames" target="mhlgio" />
+    <edge source="imnotjames" target="NichaesMol" />
+    <edge source="imnotjames" target="narayandesai" />
+    <edge source="graypawn" target="balazs-szucs" />
+    <edge source="graypawn" target="obviouslyallie" />
+    <edge source="graypawn" target="zachyale" />
+    <edge source="graypawn" target="gtronset" />
+    <edge source="graypawn" target="NamLe029" />
+    <edge source="graypawn" target="github-advanced-security[bot]" />
+    <edge source="graypawn" target="pedronave" />
+    <edge source="graypawn" target="alexhb1" />
+    <edge source="graypawn" target="peterfortuin" />
+    <edge source="graypawn" target="ZYancey" />
+    <edge source="graypawn" target="dsmouse" />
+    <edge source="graypawn" target="tuomasmakinen" />
+    <edge source="graypawn" target="WestwardWinds" />
+    <edge source="graypawn" target="altotin" />
+    <edge source="graypawn" target="riccardo-casazza" />
+    <edge source="github-advanced-security[bot]" target="balazs-szucs" />
+    <edge source="github-advanced-security[bot]" target="obviouslyallie" />
+    <edge source="github-advanced-security[bot]" target="zachyale" />
+    <edge source="github-advanced-security[bot]" target="gtronset" />
+    <edge source="github-advanced-security[bot]" target="NamLe029" />
+    <edge source="github-advanced-security[bot]" target="benjitobz" />
+    <edge source="github-advanced-security[bot]" target="opisaac9001" />
+    <edge source="github-advanced-security[bot]" target="prakunin" />
+    <edge source="github-advanced-security[bot]" target="dsmouse" />
+    <edge source="github-advanced-security[bot]" target="tuomasmakinen" />
+    <edge source="github-advanced-security[bot]" target="weblate" />
+    <edge source="github-advanced-security[bot]" target="ZYancey" />
+    <edge source="github-advanced-security[bot]" target="WestwardWinds" />
+    <edge source="github-advanced-security[bot]" target="peterfortuin" />
+    <edge source="github-advanced-security[bot]" target="altotin" />
+    <edge source="github-advanced-security[bot]" target="0xstillb" />
+    <edge source="github-advanced-security[bot]" target="riccardo-casazza" />
+    <edge source="github-advanced-security[bot]" target="Stillb" />
+    <edge source="github-advanced-security[bot]" target="NichaesMol" />
+    <edge source="github-advanced-security[bot]" target="alexhb1" />
+    <edge source="github-advanced-security[bot]" target="pedronave" />
+    <edge source="github-advanced-security[bot]" target="Kabika82" />
+    <edge source="dsmouse" target="balazs-szucs" />
+    <edge source="dsmouse" target="obviouslyallie" />
+    <edge source="dsmouse" target="zachyale" />
+    <edge source="dsmouse" target="gtronset" />
+    <edge source="dsmouse" target="NamLe029" />
+    <edge source="dsmouse" target="pedronave" />
+    <edge source="dsmouse" target="alexhb1" />
+    <edge source="dsmouse" target="peterfortuin" />
+    <edge source="dsmouse" target="ZYancey" />
+    <edge source="dsmouse" target="riccardo-casazza" />
+    <edge source="dsmouse" target="tuomasmakinen" />
+    <edge source="dsmouse" target="WestwardWinds" />
+    <edge source="dsmouse" target="altotin" />
+    <edge source="tuomasmakinen" target="balazs-szucs" />
+    <edge source="tuomasmakinen" target="obviouslyallie" />
+    <edge source="tuomasmakinen" target="zachyale" />
+    <edge source="tuomasmakinen" target="gtronset" />
+    <edge source="tuomasmakinen" target="NamLe029" />
+    <edge source="tuomasmakinen" target="pedronave" />
+    <edge source="tuomasmakinen" target="alexhb1" />
+    <edge source="tuomasmakinen" target="peterfortuin" />
+    <edge source="tuomasmakinen" target="ZYancey" />
+    <edge source="tuomasmakinen" target="riccardo-casazza" />
+    <edge source="tuomasmakinen" target="monsagri" />
+    <edge source="tuomasmakinen" target="thibaultamartin" />
+    <edge source="tuomasmakinen" target="opisaac9001" />
+    <edge source="tuomasmakinen" target="weblate" />
+    <edge source="tuomasmakinen" target="WestwardWinds" />
+    <edge source="tuomasmakinen" target="altotin" />
+    <edge source="tuomasmakinen" target="Rvby1" />
+    <edge source="tuomasmakinen" target="AliAbuelkheir" />
+    <edge source="tuomasmakinen" target="sabrina553" />
+    <edge source="tuomasmakinen" target="KuntaMallikRaj" />
+    <edge source="tuomasmakinen" target="mhlgio" />
+    <edge source="tuomasmakinen" target="ghostdiverr" />
+    <edge source="ZYancey" target="balazs-szucs" />
+    <edge source="ZYancey" target="obviouslyallie" />
+    <edge source="ZYancey" target="zachyale" />
+    <edge source="ZYancey" target="gtronset" />
+    <edge source="ZYancey" target="NamLe029" />
+    <edge source="ZYancey" target="pedronave" />
+    <edge source="ZYancey" target="alexhb1" />
+    <edge source="ZYancey" target="peterfortuin" />
+    <edge source="ZYancey" target="WestwardWinds" />
+    <edge source="ZYancey" target="altotin" />
+    <edge source="ZYancey" target="riccardo-casazza" />
+    <edge source="WestwardWinds" target="balazs-szucs" />
+    <edge source="WestwardWinds" target="obviouslyallie" />
+    <edge source="WestwardWinds" target="zachyale" />
+    <edge source="WestwardWinds" target="gtronset" />
+    <edge source="WestwardWinds" target="NamLe029" />
+    <edge source="WestwardWinds" target="pedronave" />
+    <edge source="WestwardWinds" target="alexhb1" />
+    <edge source="WestwardWinds" target="peterfortuin" />
+    <edge source="WestwardWinds" target="riccardo-casazza" />
+    <edge source="WestwardWinds" target="altotin" />
+    <edge source="peterfortuin" target="balazs-szucs" />
+    <edge source="peterfortuin" target="obviouslyallie" />
+    <edge source="peterfortuin" target="zachyale" />
+    <edge source="peterfortuin" target="gtronset" />
+    <edge source="peterfortuin" target="NamLe029" />
+    <edge source="peterfortuin" target="pedronave" />
+    <edge source="peterfortuin" target="alexhb1" />
+    <edge source="peterfortuin" target="cdome" />
+    <edge source="peterfortuin" target="altotin" />
+    <edge source="peterfortuin" target="riccardo-casazza" />
+    <edge source="obviouslyallie" target="balazs-szucs" />
+    <edge source="obviouslyallie" target="semantic-release-bot" />
+    <edge source="obviouslyallie" target="thibaultamartin" />
+    <edge source="obviouslyallie" target="opisaac9001" />
+    <edge source="obviouslyallie" target="altotin" />
+    <edge source="obviouslyallie" target="gtronset" />
+    <edge source="obviouslyallie" target="riccardo-casazza" />
+    <edge source="obviouslyallie" target="jstoneky" />
+    <edge source="obviouslyallie" target="zachyale" />
+    <edge source="obviouslyallie" target="alexhb1" />
+    <edge source="obviouslyallie" target="pedronave" />
+    <edge source="obviouslyallie" target="NamLe029" />
+    <edge source="altotin" target="balazs-szucs" />
+    <edge source="altotin" target="zachyale" />
+    <edge source="altotin" target="gtronset" />
+    <edge source="altotin" target="NamLe029" />
+    <edge source="altotin" target="pedronave" />
+    <edge source="altotin" target="alexhb1" />
+    <edge source="altotin" target="riccardo-casazza" />
+    <edge source="altotin" target="Wendigogo" />
+    <edge source="balazs-szucs" target="moaedy" />
+    <edge source="balazs-szucs" target="jmatraszek" />
+    <edge source="balazs-szucs" target="weblate" />
+    <edge source="balazs-szucs" target="DeeWooo" />
+    <edge source="balazs-szucs" target="dpieski" />
+    <edge source="balazs-szucs" target="TheBrandonMorris" />
+    <edge source="balazs-szucs" target="AnonTester" />
+    <edge source="balazs-szucs" target="gtronset" />
+    <edge source="balazs-szucs" target="0xstillb" />
+    <edge source="balazs-szucs" target="pyrox0" />
+    <edge source="balazs-szucs" target="AliAbuelkheir" />
+    <edge source="balazs-szucs" target="sabrina553" />
+    <edge source="balazs-szucs" target="semantic-release-bot" />
+    <edge source="balazs-szucs" target="KuntaMallikRaj" />
+    <edge source="balazs-szucs" target="milktoastrat" />
+    <edge source="balazs-szucs" target="acx10" />
+    <edge source="balazs-szucs" target="zachyale" />
+    <edge source="balazs-szucs" target="alexhb1" />
+    <edge source="balazs-szucs" target="oleastre" />
+    <edge source="balazs-szucs" target="bussardrobbie" />
+    <edge source="balazs-szucs" target="pedronave" />
+    <edge source="balazs-szucs" target="rkram5424" />
+    <edge source="balazs-szucs" target="ghostdiverr" />
+    <edge source="balazs-szucs" target="rubengarciam" />
+    <edge source="balazs-szucs" target="Wendigogo" />
+    <edge source="balazs-szucs" target="monsagri" />
+    <edge source="balazs-szucs" target="thibaultamartin" />
+    <edge source="balazs-szucs" target="opisaac9001" />
+    <edge source="balazs-szucs" target="lukas-hetzenecker" />
+    <edge source="balazs-szucs" target="hwine" />
+    <edge source="balazs-szucs" target="kemko" />
+    <edge source="balazs-szucs" target="dissonantP" />
+    <edge source="balazs-szucs" target="podalanga" />
+    <edge source="balazs-szucs" target="cdome" />
+    <edge source="balazs-szucs" target="sporkbyspork" />
+    <edge source="balazs-szucs" target="abhinavdiwakar42" />
+    <edge source="balazs-szucs" target="aisaiev" />
+    <edge source="balazs-szucs" target="CounterClops" />
+    <edge source="balazs-szucs" target="riccardo-casazza" />
+    <edge source="balazs-szucs" target="Rvby1" />
+    <edge source="balazs-szucs" target="mhlgio" />
+    <edge source="balazs-szucs" target="TeKK39" />
+    <edge source="balazs-szucs" target="NamLe029" />
+    <edge source="gtronset" target="zachyale" />
+    <edge source="gtronset" target="riccardo-casazza" />
+    <edge source="gtronset" target="alexhb1" />
+    <edge source="gtronset" target="pedronave" />
+    <edge source="gtronset" target="TeKK39" />
+    <edge source="gtronset" target="NamLe029" />
+    <edge source="riccardo-casazza" target="zachyale" />
+    <edge source="riccardo-casazza" target="NamLe029" />
+    <edge source="riccardo-casazza" target="pedronave" />
+    <edge source="riccardo-casazza" target="alexhb1" />
+    <edge source="semantic-release-bot" target="acx10" />
+    <edge source="semantic-release-bot" target="zachyale" />
+    <edge source="zachyale" target="alphasquare404" />
+    <edge source="zachyale" target="NamLe029" />
+    <edge source="zachyale" target="weblate" />
+    <edge source="zachyale" target="geneliu" />
+    <edge source="zachyale" target="TheBrandonMorris" />
+    <edge source="zachyale" target="rdatajunk-star" />
+    <edge source="zachyale" target="AliAbuelkheir" />
+    <edge source="zachyale" target="sabrina553" />
+    <edge source="zachyale" target="KuntaMallikRaj" />
+    <edge source="zachyale" target="alexhb1" />
+    <edge source="zachyale" target="bussardrobbie" />
+    <edge source="zachyale" target="pedronave" />
+    <edge source="zachyale" target="Kabika82" />
+    <edge source="zachyale" target="ghostdiverr" />
+    <edge source="zachyale" target="rubengarciam" />
+    <edge source="zachyale" target="monsagri" />
+    <edge source="zachyale" target="thibaultamartin" />
+    <edge source="zachyale" target="opisaac9001" />
+    <edge source="zachyale" target="hwine" />
+    <edge source="zachyale" target="wesamjabali" />
+    <edge source="zachyale" target="dissonantP" />
+    <edge source="zachyale" target="davemachado" />
+    <edge source="zachyale" target="kyndadumb" />
+    <edge source="zachyale" target="koma52" />
+    <edge source="zachyale" target="aisaiev" />
+    <edge source="zachyale" target="fxousselin" />
+    <edge source="zachyale" target="RealSkinnyBoy" />
+    <edge source="zachyale" target="Rvby1" />
+    <edge source="zachyale" target="mhlgio" />
+    <edge source="zachyale" target="Stixil" />
+    <edge source="zachyale" target="TeKK39" />
+    <edge source="zachyale" target="lugaetsch" />
+    <edge source="alexhb1" target="NamLe029" />
+    <edge source="alexhb1" target="pedronave" />
+    <edge source="alexhb1" target="benjitobz" />
+    <edge source="alexhb1" target="crowdin-bot" />
+    <edge source="alexhb1" target="xthree" />
+    <edge source="alexhb1" target="mohithvardhan002" />
+    <edge source="alexhb1" target="nfvelten" />
+    <edge source="alexhb1" target="wyi184246-creator" />
+    <edge source="alexhb1" target="s0len" />
+    <edge source="alexhb1" target="weblate" />
+    <edge source="alexhb1" target="Abhivic000" />
+    <edge source="alexhb1" target="Feb999" />
+    <edge source="alexhb1" target="TheBrandonMorris" />
+    <edge source="alexhb1" target="RoelandK" />
+    <edge source="alexhb1" target="sabrina553" />
+    <edge source="alexhb1" target="pixelsquared" />
+    <edge source="alexhb1" target="simkin" />
+    <edge source="alexhb1" target="ghostdiverr" />
+    <edge source="alexhb1" target="rubengarciam" />
+    <edge source="alexhb1" target="thibaultamartin" />
+    <edge source="alexhb1" target="gaetan-petit" />
+    <edge source="alexhb1" target="paulbovbel" />
+    <edge source="alexhb1" target="mvanhorn" />
+    <edge source="alexhb1" target="elafargue" />
+    <edge source="alexhb1" target="dawidgora" />
+    <edge source="alexhb1" target="Marcelwalter" />
+    <edge source="alexhb1" target="farfromrefug" />
+    <edge source="alexhb1" target="aisaiev" />
+    <edge source="alexhb1" target="idriss-mechkene" />
+    <edge source="alexhb1" target="Rvby1" />
+    <edge source="alexhb1" target="samson30" />
+    <edge source="alexhb1" target="im-eliminator" />
+    <edge source="alexhb1" target="munawiki" />
+    <edge source="alexhb1" target="raphkun" />
+    <edge source="alexhb1" target="SergeiAK" />
+    <edge source="alexhb1" target="ChococookieOS" />
+    <edge source="alexhb1" target="ftibi93" />
+    <edge source="alexhb1" target="RawatDevanshu" />
+    <edge source="alexhb1" target="pgaskin" />
+    <edge source="alexhb1" target="bferd" />
+    <edge source="alexhb1" target="jo2904" />
+    <edge source="alexhb1" target="leandroltz0" />
+    <edge source="alexhb1" target="SoulFirePhoenix" />
+    <edge source="alexhb1" target="AnonTester" />
+    <edge source="alexhb1" target="AliAbuelkheir" />
+    <edge source="alexhb1" target="KuntaMallikRaj" />
+    <edge source="alexhb1" target="bussardrobbie" />
+    <edge source="alexhb1" target="entropi" />
+    <edge source="alexhb1" target="monsagri" />
+    <edge source="alexhb1" target="opisaac9001" />
+    <edge source="alexhb1" target="Martreides" />
+    <edge source="alexhb1" target="viradiyashivali-cmd" />
+    <edge source="alexhb1" target="hwine" />
+    <edge source="alexhb1" target="himanchalkaushale" />
+    <edge source="alexhb1" target="davemachado" />
+    <edge source="alexhb1" target="dschafer" />
+    <edge source="alexhb1" target="iamntz" />
+    <edge source="alexhb1" target="AhmedAyman77" />
+    <edge source="alexhb1" target="shu-chen-dot-ca" />
+    <edge source="alexhb1" target="ssskay" />
+    <edge source="alexhb1" target="hakan42" />
+    <edge source="alexhb1" target="Hakumarachi" />
+    <edge source="alexhb1" target="mhlgio" />
+    <edge source="pedronave" target="NamLe029" />
+    <edge source="pedronave" target="cdome" />
+    <edge source="pedronave" target="milktoastrat" />
+    <edge source="NamLe029" target="pyrox0" />
+    <edge source="NamLe029" target="oleastre" />
+    <edge source="moaedy" target="rkram5424" />
+    <edge source="jmatraszek" target="aisaiev" />
+    <edge source="weblate" target="opisaac9001" />
+    <edge source="weblate" target="thibaultamartin" />
+    <edge source="weblate" target="monsagri" />
+    <edge source="weblate" target="ghostdiverr" />
+    <edge source="weblate" target="mhlgio" />
+    <edge source="weblate" target="KuntaMallikRaj" />
+    <edge source="weblate" target="Rvby1" />
+    <edge source="weblate" target="sabrina553" />
+    <edge source="weblate" target="AliAbuelkheir" />
+    <edge source="weblate" target="alphasquare404" />
+    <edge source="weblate" target="kyndadumb" />
+    <edge source="weblate" target="koma52" />
+    <edge source="weblate" target="RealSkinnyBoy" />
+    <edge source="weblate" target="Kabika82" />
+    <edge source="TheBrandonMorris" target="thibaultamartin" />
+    <edge source="TheBrandonMorris" target="aisaiev" />
+    <edge source="TheBrandonMorris" target="rubengarciam" />
+    <edge source="TheBrandonMorris" target="hwine" />
+    <edge source="TheBrandonMorris" target="bussardrobbie" />
+    <edge source="0xstillb" target="Stillb" />
+    <edge source="pyrox0" target="oleastre" />
+    <edge source="AliAbuelkheir" target="opisaac9001" />
+    <edge source="AliAbuelkheir" target="thibaultamartin" />
+    <edge source="AliAbuelkheir" target="monsagri" />
+    <edge source="AliAbuelkheir" target="ghostdiverr" />
+    <edge source="AliAbuelkheir" target="mhlgio" />
+    <edge source="AliAbuelkheir" target="KuntaMallikRaj" />
+    <edge source="AliAbuelkheir" target="Rvby1" />
+    <edge source="AliAbuelkheir" target="sabrina553" />
+    <edge source="sabrina553" target="opisaac9001" />
+    <edge source="sabrina553" target="thibaultamartin" />
+    <edge source="sabrina553" target="monsagri" />
+    <edge source="sabrina553" target="ghostdiverr" />
+    <edge source="sabrina553" target="mhlgio" />
+    <edge source="sabrina553" target="KuntaMallikRaj" />
+    <edge source="sabrina553" target="Rvby1" />
+    <edge source="KuntaMallikRaj" target="opisaac9001" />
+    <edge source="KuntaMallikRaj" target="thibaultamartin" />
+    <edge source="KuntaMallikRaj" target="monsagri" />
+    <edge source="KuntaMallikRaj" target="ghostdiverr" />
+    <edge source="KuntaMallikRaj" target="mhlgio" />
+    <edge source="KuntaMallikRaj" target="Rvby1" />
+    <edge source="bussardrobbie" target="thibaultamartin" />
+    <edge source="bussardrobbie" target="aisaiev" />
+    <edge source="bussardrobbie" target="rubengarciam" />
+    <edge source="bussardrobbie" target="hwine" />
+    <edge source="ghostdiverr" target="opisaac9001" />
+    <edge source="ghostdiverr" target="thibaultamartin" />
+    <edge source="ghostdiverr" target="monsagri" />
+    <edge source="ghostdiverr" target="Rvby1" />
+    <edge source="ghostdiverr" target="mhlgio" />
+    <edge source="rubengarciam" target="thibaultamartin" />
+    <edge source="rubengarciam" target="aisaiev" />
+    <edge source="rubengarciam" target="hwine" />
+    <edge source="monsagri" target="opisaac9001" />
+    <edge source="monsagri" target="thibaultamartin" />
+    <edge source="monsagri" target="Rvby1" />
+    <edge source="monsagri" target="mhlgio" />
+    <edge source="thibaultamartin" target="opisaac9001" />
+    <edge source="thibaultamartin" target="hwine" />
+    <edge source="thibaultamartin" target="geneliu" />
+    <edge source="thibaultamartin" target="aisaiev" />
+    <edge source="thibaultamartin" target="Rvby1" />
+    <edge source="thibaultamartin" target="mhlgio" />
+    <edge source="opisaac9001" target="Rvby1" />
+    <edge source="opisaac9001" target="mhlgio" />
+    <edge source="hwine" target="aisaiev" />
+    <edge source="Rvby1" target="mhlgio" />
+    <edge source="itsalljustdata" target="webysther" />
+    <edge source="pixelsquared" target="SoulFirePhoenix" />
+    <edge source="gaetan-petit" target="im-eliminator" />
+    <edge source="gaetan-petit" target="ChococookieOS" />
+    <edge source="wesamjabali" target="fxousselin" />
+    <edge source="farfromrefug" target="Hakumarachi" />
+    <edge source="im-eliminator" target="ChococookieOS" />
+    <edge source="kyndadumb" target="koma52" />
+    <edge source="scootsy" target="claude" />
+  </graph>
+</graphml>
