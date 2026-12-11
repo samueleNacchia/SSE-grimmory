@@ -4,3 +4,1608 @@ Copyright 2026 The Grimmory Contributors
 The Initial Developer of some parts of the software, which are copied from, derived from, or
 inspired by BookLore, is BookLore and its contributors (https://github.com/booklore-app/booklore).
 Copyright 2024 - 2026 BookLore.  All rights reserved.
+
+
+THIRD-PARTY NOTICES
+===================
+
+This project includes third-party software components at build/runtime.
+Package names, versions, project URLs, license identifiers, and copyright notices are listed below.
+Consult each package's own license and notice files for full terms,
+and see `third-party/licenses` for full license texts where provided.
+
+SBOM license-expression audit:
+  Entries marked below are identified from PackageLicenseDeclared and
+  PackageLicenseInfoFromFiles in the SPDX SBOM. OR means disjunctive alternatives.
+  PackageLicenseInfoFromFiles values are reported separately and treated as transitive licenses.
+  For entries with an OR expression, the License(s) line below is filtered to
+  alternatives considered compatible with AGPL-3.0 and following all the requirements.
+
+@angular/aria 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/components#readme
+  Copyright:
+    2026 Google LLC.
+
+@angular/cdk 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/components#readme
+  Copyright:
+    2026 Google LLC.
+
+@angular/common 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC.
+
+@angular/compiler 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC.
+
+@angular/core 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC.
+    2025 mcp-b contributors
+    Microsoft Corporation.
+
+@angular/forms 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC.
+
+@angular/platform-browser 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC.
+
+@angular/router 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular/tree/main/packages/router
+  Copyright:
+    2010-2026 Google LLC.
+
+@angular/service-worker 22.1.3
+  License(s): MIT
+  Project: https://github.com/angular/angular#readme
+  Copyright:
+    2010-2026 Google LLC.
+
+@embedpdf/core 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/engines 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs/engines/introduction
+  Copyright:
+    2024 CloudPDF, Ji Chang
+
+@embedpdf/fonts-arabic 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-arabic
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-hebrew 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-hebrew
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-jp 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-jp
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-kr 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-kr
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-latin 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-latin
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-sc 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-sc
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/fonts-tc 1.0.0
+  License(s): OFL-1.1
+  Project: https://www.npmjs.com/package/@embedpdf/fonts-tc
+  Copyright:
+    2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Noto Sans'.
+    2014-2021 Google Inc (http://www.google.com/), with Reserved Font Name 'Noto Sans'.
+
+@embedpdf/models 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2024 CloudPDF, Ji Chang
+
+@embedpdf/pdfium 2.15.0
+  License(s): Apache-2.0, BSD-3-Clause, MIT
+  Project: https://www.embedpdf.com/docs/pdfium/introduction
+  Copyright:
+    2014 PDFium Authors.
+
+@embedpdf/plugin-annotation 2.15.0
+  License(s): Apache-2.0, MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2026 CloudPDF / EmbedPDF
+
+@embedpdf/plugin-attachment 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-bookmark 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-capture 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-commands 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-document-manager 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-export 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-form 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-fullscreen 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-history 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-i18n 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-interaction-manager 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-pan 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-print 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-redaction 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-render 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-rotate 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-scroll 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-search 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-selection 2.15.0
+  License(s): BSD-3-Clause, MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2010 The Chromium Authors
+
+@embedpdf/plugin-signature 2.15.0
+  License(s): MIT
+  Project: https://github.com/embedpdf/embed-pdf-viewer#readme
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-spread 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-stamp 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-thumbnail 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-tiling 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-ui 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-viewport 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/plugin-zoom 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/snippet 2.15.0
+  License(s): MIT
+  Copyright:
+    2025 CloudPDF
+
+@embedpdf/utils 2.15.0
+  License(s): MIT
+  Project: https://www.embedpdf.com/docs
+  Copyright:
+    2025 CloudPDF
+
+@jridgewell/gen-mapping 0.3.13
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping
+  Copyright:
+    2024 Justin Ridgewell
+
+@jridgewell/remapping 2.3.5
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping
+  Copyright:
+    2024 Justin Ridgewell
+
+@jridgewell/resolve-uri 3.1.2
+  License(s): MIT
+  Project: https://github.com/jridgewell/resolve-uri#readme
+  Copyright:
+    2019 Justin Ridgewell
+
+@jridgewell/sourcemap-codec 1.5.5
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec
+  Copyright:
+    2024 Justin Ridgewell
+
+@jridgewell/trace-mapping 0.3.31
+  License(s): MIT
+  Project: https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping
+  Copyright:
+    2024 Justin Ridgewell
+
+@jsverse/transloco 8.4.0
+  License(s): MIT
+  Project: https://jsverse.gitbook.io/transloco/
+  Copyright:
+    2019-2024 Netanel Basal, Shahar Kazaz, and Itay Oded.
+    Google Inc.
+
+@jsverse/transloco-utils 8.4.0
+  License(s): MIT
+  Project: https://jsverse.github.io/transloco/
+
+@jsverse/utils 1.0.0-beta.5
+  License(s): MIT
+  Project: https://github.com/jsverse/utils#readme
+
+@kurkle/color 0.3.4
+  License(s): MIT
+  Project: https://github.com/kurkle/color#readme
+  Copyright:
+    2018-2024 Jukka Kurkela
+
+@lucide/angular 1.31.0
+  License(s): ISC, MIT
+  SBOM license expression: OR (PackageLicenseDeclared: MIT OR ISC)
+  AGPL-3.0 compatibility filter: ISC and MIT retained; both are permissive and compatible.
+  Project: https://lucide.dev/
+  Copyright:
+    2013-present Cole Bemis
+    2026 Lucide Icons and Contributors
+
+@openng/icons 1.0.0
+  License(s): MIT
+  Project: https://www.openng.org/
+  Copyright:
+    2018-2021 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui 2.0.1
+  License(s): MIT
+  Project: https://www.openng.org/
+  Copyright:
+    2007-2014 Josh Bush
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-motion 2.0.1
+  License(s): MIT
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-styled 2.0.1
+  License(s): MIT
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-styles 2.0.1
+  License(s): MIT
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-themes 2.0.1
+  License(s): MIT
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@openng/optimus-ui-utils 2.0.1
+  License(s): MIT
+  Copyright:
+    2016-2026 PrimeTek
+    2026 OpenNG
+
+@standard-schema/spec 1.1.0
+  License(s): MIT
+  Project: https://standardschema.dev/
+  Copyright:
+    2024 Colin McDonnell
+
+@stomp/rx-stomp 2.4.0
+  License(s): Apache-2.0
+  Project: https://github.com/stomp-js/rx-stomp#readme
+  Copyright:
+    2018-2020 Deepak Kumar
+
+@stomp/stompjs 7.3.0
+  License(s): Apache-2.0
+  Project: https://github.com/stomp-js/stompjs#readme
+  Copyright:
+    2018-2020 Deepak Kumar
+
+@tanstack/angular-query-experimental 5.102.8
+  License(s): MIT
+  Project: https://tanstack.com/query
+  Copyright:
+    2021-present Tanner Linsley
+
+@tanstack/angular-table 8.21.4
+  License(s): MIT
+  Project: https://tanstack.com/table
+  Copyright:
+    2016 Tanner Linsley
+
+@tanstack/angular-virtual 6.0.2
+  License(s): MIT
+  Project: https://tanstack.com/virtual
+  Copyright:
+    2021-present Tanner Linsley
+
+@tanstack/query-core 5.102.8
+  License(s): MIT
+  Project: https://tanstack.com/query
+  Copyright:
+    2021-present Tanner Linsley
+
+@tanstack/query-devtools 5.102.8
+  License(s): MIT
+  Project: https://tanstack.com/query
+  Copyright:
+    2021-present Tanner Linsley
+    Kent C. Dodds
+    TanStack
+
+@tanstack/table-core 8.21.3
+  License(s): MIT
+  Project: https://tanstack.com/table
+  Copyright:
+    2016 Tanner Linsley
+    TanStack
+
+@tanstack/virtual-core 3.17.7
+  License(s): MIT
+  Project: https://tanstack.com/virtual
+  Copyright:
+    2021-present Tanner Linsley
+
+acorn 8.18.0
+  License(s): MIT
+  Project: https://github.com/acornjs/acorn
+  Copyright:
+    2012-2022 by various contributors
+
+Angus Activation Registries 2.0.3
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  Project: https://github.com/eclipse-ee4j/angus-activation
+  Copyright:
+    1997-2025 Oracle and/or its affiliates.
+
+Angus Mail Provider 2.0.5
+  License(s): BSD-3-Clause
+  SBOM license expression: OR (PackageLicenseDeclared: BSD-3-Clause OR GPL-2.0-only WITH Classpath-exception-2.0 OR EPL-2.0)
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause; excluded the Classpath-exception variant and EPL-2.0.
+  Project: http://eclipse-ee4j.github.io/angus-mail
+  Copyright:
+    1989, 1991 Free Software Foundation, Inc.
+    1997-2025 Oracle and/or its affiliates.
+    2005-2024 Oracle and/or its affiliates.
+    2009-2024 Jason Mehrens.
+
+ANTLR 4 Runtime 4.13.2
+  License(s): BSD-3-Clause
+  Project: https://www.antlr.org/
+
+Apache Commons Codec 1.21.0
+  License(s): Apache-2.0
+  Project: https://commons.apache.org/proper/commons-codec/
+  Copyright:
+    Copyright (c) 2002-2026 The Apache Software Foundation
+
+Apache Commons Compress 1.28.0
+  License(s): Apache-2.0
+  Project: https://commons.apache.org/proper/commons-compress/
+  Copyright:
+    Copyright (c) 2002-2025 The Apache Software Foundation
+
+Apache Commons IO 2.22.0
+  License(s): Apache-2.0
+  Project: https://commons.apache.org/proper/commons-io/
+  Copyright:
+    Copyright (c) 2002-2026 The Apache Software Foundation
+
+Apache Commons Lang 3.20.0
+  License(s): Apache-2.0
+  Project: https://commons.apache.org/proper/commons-lang/
+  Copyright:
+    Copyright (c) 2001-2025 The Apache Software Foundation
+
+Apache Commons Logging 1.3.6
+  License(s): Apache-2.0
+  Project: https://commons.apache.org/proper/commons-logging/
+  Copyright:
+    Copyright (c) 2001-2026 The Apache Software Foundation
+
+Apache Commons Math 3.6.1
+  License(s): Apache-2.0, BSD-2-Clause, BSD-3-Clause
+  Project: http://commons.apache.org/proper/commons-math/
+  Copyright:
+    Copyright (c) 2001-2016 The Apache Software Foundation
+    Copyright (c) 2010-2012 CS Systemes d'Information
+
+Apache Commons Text 1.15.0
+  License(s): Apache-2.0
+  Project: https://commons.apache.org/proper/commons-text/
+  Copyright:
+    Copyright (c) 2014-2025 The Apache Software Foundation
+
+Apache FreeMarker 2.3.35
+  License(s): Apache-2.0
+  Project: https://freemarker.apache.org/
+  Copyright:
+    Copyright (c) 2015-2018 The Apache Software Foundation
+
+Apache Log4j API 2.25.5
+  License(s): Apache-2.0
+  Project: https://logging.apache.org/log4j/3.x/
+  Copyright:
+    Copyright (c) 1999-2026 The Apache Software Foundation
+
+Apache Log4j to SLF4J Adapter 2.25.5
+  License(s): Apache-2.0
+  Project: https://logging.apache.org/log4j/3.x/
+  Copyright:
+    Copyright (c) 1999-2026 The Apache Software Foundation
+
+Apache Tika core 4.0.0
+  License(s): Apache-2.0, BSD-2-Clause, bsd-simplified-darwin
+  Project: https://tika.apache.org/
+  Copyright:
+    Copyright (c) 2007-2026 The Apache Software Foundation
+
+argparse 2.0.1
+  License(s): Python-2.0
+  Project: https://github.com/nodeca/argparse#readme
+  Copyright:
+    1991-1995 Stichting Mathematisch Centrum Amsterdam
+    2001-2010 Python Software Foundation / contributors
+
+argparse 3.0.1
+  License(s): PSF-2.0
+  Project: https://github.com/nodeca/argparse#readme
+  Copyright:
+    2001-2010 Python Software Foundation / contributors
+
+aria-query 5.3.1
+  License(s): Apache-2.0
+  Project: https://github.com/A11yance/aria-query#readme
+  Copyright:
+    2020 A11yance
+
+asm 9.0
+  License(s): Apache-2.0, BSD-3-Clause
+  SBOM license expression: OR (PackageLicenseDeclared: Apache-2.0 OR BSD-3-Clause)
+  AGPL-3.0 compatibility filter: Apache-2.0 and BSD-3-Clause retained.
+  Project: http://asm.ow2.io/
+  Copyright:
+    2000-2011 INRIA, France Telecom
+
+AspectJ Weaver 1.9.25.1
+  License(s): Apache-1.1, BSD-3-Clause
+  Project: https://www.eclipse.org/aspectj/
+  Copyright:
+    2000-2011 INRIA, France Telecom
+    2001 The Apache Software Foundation.
+
+axobject-query 4.1.0
+  License(s): Apache-2.0
+  Project: https://github.com/A11yance/axobject-query#readme
+  Copyright:
+    2020 A11yance
+
+biz.aQute.bnd.annotation 7.1.0
+  License(s): Apache-2.0
+  SBOM license expression: OR (PackageLicenseDeclared: EPL-2.0 OR Apache-2.0)
+  AGPL-3.0 compatibility filter: Apache-2.0 retained; EPL-2.0 excluded.
+  Project: https://bnd.bndtools.org/
+
+Byte Buddy (without dependencies) 1.18.11
+  License(s): Apache-2.0, BSD-3-Clause
+  Project: https://bytebuddy.net/
+
+Caffeine cache 3.2.4
+  License(s): Apache-2.0, CC0-1.0
+  Project: https://github.com/ben-manes/caffeine
+  Copyright:
+    2015 Ben Manes.
+
+callsites 3.1.0
+  License(s): MIT
+  Project: https://github.com/sindresorhus/callsites#readme
+  Copyright:
+    Sindre Sorhus
+
+chart.js 4.5.1
+  License(s): MIT
+  Project: https://www.chartjs.org/
+  Copyright:
+    2014-2024 Chart.js Contributors
+
+chartjs-chart-matrix 3.0.5
+  License(s): MIT
+  Project: https://chartjs-chart-matrix.pages.dev/
+  Copyright:
+    2019-2025 Jukka Kurkela
+
+ClassMate 1.7.3
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/java-classmate
+  Copyright:
+    Copyright (c) 2007 Tatu Saloranta
+
+class-variance-authority 0.7.1
+  License(s): Apache-2.0
+  Project: https://github.com/joe-bell/cva#readme
+  Copyright:
+    2022 Joe Bell
+
+clsx 2.1.1
+  License(s): MIT
+  Project: https://github.com/lukeed/clsx#readme
+  Copyright:
+    Luke Edwards
+
+com.github.RouHim:jaudiotagger 2.0.27
+  License(s): LGPL-2.1-or-later
+  Project: https://github.com/RouHim/jaudiotagger
+
+commonmark-java core 0.30.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/commonmark/commonmark-java
+  Copyright:
+    2015 Atlassian Pty Ltd
+
+commonmark-java extension for strikethrough 0.30.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/commonmark/commonmark-java
+  Copyright:
+    2015 Atlassian Pty Ltd
+
+commonmark-java extension for tables 0.30.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/commonmark/commonmark-java
+  Copyright:
+    2015 Atlassian Pty Ltd
+
+cosmiconfig 8.3.6
+  License(s): MIT
+  Project: https://github.com/cosmiconfig/cosmiconfig#readme
+  Copyright:
+    2015 David Clark
+
+csstype 3.2.3
+  License(s): MIT
+  Project: https://github.com/frenic/csstype#readme
+  Copyright:
+    2017-2018 Fredrik Nicol
+
+date-fns 4.4.0
+  License(s): MIT
+  Project: https://github.com/date-fns/date-fns#readme
+  Copyright:
+    2021 Sasha Koss and Lesha Koss
+
+dompurify 3.4.13
+  License(s): Apache-2.0
+  SBOM license expression: OR (PackageLicenseDeclared: MPL-2.0 OR Apache-2.0)
+  AGPL-3.0 compatibility filter: Apache-2.0 retained; MPL-2.0 excluded
+  Project: https://github.com/cure53/DOMPurify
+
+entities 7.0.1
+  License(s): BSD-2-Clause
+  Project: https://github.com/fb55/entities#readme
+  Copyright:
+    Felix Bohm
+
+entities 8.0.0
+  License(s): BSD-2-Clause
+  Project: https://github.com/fb55/entities#readme
+  Copyright:
+    Felix Bohm
+
+epub4j 2.1.0
+  License(s): AGPL-3.0-only, AGPL-3.0-or-later, Apache-2.0, BSD-3-Clause
+  Project: https://github.com/grimmory-tools/epub4j
+  Copyright:
+    2006 John Kristian
+    2025-2026 BookLore contributors
+    2025-2026 Grimmory contributors
+    Paul Siegmund and epub4j contributors
+
+error-ex 1.3.4
+  License(s): MIT
+  Project: https://github.com/qix-/node-error-ex#readme
+  Copyright:
+    2015 JD Ballard
+
+error-prone annotations 2.49.0
+  License(s): Apache-2.0
+  Project: https://errorprone.info/
+  Copyright:
+    2014-2023 The Error Prone Authors.
+
+es-toolkit 1.45.1
+  License(s): MIT
+  Project: https://es-toolkit.dev/
+  Copyright:
+    2024 Viva Republica, Inc
+    OpenJS Foundation and other contributors
+
+flyway-core 12.4.0
+  License(s): Apache-2.0
+  Project: https://flywaydb.org/
+  Copyright:
+    2010-2026 Red Gate Software Ltd
+
+flyway-mysql 13.6.0
+  License(s): Apache-2.0
+  Project: https://flywaydb.org/
+  Copyright:
+    2010-2026 Red Gate Software Ltd
+
+HdrHistogram 2.2.2
+  License(s): BSD-2-Clause, CC0-1.0
+  SBOM license expression: OR (PackageLicenseDeclared: CC0-1.0 OR BSD-2-Clause)
+  AGPL-3.0 compatibility filter: CC0-1.0 and BSD-2-Clause retained.
+  Project: http://hdrhistogram.github.io/HdrHistogram/
+  Copyright:
+    2012-2016 Gil Tene
+    2014 Matt Warren
+    2014 Michael Barker
+
+Hibernate Models 1.1.2
+  License(s): Apache-2.0
+  Project: https://github.com/hibernate/hibernate-models
+  Copyright:
+    Red Hat Inc. and Hibernate Authors
+
+Hibernate ORM - hibernate-core 7.4.8.Final
+  License(s): Apache-2.0
+  PackageLicenseInfoFromFiles: EPL-2.0 BSD-3-Clause CC0-1.0
+  AGPL-3.0 compatibility filter: All compatible
+  Project: https://hibernate.org/orm
+  Copyright:
+    Red Hat Inc. and Hibernate Authors
+
+Hibernate ORM - hibernate-platform 7.4.8.Final
+  License(s): Apache-2.0
+  Project: https://hibernate.org/orm
+
+Hibernate Validator Engine 9.1.3.Final
+  License(s): Apache-2.0, CC0-1.0
+  Project: https://hibernate.org/validator
+  Copyright:
+    Red Hat Inc. and Hibernate Authors
+
+HikariCP 7.0.2
+  License(s): Apache-2.0
+  Project: https://github.com/brettwooldridge/HikariCP
+  Copyright:
+    2013-2025 Brett Wooldridge
+
+import-fresh 3.3.1
+  License(s): MIT
+  Project: https://github.com/sindresorhus/import-fresh#readme
+  Copyright:
+    Sindre Sorhus
+
+is-arrayish 0.2.1
+  License(s): MIT
+  Project: https://github.com/qix-/node-is-arrayish#readme
+  Copyright:
+    2015 JD Ballard
+
+istack common utility code runtime 4.1.2
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  Project: https://projects.eclipse.org/projects/ee4j
+  Copyright:
+    1997-2023 Oracle and/or its affiliates.
+
+Jackson BOM 2.21.5
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson-bom
+
+Jackson BOM 3.2.2
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson-bom
+
+Jackson datatype: JSR310 2.21.5
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson-modules-java8
+  Copyright:
+    2013 FasterXML.com
+
+Jackson-annotations 2.21
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson
+  Copyright:
+    Copyright (c) 2007 Tatu Saloranta
+
+Jackson-core 2.21.5
+  License(s): Apache-2.0, BSD-2-Clause, BSL-1.0, MIT
+  Project: https://github.com/FasterXML/jackson-core
+  Copyright:
+    2020, 2022 Tim Buktu
+    2021 The fast_float authors
+    Daniel Lemire
+
+Jackson-core 3.1.5
+  License(s): Apache-2.0, BSD-2-Clause, BSL-1.0, MIT
+  Project: https://github.com/FasterXML/jackson-core
+  Copyright:
+    2020, 2022 Tim Buktu
+    2021 The fast_float authors
+    Daniel Lemire
+
+jackson-databind 2.21.5
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson
+  Copyright:
+    Copyright (c) 2007 Tatu Saloranta
+
+jackson-databind 3.1.5
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson
+  Copyright:
+    Copyright (c) 2007 Tatu Saloranta
+
+Jackson-dataformat-YAML 2.21.5
+  License(s): Apache-2.0
+  Project: https://github.com/FasterXML/jackson-dataformats-text
+  Copyright:
+    Copyright (c) 2007 Tatu Saloranta
+
+Jakarta Activation API 2.1.4
+  License(s): BSD-3-Clause
+  SBOM license expression: OR (PackageLicenseDeclared: EPL-2.0 OR BSD-3-Clause OR GPL-2.0-only WITH Classpath-exception-2.0 OR LicenseRef-EDL-1.0)
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause; excluded EDL-1.0 and GPL-2.0 WITH Classpath-exception-2.0 and EPL-2.0.
+  Project: https://github.com/jakartaee/jaf-api
+
+Jakarta Annotations API 3.0.0
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  SBOM license expression: OR (PackageLicenseDeclared: GPL-2.0-only WITH Classpath-exception-2.0 OR EPL-2.0)
+  SBOM PackageLicenseInfoFromFiles: BSD-3-Clause
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause and the Classpath-exception alternative;  Excluded EPL-2.0.
+  Project: https://projects.eclipse.org/projects/ee4j.ca
+
+Jakarta Dependency Injection 2.0.1
+  License(s): Apache-2.0
+  SBOM license expression: OR (PackageLicenseDeclared: Apache-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0)
+  AGPL-3.0 compatibility filter: Apache-2.0 retained; excluded GPL-2.0 WITH Classpath-exception-2.0 .
+  Project: https://github.com/eclipse-ee4j/injection-api
+
+Jakarta Mail API 2.1.5
+  License(s): BSD-3-Clause
+  SBOM license expression: OR (PackageLicenseDeclared: GPL-2.0-only WITH Classpath-exception-2.0 OR BSD-3-Clause OR EPL-2.0)
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause; excluded GPL-2.0 WITH Classpath-exception-2.0 and EPL-2.0.
+  Project: https://projects.eclipse.org/projects/ee4j
+  Copyright:
+    1989, 1991 Free Software Foundation, Inc.
+    1997-2025 Oracle and/or its affiliates.
+    2005-2024 Oracle and/or its affiliates.
+    2009-2024 Jason Mehrens.
+
+Jakarta XML Binding API 4.0.5
+  License(s): BSD-3-Clause
+  SBOM license expression: OR (PackageLicenseDeclared: BSD-3-Clause OR GPL-2.0-only WITH Classpath-exception-2.0 OR EPL-2.0)
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause; excluded GPL-2.0 WITH Classpath-exception-2.0 and EPL-2.0.
+  Project: https://github.com/eclipse-ee4j/jaxb-api
+
+Jakarta Persistence API 3.2.0
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  PackageLicenseInfoFromFiles: EPL-2.0 BSD-3-Clause
+  AGPL-3.0 compatibility filter: All compatible
+  Project: https://github.com/jakartaee/persistence
+  Copyright:
+    2007 Eclipse Foundation, Inc. and its licensors.
+    2008-2024 Oracle and/or its affiliates.
+    2022-2023 Contributors to the Eclipse Foundation
+
+Jakarta Validation API 3.1.1
+  License(s): Apache-2.0
+  SBOM license expression: OR (PackageLicenseDeclared: GPL-2.0-only WITH Classpath-exception-2.0 OR Apache-2.0)
+  AGPL-3.0 compatibility filter: Apache-2.0 retained; excluded GPL-2.0 WITH Classpath-exception-2.0.
+  Project: https://beanvalidation.org/
+  Copyright:
+    2019, 2023 Eclipse Foundation.
+
+jakarta.transaction API 2.0.1
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  SBOM license expression: OR (PackageLicenseDeclared: GPL-2.0-only WITH Classpath-exception-2.0 OR EPL-2.0)
+  SBOM PackageLicenseInfoFromFiles: BSD-3-Clause
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause and the Classpath-exception alternative; Excluded EPL-2.0.
+  Project: https://projects.eclipse.org/projects/ee4j.jta
+
+Java Unrar 8.1.1
+  License(s): unrar
+  AGPL-3.0 compatibility filter: used under licence restrictions: compatible
+  Project: https://github.com/junrar/junrar
+
+JAXB Core 4.0.9
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception
+  Project: https://eclipse-ee4j.github.io/jaxb-ri/
+  Copyright:
+    1997-2023 Oracle and/or its affiliates.
+    2025-2026 Contributors to the Eclipse Foundation.
+
+JAXB Runtime 4.0.9
+  License(s): BSD-3-Clause, GPL-2.0-with-classpath-exception, SAX-PD
+  Project: https://eclipse-ee4j.github.io/jaxb-ri/
+  Copyright:
+    1997-2026 Oracle and/or its affiliates.
+    2025-2026 Contributors to the Eclipse Foundation.
+
+JBoss Logging 3 3.6.3.Final
+  License(s): Apache-2.0
+  Project: https://www.jboss.org/
+  Copyright:
+    2023 Red Hat, Inc.
+
+JetBrains Java Annotations 13.0
+  License(s): Apache-2.0
+  Project: https://github.com/JetBrains/java-annotations
+  Copyright:
+    2000-2013 JetBrains s.r.o.
+    2006 Sascha Weinreuter
+
+JOpt Simple 5.0.4
+  License(s): Apache-2.0, MIT
+  Project: http://jopt-simple.github.io/jopt-simple
+  Copyright:
+    2007-2011 Sonatype, Inc.
+
+js-tokens 4.0.0
+  License(s): MIT
+  Project: https://github.com/lydell/js-tokens#readme
+  Copyright:
+    2014-2018 Simon Lydell
+
+js-yaml 4.3.0
+  License(s): MIT
+  Project: https://github.com/nodeca/js-yaml#readme
+  Copyright:
+    2011-2015 by Vitaly Puzrin
+
+JSON in Java 20250517
+  License(s): public-domain
+  Project: https://github.com/douglascrockford/JSON-java
+
+json-parse-even-better-errors 2.3.1
+  License(s): MIT
+  Project: https://github.com/npm/json-parse-even-better-errors#readme
+  Copyright:
+    2017 Kat Marchan
+    npm, Inc.
+
+JSpecify annotations 1.0.1
+  License(s): Apache-2.0
+  Project: https://jspecify.dev/
+  Copyright:
+    2018-2022 The JSpecify Authors.
+
+jsoup Java HTML Parser 1.23.2
+  License(s): Apache-2.0, MIT
+  Project: https://jsoup.org/
+
+JUL to SLF4J bridge 2.0.18
+  License(s): MIT
+  Project: http://www.slf4j.org/
+  Copyright:
+    2004-2022 QOS.ch
+
+Kotlin Stdlib 2.3.21
+  License(s): Apache-2.0
+  Project: https://kotlinlang.org/
+  Copyright:
+    2007 Google Inc.
+    2007-present Stephen Colebourne & Michael Nascimento Santos
+    2010-2026 JetBrains s.r.o.
+    2011 The Guava Authors
+
+kXML 2 2.3.0
+  License(s): BSD-3-Clause, MIT
+  SBOM license expression: OR (PackageLicenseDeclared: LicenseRef-public-domain-59337091 OR BSD-3-Clause)
+  SBOM PackageLicenseInfoFromFiles: MIT
+  AGPL-3.0 compatibility filter: BSD-3-Clause and MIT retained; The public-domain-license is excluded.
+  Project: http://kxml.sourceforge.net/kxml2
+  Copyright:
+    2002-2004 Stefan Haustein
+
+lines-and-columns 1.2.4
+  License(s): MIT
+  Project: https://github.com/eventualbuddha/lines-and-columns#readme
+  Copyright:
+    2015 Brian Donovan
+
+linkify-it 6.1.0
+  License(s): MIT
+  Project: https://github.com/markdown-it/linkify-it#readme
+  Copyright:
+    2015 Vitaly Puzrin.
+
+Logback Classic Module 1.5.38
+  License(s): LGPL-2.1-only, EPL-1.0
+  SBOM license expression: OR (PackageLicenseDeclared: LGPL-2.1-only OR EPL-2.0)
+  SBOM PackageLicenseInfoFromFiles: EPL-1.0
+  AGPL-3.0 compatibility filter: EPL-1.0 and LGPL-2.1-only retained for library use subject to LGPL obligations; EPL-2.0 excluded.
+  Project: http://logback.qos.ch/
+  Copyright:
+    1999-2026 QOS.ch.
+
+Logback Core Module 1.5.38
+  License(s): LGPL-2.1-only, EPL-1.0
+  SBOM license expression: OR (PackageLicenseDeclared: LGPL-2.1-only OR EPL-2.0)
+  SBOM PackageLicenseInfoFromFiles: EPL-1.0
+  AGPL-3.0 compatibility filter: EPL-1.0 and LGPL-2.1-only retained for library use subject to LGPL obligations; EPL-2.0 excluded.
+  Project: http://logback.qos.ch/
+  Copyright:
+    1999-2026 QOS.ch.
+
+lucide-static 1.40.0
+  License(s): ISC, MIT
+  SBOM license expression: OR (PackageLicenseDeclared: ISC OR MIT)
+  AGPL-3.0 compatibility filter: ISC and MIT retained; both are permissive and compatible.
+  Project: https://lucide.dev/
+  Copyright:
+    2013-present Cole Bemis
+    2026 Lucide Icons and Contributors
+
+MapStruct Core 1.6.3
+  License(s): Apache-2.0
+  Project: https://mapstruct.org/mapstruct/
+  Copyright:
+    MapStruct Authors.
+
+MapStruct Processor 1.6.3
+  License(s): Apache-2.0
+  Project: https://mapstruct.org/mapstruct-processor/
+  Copyright:
+    MapStruct Authors.
+
+mariadb-java-client 3.5.10
+  License(s): LGPL-2.1-or-later
+  Project: https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/
+  Copyright:
+    2012-2014 Monty Program Ab
+    2015-2026 MariaDB Corporation Ab
+
+markdown-it 15.0.1
+  License(s): MIT
+  Project: https://github.com/markdown-it/markdown-it#readme
+  Copyright:
+    2014 Vitaly Puzrin, Alex Kocharin.
+
+mdurl 2.1.0
+  License(s): MIT
+  Project: https://github.com/markdown-it/mdurl#readme
+  Copyright:
+    2015 Vitaly Puzrin, Alex Kocharin.
+    Joyent, Inc. and other Node contributors.
+
+micrometer-commons 1.17.1
+  License(s): Apache-2.0, MIT
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2004-2011 QOS.ch
+    2012-2013 The Netty Project
+    2019 VMware, Inc.
+
+micrometer-core 1.17.1
+  License(s): Apache-2.0, MIT
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2004-2011 QOS.ch
+    2012-2013 The Netty Project
+    2019 VMware, Inc.
+
+micrometer-jakarta9 1.17.1
+  License(s): Apache-2.0
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2002-2023 the original author or authors.
+    2023-2025 VMware, Inc.
+
+micrometer-observation 1.17.1
+  License(s): Apache-2.0
+  Project: https://github.com/micrometer-metrics/micrometer
+  Copyright:
+    2002-2021 the original author or authors.
+    2021-2026 VMware, Inc.
+
+nanoid 3.3.18
+  License(s): MIT
+  Project: https://github.com/ai/nanoid#readme
+  Copyright:
+    2017 Andrey Sitnik
+
+Neo Visionaries Internationalization Package 1.29
+  License(s): Apache-2.0
+  Project: https://github.com/TakahikoKawasaki/nv-i18n
+  Copyright:
+    2012-2019 Neo Visionaries Inc.
+
+ng-lazyload-image 9.1.3
+  License(s): MIT
+  Project: https://github.com/tjoskar/ng-lazyload-image#readme
+  Copyright:
+    2016 Oskar Karlsson
+
+ng2-charts 10.0.0
+  License(s): MIT
+  Project: https://github.com/valor-software/ng2-charts#readme
+  Copyright:
+    2023 Dmitriy Shekhovtsov
+    2023 Valor Labs
+    2023 Valor Software
+
+ngx-infinite-scroll 22.0.0
+  License(s): MIT
+  Project: https://github.com/orizens/ngx-infinite-scroll
+
+ngx-sse-client 21.0.0
+  License(s): MIT
+  Project: https://github.com/marcospds/ngx-sse-client
+
+Nimbus JOSE+JWT 10.9.1
+  License(s): Apache-2.0
+  Project: https://bitbucket.org/connect2id/nimbus-jose-jwt
+  Copyright:
+    2012-2026 Connect2id Ltd and contributors.
+
+Non-Blocking Reactive Foundation for the JVM 3.8.7
+  License(s): Apache-2.0
+  Project: https://github.com/reactor/reactor-core
+  Copyright:
+    2002-2017 the original author or authors.
+    2011-2026 VMware Inc. or its affiliates.
+
+okio 3.17.0
+  License(s): Apache-2.0
+  Project: https://github.com/lysine-dev/okio/
+  Copyright:
+    2014-2025 Square, Inc. and others.
+
+org.osgi:org.osgi.annotation.bundle 2.0.0
+  License(s): Apache-2.0
+  Project: https://docs.osgi.org/
+  Copyright:
+    Contributors to the Eclipse Foundation
+
+org.osgi:org.osgi.annotation.versioning 1.1.2
+  License(s): Apache-2.0
+  Project: https://docs.osgi.org/
+  Copyright:
+    Contributors to the Eclipse Foundation
+
+org.osgi:org.osgi.resource 1.0.0
+  License(s): Apache-2.0
+  Project: https://www.osgi.org/
+  Copyright:
+    2011-2014 OSGi Alliance.
+
+org.osgi:org.osgi.service.serviceloader 1.0.0
+  License(s): Apache-2.0
+  Project: http://www.osgi.org/
+  Copyright:
+    2012-2014 OSGi Alliance.
+
+parent-module 1.0.1
+  License(s): MIT
+  Project: https://github.com/sindresorhus/parent-module#readme
+  Copyright:
+    Sindre Sorhus
+
+parse-json 5.2.0
+  License(s): MIT
+  Project: https://github.com/sindresorhus/parse-json#readme
+  Copyright:
+    Sindre Sorhus
+
+parse5 8.0.1
+  License(s): MIT
+  Project: https://parse5.js.org/
+  Copyright:
+    2013-2019 Ivan Nikulin
+
+path-type 4.0.0
+  License(s): MIT
+  Project: https://www.npmjs.com/package/path-type
+  Copyright:
+    Sindre Sorhus
+
+PDFium4j 1.2.0
+  License(s): Apache-2.0
+  Project: https://github.com/grimmory-tools/PDFium4j
+
+picocolors 1.1.1
+  License(s): ISC
+  Project: https://github.com/alexeyraspopov/picocolors#readme
+  Copyright:
+    2021-2024 Oleksii Raspopov, Kostiantyn Denysov, Anton Verinov
+
+Project Lombok 1.18.48
+  License(s): MIT
+  Project: https://projectlombok.org/
+  Copyright:
+    2009-2026 The Project Lombok Authors.
+
+punycode.js 2.3.1
+  License(s): MIT
+  Project: https://mths.be/punycode
+  Copyright:
+    Mathias Bynens
+
+reactive-streams 1.0.4
+  License(s): MIT-0
+  SBOM license expression: OR (PackageLicenseDeclared: LicenseRef-mit-0 OR CC-BY-1.0)
+  AGPL-3.0 compatibility filter: MIT-0 retained; CC-BY-1.0 excluded.
+  Project: http://www.reactive-streams.org/
+
+resolve-from 4.0.0
+  License(s): MIT
+  Project: https://www.npmjs.com/package/resolve-from
+  Copyright:
+    Sindre Sorhus
+
+rxjs 7.8.2
+  License(s): 0BSD, Apache-2.0
+  Project: https://rxjs.dev/
+  Copyright:
+    Microsoft Corporation.
+
+SLF4J API Module 2.0.18
+  License(s): MIT
+  Project: http://www.slf4j.org/
+  Copyright:
+    2004-2024 QOS.ch
+
+SnakeYAML 2.6
+  License(s): Apache-2.0
+  Project: https://codeberg.org/snakeyaml/snakeyaml
+  Copyright:
+    2008 Google Inc.
+    2008 SnakeYAML
+
+source-map-js 1.2.1
+  License(s): BSD-3-Clause
+  Project: https://github.com/7rulnik/source-map-js
+  Copyright:
+    2009-2014 Mozilla Foundation and contributors
+
+Spring AOP 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring Aspects 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring Beans 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring Context 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring Context Support 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-2019 the original author or authors.
+
+Spring Core 7.0.9
+  License(s): Apache-2.0, BSD-3-Clause
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2000-2011 INRIA, France Telecom
+
+Spring Data Core 4.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-data
+  Copyright:
+    Copyright (c) 2010-2026 Pivotal Software, Inc.
+
+Spring Data JPA 4.1.1
+  License(s): Apache-2.0
+  Project: https://projects.spring.io/spring-data-jpa
+  Copyright:
+    Copyright (c) 2015-2026 Pivotal Software, Inc.
+
+Spring Expression Language (SpEL) 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring JDBC 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-2025 the original author or authors.
+
+Spring Messaging 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-2024 the original author or authors.
+
+Spring Object/Relational Mapping 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-2025 the original author or authors.
+
+Spring Transaction 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring Web 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-2023 the original author or authors.
+
+Spring Web MVC 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring WebSocket 7.0.9
+  License(s): Apache-2.0
+  Project: https://github.com/spring-projects/spring-framework
+  Copyright:
+    2002-present the original author or authors.
+
+Spring Boot modules (4.1.1)
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-boot
+  Copyright:
+    Copyright (c) 2012-2026 VMware, Inc.
+  Components: spring-boot, spring-boot-actuator, spring-boot-actuator-autoconfigure,
+    spring-boot-autoconfigure, spring-boot-cache, spring-boot-data-commons,
+    spring-boot-data-jpa, spring-boot-flyway, spring-boot-health, spring-boot-hibernate,
+    spring-boot-http-client, spring-boot-http-converter, spring-boot-jackson,
+    spring-boot-jdbc, spring-boot-jpa, spring-boot-mail, spring-boot-micrometer-metrics,
+    spring-boot-micrometer-observation, spring-boot-persistence, spring-boot-security,
+    spring-boot-servlet, spring-boot-sql, spring-boot-starter,
+    spring-boot-starter-actuator, spring-boot-starter-cache, spring-boot-starter-data-jpa,
+    spring-boot-starter-flyway, spring-boot-starter-jackson, spring-boot-starter-jdbc,
+    spring-boot-starter-logging, spring-boot-starter-mail,
+    spring-boot-starter-micrometer-metrics, spring-boot-starter-security,
+    spring-boot-starter-tomcat, spring-boot-starter-tomcat-runtime,
+    spring-boot-starter-validation, spring-boot-starter-web, spring-boot-starter-webmvc,
+    spring-boot-starter-websocket, spring-boot-tomcat, spring-boot-transaction,
+    spring-boot-validation, spring-boot-web-server, spring-boot-webmvc,
+    spring-boot-websocket
+
+spring-security-config 7.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2004-present the original author or authors.
+
+spring-security-core 7.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2004-present the original author or authors.
+    2004-2006 Acegi Technology Pty Limited
+
+spring-security-crypto 7.1.1
+  License(s): Apache-2.0, ISC
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2006 Damien Miller
+
+spring-security-web 7.1.1
+  License(s): Apache-2.0
+  Project: https://spring.io/projects/spring-security
+  Copyright:
+    2004-present the original author or authors.
+    2004-2009 Acegi Technology Pty Limited
+
+springdoc-openapi-starter-common 3.1.1
+  License(s): Apache-2.0
+  Project: https://springdoc.org/
+  Copyright:
+    2019-2026 the original author or authors.
+
+springdoc-openapi-starter-webmvc-api 3.1.1
+  License(s): Apache-2.0
+  Project: https://springdoc.org/
+  Copyright:
+    2019-2026 the original author or authors.
+
+swagger-annotations-jakarta 2.2.55
+  License(s): Apache-2.0
+  Project: https://github.com/swagger-api/swagger-core
+  Copyright:
+    Copyright (c) 2015 SmartBear Software Inc.
+
+swagger-core-jakarta 2.2.55
+  License(s): Apache-2.0
+  Project: https://github.com/swagger-api/swagger-core
+  Copyright:
+    Copyright (c) 2015 SmartBear Software Inc.
+
+swagger-models-jakarta 2.2.55
+  License(s): Apache-2.0
+  Project: https://github.com/swagger-api/swagger-core
+  Copyright:
+    Copyright (c) 2015 SmartBear Software Inc.
+
+tailwind-merge 3.6.0
+  License(s): MIT
+  Project: https://github.com/dcastil/tailwind-merge
+  Copyright:
+    2021 Dany Castillo
+
+tomcat-embed-core 11.0.24
+  License(s): Apache-2.0
+  SBOM PackageLicenseInfoFromFiles: CC0-1.0, CDDL-1.0, CDDL-1.1, EPL-2.0, GPL-2.0-with-classpath-exception
+  AGPL-3.0 compatibility filter: All compatible
+  Project: https://tomcat.apache.org/
+  Copyright:
+    Copyright (c) 1999-2026 The Apache Software Foundation
+
+tomcat-embed-el 11.0.24
+  License(s): Apache-2.0
+  Project: https://tomcat.apache.org/
+  Copyright:
+    Copyright (c) 1999-2026 The Apache Software Foundation
+
+tomcat-embed-websocket 11.0.24
+  License(s): Apache-2.0
+  Project: https://tomcat.apache.org/
+  Copyright:
+    Copyright (c) 1999-2026 The Apache Software Foundation
+
+tslib 2.8.1
+  License(s): 0BSD
+  Project: https://www.typescriptlang.org/
+  Copyright:
+    Microsoft Corporation.
+
+TwelveMonkeys » Common » Image 3.15.0
+  License(s): Apache-1.1, BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys
+  Copyright:
+    2000 The Apache Software Foundation.
+    2008 Harald Kuhr
+
+TwelveMonkeys » Common » IO 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys
+  Copyright:
+    2008, 2013 Harald Kuhr
+
+TwelveMonkeys » Common » Language support 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys
+  Copyright:
+    2008-2009 Harald Kuhr
+
+TwelveMonkeys » ImageIO » BMP plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2009-2017 Harald Kuhr
+
+TwelveMonkeys » ImageIO » Core 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2008-2026 Harald Kuhr
+
+TwelveMonkeys » ImageIO » JPEG plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2004 Helmut Dersch
+    2011-2021 Harald Kuhr
+    2015 Michael Martinez
+    2016 Herman Kroll
+
+TwelveMonkeys » ImageIO » Metadata 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2009-2018 Harald Kuhr
+
+TwelveMonkeys » ImageIO » TIFF plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2012-2023 Harald Kuhr
+
+TwelveMonkeys » ImageIO » WebP plugin 3.15.0
+  License(s): BSD-3-Clause
+  Project: https://github.com/haraldk/TwelveMonkeys/tree/master/imageio
+  Copyright:
+    2017 Brooss
+    2017-2022 Harald Kuhr
+
+TXW2 Runtime 4.0.9
+  License(s): BSD-3-Clause, EDL-1.0, GPL-2.0-with-classpath-exception, SAX-PD
+  SBOM license expression: OR (PackageLicenseDeclared: GPL-2.0-only WITH Classpath-exception-2.0 OR LicenseRef-EDL-1.0)
+  SBOM PackageLicenseInfoFromFiles: BSD-3-Clause , SAX-PD
+  AGPL-3.0 compatibility filter: Retained BSD-3-Clause, EDL-1.0 and SAX-PD file-level licenses, together with GPL-2.0 WITH Classpath-exception-2.0; all are compatible in the stated contexts.
+  Project: https://eclipse-ee4j.github.io/jaxb-ri/
+
+uc.micro 3.0.0
+  License(s): MIT
+  Project: https://github.com/markdown-it/uc.micro#readme
+  Copyright:
+    Mathias Bynens
+
+uuid 14.0.2
+  License(s): MIT
+  Project: https://github.com/uuidjs/uuid#readme
+  Copyright:
+    2010-2020 Robert Kieffer and other contributors
+
+XML Pull Parsing API 1.1.3.4d_b4_min
+  License(s): public-domain
+  Project: http://www.xmlpull.org/
+
+XZ for Java 1.12
+  License(s): 0BSD
+  Project: https://tukaani.org/xz/java.html
+  Copyright:
+    The XZ for Java authors and contributors
+
+zod 4.3.6
+  License(s): MIT
+  Project: https://zod.dev/
+  Copyright:
+    2025 Colin McDonnell
